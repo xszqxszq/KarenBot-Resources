@@ -1,0 +1,6 @@
+email:
+  address: "__FEEDBACK_ADDRESS__"
+  password: "__FEEDBACK_PASSWORD__"
+  smtpHost: "smtp.feishu.cn"
+  smtpPort: 465
+  webUrl: "https://docs.karenbot.cn"
