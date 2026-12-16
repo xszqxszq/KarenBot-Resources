@@ -1213,21 +1213,21 @@
                 "level": "6",
                 "levelValue": 6.0,
                 "notes": {
-                    "tap": 222,
-                    "hold": 2,
-                    "slide": 4,
+                    "tap": 218,
+                    "hold": 8,
+                    "slide": 2,
                     "touch": 0,
                     "break": 2
                 },
                 "notesDesigner": "-"
             },
             {
-                "level": "8",
-                "levelValue": 8.3,
+                "level": "9",
+                "levelValue": 9.0,
                 "notes": {
-                    "tap": 314,
+                    "tap": 318,
                     "hold": 6,
-                    "slide": 12,
+                    "slide": 8,
                     "touch": 0,
                     "break": 2
                 },
@@ -8555,7 +8555,7 @@
             },
             {
                 "level": "14",
-                "levelValue": 14.0,
+                "levelValue": 14.2,
                 "notes": {
                     "tap": 603,
                     "hold": 15,
@@ -14895,7 +14895,7 @@
         "id": 386,
         "name": "Scars of FAUNA",
         "type": "SD",
-        "rights": "©2014 Konami Digital Entertainment",
+        "rights": "©Konami Arcade Games",
         "artist": "猫叉Master「jubeat」より",
         "genre": "ゲームバラエティ",
         "bpm": "165",
@@ -15075,7 +15075,7 @@
         "id": 389,
         "name": "FLOWER",
         "type": "SD",
-        "rights": "©2014 Konami Digital Entertainment",
+        "rights": "©Konami Arcade Games",
         "artist": "DJ YOSHITAKA「jubeat」より",
         "genre": "ゲームバラエティ",
         "bpm": "173",
@@ -33049,8 +33049,8 @@
                 "level": "4",
                 "levelValue": 4.0,
                 "notes": {
-                    "tap": 142,
-                    "hold": 9,
+                    "tap": 143,
+                    "hold": 8,
                     "slide": 5,
                     "touch": 0,
                     "break": 6
@@ -33058,20 +33058,20 @@
                 "notesDesigner": "-"
             },
             {
-                "level": "7",
-                "levelValue": 7.0,
+                "level": "7+",
+                "levelValue": 7.7,
                 "notes": {
-                    "tap": 248,
-                    "hold": 5,
-                    "slide": 19,
+                    "tap": 242,
+                    "hold": 14,
+                    "slide": 16,
                     "touch": 0,
                     "break": 4
                 },
                 "notesDesigner": "-"
             },
             {
-                "level": "9",
-                "levelValue": 9.0,
+                "level": "10+",
+                "levelValue": 10.7,
                 "notes": {
                     "tap": 384,
                     "hold": 30,
@@ -33083,7 +33083,7 @@
             },
             {
                 "level": "13",
-                "levelValue": 13.0,
+                "levelValue": 13.3,
                 "notes": {
                     "tap": 540,
                     "hold": 19,
@@ -33512,6 +33512,126 @@
                     "break": 26
                 },
                 "notesDesigner": "サファ太"
+            }
+        ]
+    },
+    {
+        "id": 1736,
+        "name": "プリズム△▽リズム",
+        "type": "SD",
+        "rights": "",
+        "artist": "Shoichiro Hirata feat.Sana",
+        "genre": "maimai",
+        "bpm": "155",
+        "version": "舞萌DX 2026",
+        "charts": [
+            {
+                "level": "4",
+                "levelValue": 4.0,
+                "notes": {
+                    "tap": 187,
+                    "hold": 18,
+                    "slide": 7,
+                    "touch": 0,
+                    "break": 1
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "6",
+                "levelValue": 6.5,
+                "notes": {
+                    "tap": 249,
+                    "hold": 16,
+                    "slide": 15,
+                    "touch": 0,
+                    "break": 4
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "9",
+                "levelValue": 9.5,
+                "notes": {
+                    "tap": 349,
+                    "hold": 30,
+                    "slide": 30,
+                    "touch": 0,
+                    "break": 10
+                },
+                "notesDesigner": "はっぴー"
+            },
+            {
+                "level": "13",
+                "levelValue": 13.2,
+                "notes": {
+                    "tap": 498,
+                    "hold": 57,
+                    "slide": 117,
+                    "touch": 0,
+                    "break": 13
+                },
+                "notesDesigner": "譜面-100号"
+            }
+        ]
+    },
+    {
+        "id": 1819,
+        "name": "AFTER PANDORA",
+        "type": "SD",
+        "rights": "",
+        "artist": "削除",
+        "genre": "maimai",
+        "bpm": "85",
+        "version": "舞萌DX 2026",
+        "charts": [
+            {
+                "level": "3",
+                "levelValue": 3.0,
+                "notes": {
+                    "tap": 165,
+                    "hold": 6,
+                    "slide": 8,
+                    "touch": 0,
+                    "break": 4
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "7+",
+                "levelValue": 7.7,
+                "notes": {
+                    "tap": 275,
+                    "hold": 11,
+                    "slide": 6,
+                    "touch": 0,
+                    "break": 6
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "12",
+                "levelValue": 12.5,
+                "notes": {
+                    "tap": 255,
+                    "hold": 44,
+                    "slide": 29,
+                    "touch": 0,
+                    "break": 5
+                },
+                "notesDesigner": "Jack"
+            },
+            {
+                "level": "14",
+                "levelValue": 14.2,
+                "notes": {
+                    "tap": 428,
+                    "hold": 21,
+                    "slide": 102,
+                    "touch": 0,
+                    "break": 25
+                },
+                "notesDesigner": "はっぴー"
             }
         ]
     },
@@ -34056,6 +34176,66 @@
         ]
     },
     {
+        "id": 10187,
+        "name": "ローリンガール",
+        "type": "DX",
+        "rights": "",
+        "artist": "wowaka",
+        "genre": "niconicoボーカロイド",
+        "bpm": "195",
+        "version": "舞萌DX 2026",
+        "charts": [
+            {
+                "level": "4",
+                "levelValue": 4.0,
+                "notes": {
+                    "tap": 176,
+                    "hold": 9,
+                    "slide": 4,
+                    "touch": 6,
+                    "break": 4
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "7+",
+                "levelValue": 7.8,
+                "notes": {
+                    "tap": 274,
+                    "hold": 12,
+                    "slide": 6,
+                    "touch": 26,
+                    "break": 4
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "10+",
+                "levelValue": 10.9,
+                "notes": {
+                    "tap": 388,
+                    "hold": 65,
+                    "slide": 44,
+                    "touch": 0,
+                    "break": 23
+                },
+                "notesDesigner": "サファ太"
+            },
+            {
+                "level": "13",
+                "levelValue": 13.3,
+                "notes": {
+                    "tap": 463,
+                    "hold": 49,
+                    "slide": 109,
+                    "touch": 32,
+                    "break": 35
+                },
+                "notesDesigner": "Luxizhel"
+            }
+        ]
+    },
+    {
         "id": 10188,
         "name": "天ノ弱",
         "type": "DX",
@@ -34292,6 +34472,66 @@
                     "break": 31
                 },
                 "notesDesigner": "小鳥遊さん"
+            }
+        ]
+    },
+    {
+        "id": 10199,
+        "name": "チルノのパーフェクトさんすう教室",
+        "type": "DX",
+        "rights": "©上海アリス幻樂団",
+        "artist": "ARM＋夕野ヨシミ(IOSYS)feat. miko",
+        "genre": "東方Project",
+        "bpm": "175",
+        "version": "舞萌DX 2027",
+        "charts": [
+            {
+                "level": "3",
+                "levelValue": 3.0,
+                "notes": {
+                    "tap": 147,
+                    "hold": 9,
+                    "slide": 4,
+                    "touch": 6,
+                    "break": 2
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "6",
+                "levelValue": 6.5,
+                "notes": {
+                    "tap": 262,
+                    "hold": 12,
+                    "slide": 4,
+                    "touch": 11,
+                    "break": 6
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "9+",
+                "levelValue": 9.7,
+                "notes": {
+                    "tap": 186,
+                    "hold": 122,
+                    "slide": 19,
+                    "touch": 26,
+                    "break": 9
+                },
+                "notesDesigner": "サファ太"
+            },
+            {
+                "level": "13",
+                "levelValue": 13.0,
+                "notes": {
+                    "tap": 457,
+                    "hold": 43,
+                    "slide": 107,
+                    "touch": 49,
+                    "break": 37
+                },
+                "notesDesigner": "まぐランド"
             }
         ]
     },
@@ -36572,6 +36812,66 @@
                     "break": 46
                 },
                 "notesDesigner": "小鳥遊さん"
+            }
+        ]
+    },
+    {
+        "id": 10835,
+        "name": "Believe the Rainbow",
+        "type": "DX",
+        "rights": "",
+        "artist": "Shoichiro Hirata feat.Sana",
+        "genre": "maimai",
+        "bpm": "133",
+        "version": "舞萌DX 2026",
+        "charts": [
+            {
+                "level": "2",
+                "levelValue": 2.0,
+                "notes": {
+                    "tap": 144,
+                    "hold": 11,
+                    "slide": 4,
+                    "touch": 6,
+                    "break": 3
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "6",
+                "levelValue": 6.2,
+                "notes": {
+                    "tap": 198,
+                    "hold": 17,
+                    "slide": 9,
+                    "touch": 26,
+                    "break": 4
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "9+",
+                "levelValue": 9.9,
+                "notes": {
+                    "tap": 214,
+                    "hold": 48,
+                    "slide": 39,
+                    "touch": 64,
+                    "break": 21
+                },
+                "notesDesigner": "Jack"
+            },
+            {
+                "level": "13",
+                "levelValue": 13.0,
+                "notes": {
+                    "tap": 259,
+                    "hold": 25,
+                    "slide": 116,
+                    "touch": 96,
+                    "break": 35
+                },
+                "notesDesigner": "チャン@DP皆伝"
             }
         ]
     },
@@ -41854,8 +42154,8 @@
                 "notesDesigner": "はっぴー"
             },
             {
-                "level": "12",
-                "levelValue": 12.5,
+                "level": "12+",
+                "levelValue": 12.7,
                 "notes": {
                     "tap": 372,
                     "hold": 38,
@@ -45504,66 +45804,6 @@
         ]
     },
     {
-        "id": 11197,
-        "name": "劣等上等",
-        "type": "DX",
-        "rights": "© SEGA © Colorful Palette Inc. © Crypton Future Media, INC. www.piapro.net (+piapro logo) All rights reserved.",
-        "artist": "Giga / 鏡音リン・レン / Vivid BAD SQUAD「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」",
-        "genre": "niconicoボーカロイド",
-        "bpm": "160",
-        "version": "舞萌DX 2025",
-        "charts": [
-            {
-                "level": "4",
-                "levelValue": 4.0,
-                "notes": {
-                    "tap": 78,
-                    "hold": 9,
-                    "slide": 4,
-                    "touch": 4,
-                    "break": 6
-                },
-                "notesDesigner": ""
-            },
-            {
-                "level": "6",
-                "levelValue": 6.5,
-                "notes": {
-                    "tap": 134,
-                    "hold": 10,
-                    "slide": 8,
-                    "touch": 33,
-                    "break": 4
-                },
-                "notesDesigner": ""
-            },
-            {
-                "level": "10",
-                "levelValue": 10.0,
-                "notes": {
-                    "tap": 222,
-                    "hold": 28,
-                    "slide": 37,
-                    "touch": 68,
-                    "break": 14
-                },
-                "notesDesigner": "華火職人"
-            },
-            {
-                "level": "13",
-                "levelValue": 13.2,
-                "notes": {
-                    "tap": 368,
-                    "hold": 21,
-                    "slide": 88,
-                    "touch": 35,
-                    "break": 36
-                },
-                "notesDesigner": "サファ太"
-            }
-        ]
-    },
-    {
         "id": 11198,
         "name": "アスノヨゾラ哨戒班",
         "type": "DX",
@@ -46640,66 +46880,6 @@
                     "break": 13
                 },
                 "notesDesigner": "Jack"
-            }
-        ]
-    },
-    {
-        "id": 11218,
-        "name": "自傷無色",
-        "type": "DX",
-        "rights": "© SEGA © Colorful Palette Inc. © Crypton Future Media, INC. www.piapro.net (+piapro logo) All rights reserved.",
-        "artist": "ササノマリイ / 初音ミク / 25時、ナイトコードで。「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」",
-        "genre": "niconicoボーカロイド",
-        "bpm": "120",
-        "version": "舞萌DX 2025",
-        "charts": [
-            {
-                "level": "2",
-                "levelValue": 2.0,
-                "notes": {
-                    "tap": 68,
-                    "hold": 4,
-                    "slide": 2,
-                    "touch": 15,
-                    "break": 2
-                },
-                "notesDesigner": ""
-            },
-            {
-                "level": "5+",
-                "levelValue": 5.8,
-                "notes": {
-                    "tap": 140,
-                    "hold": 10,
-                    "slide": 9,
-                    "touch": 13,
-                    "break": 5
-                },
-                "notesDesigner": ""
-            },
-            {
-                "level": "9",
-                "levelValue": 9.0,
-                "notes": {
-                    "tap": 101,
-                    "hold": 58,
-                    "slide": 18,
-                    "touch": 30,
-                    "break": 3
-                },
-                "notesDesigner": "Jack"
-            },
-            {
-                "level": "12+",
-                "levelValue": 12.8,
-                "notes": {
-                    "tap": 289,
-                    "hold": 23,
-                    "slide": 85,
-                    "touch": 28,
-                    "break": 7
-                },
-                "notesDesigner": "はっぴー"
             }
         ]
     },
@@ -68448,66 +68628,6 @@
         ]
     },
     {
-        "id": 11639,
-        "name": "Burn My Soul",
-        "type": "DX",
-        "rights": "©WFS Developed by WRIGHT FLYER STUDIOS ©VISUAL ARTS/Key",
-        "artist": "She is Legend",
-        "genre": "POPSアニメ",
-        "bpm": "180",
-        "version": "舞萌DX 2024",
-        "charts": [
-            {
-                "level": "4",
-                "levelValue": 4.0,
-                "notes": {
-                    "tap": 184,
-                    "hold": 14,
-                    "slide": 4,
-                    "touch": 14,
-                    "break": 2
-                },
-                "notesDesigner": ""
-            },
-            {
-                "level": "7+",
-                "levelValue": 7.8,
-                "notes": {
-                    "tap": 294,
-                    "hold": 23,
-                    "slide": 9,
-                    "touch": 30,
-                    "break": 10
-                },
-                "notesDesigner": ""
-            },
-            {
-                "level": "10",
-                "levelValue": 10.5,
-                "notes": {
-                    "tap": 440,
-                    "hold": 42,
-                    "slide": 47,
-                    "touch": 25,
-                    "break": 29
-                },
-                "notesDesigner": "はっぴー"
-            },
-            {
-                "level": "12+",
-                "levelValue": 12.8,
-                "notes": {
-                    "tap": 569,
-                    "hold": 16,
-                    "slide": 144,
-                    "touch": 20,
-                    "break": 58
-                },
-                "notesDesigner": "はっぴー"
-            }
-        ]
-    },
-    {
         "id": 11640,
         "name": "with U",
         "type": "DX",
@@ -74135,7 +74255,7 @@
             },
             {
                 "level": "14",
-                "levelValue": 14.1,
+                "levelValue": 14.0,
                 "notes": {
                     "tap": 886,
                     "hold": 31,
@@ -74195,7 +74315,7 @@
             },
             {
                 "level": "13+",
-                "levelValue": 13.7,
+                "levelValue": 13.6,
                 "notes": {
                     "tap": 590,
                     "hold": 49,
@@ -74255,7 +74375,7 @@
             },
             {
                 "level": "14+",
-                "levelValue": 14.7,
+                "levelValue": 14.6,
                 "notes": {
                     "tap": 683,
                     "hold": 114,
@@ -74375,7 +74495,7 @@
             },
             {
                 "level": "13+",
-                "levelValue": 13.8,
+                "levelValue": 13.9,
                 "notes": {
                     "tap": 523,
                     "hold": 49,
@@ -74795,7 +74915,7 @@
             },
             {
                 "level": "13+",
-                "levelValue": 13.9,
+                "levelValue": 13.8,
                 "notes": {
                     "tap": 599,
                     "hold": 44,
@@ -74855,7 +74975,7 @@
             },
             {
                 "level": "13+",
-                "levelValue": 13.8,
+                "levelValue": 13.9,
                 "notes": {
                     "tap": 533,
                     "hold": 53,
@@ -74915,7 +75035,7 @@
             },
             {
                 "level": "14+",
-                "levelValue": 14.7,
+                "levelValue": 14.6,
                 "notes": {
                     "tap": 744,
                     "hold": 95,
@@ -75035,7 +75155,7 @@
             },
             {
                 "level": "14",
-                "levelValue": 14.0,
+                "levelValue": 14.2,
                 "notes": {
                     "tap": 836,
                     "hold": 64,
@@ -75095,7 +75215,7 @@
             },
             {
                 "level": "14",
-                "levelValue": 14.2,
+                "levelValue": 14.1,
                 "notes": {
                     "tap": 676,
                     "hold": 102,
@@ -75467,7 +75587,7 @@
             },
             {
                 "level": "13+",
-                "levelValue": 13.9,
+                "levelValue": 13.8,
                 "notes": {
                     "tap": 458,
                     "hold": 79,
@@ -75851,7 +75971,7 @@
             },
             {
                 "level": "13+",
-                "levelValue": 13.8,
+                "levelValue": 13.7,
                 "notes": {
                     "tap": 520,
                     "hold": 114,
@@ -76079,7 +76199,7 @@
             },
             {
                 "level": "9+",
-                "levelValue": 9.8,
+                "levelValue": 9.9,
                 "notes": {
                     "tap": 297,
                     "hold": 51,
@@ -76091,7 +76211,7 @@
             },
             {
                 "level": "13",
-                "levelValue": 13.1,
+                "levelValue": 13.2,
                 "notes": {
                     "tap": 467,
                     "hold": 15,
@@ -76271,7 +76391,7 @@
             },
             {
                 "level": "13+",
-                "levelValue": 13.7,
+                "levelValue": 13.6,
                 "notes": {
                     "tap": 682,
                     "hold": 55,
@@ -76475,7 +76595,7 @@
             },
             {
                 "level": "13+",
-                "levelValue": 13.7,
+                "levelValue": 13.6,
                 "notes": {
                     "tap": 425,
                     "hold": 24,
@@ -77075,7 +77195,7 @@
             },
             {
                 "level": "14",
-                "levelValue": 14.4,
+                "levelValue": 14.5,
                 "notes": {
                     "tap": 704,
                     "hold": 44,
@@ -77135,7 +77255,7 @@
             },
             {
                 "level": "14",
-                "levelValue": 14.2,
+                "levelValue": 14.1,
                 "notes": {
                     "tap": 673,
                     "hold": 73,
@@ -77915,7 +78035,7 @@
             },
             {
                 "level": "13+",
-                "levelValue": 13.8,
+                "levelValue": 13.7,
                 "notes": {
                     "tap": 589,
                     "hold": 54,
@@ -78528,6 +78648,378 @@
         ]
     },
     {
+        "id": 11815,
+        "name": "IMBRUED:FLUX",
+        "type": "DX",
+        "rights": "",
+        "artist": "qfeileadh feat.のあ",
+        "genre": "maimai",
+        "bpm": "176",
+        "version": "舞萌DX 2026",
+        "charts": [
+            {
+                "level": "4",
+                "levelValue": 4.0,
+                "notes": {
+                    "tap": 177,
+                    "hold": 8,
+                    "slide": 10,
+                    "touch": 9,
+                    "break": 4
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "7+",
+                "levelValue": 7.7,
+                "notes": {
+                    "tap": 302,
+                    "hold": 10,
+                    "slide": 11,
+                    "touch": 14,
+                    "break": 4
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "11",
+                "levelValue": 11.0,
+                "notes": {
+                    "tap": 377,
+                    "hold": 66,
+                    "slide": 39,
+                    "touch": 53,
+                    "break": 43
+                },
+                "notesDesigner": "サファ太"
+            },
+            {
+                "level": "14",
+                "levelValue": 14.1,
+                "notes": {
+                    "tap": 661,
+                    "hold": 60,
+                    "slide": 101,
+                    "touch": 82,
+                    "break": 39
+                },
+                "notesDesigner": "きょむりん vs Luxizhel"
+            }
+        ]
+    },
+    {
+        "id": 11816,
+        "name": "砂の函",
+        "type": "DX",
+        "rights": "",
+        "artist": "Nego_tiator",
+        "genre": "maimai",
+        "bpm": "180",
+        "version": "舞萌DX 2026",
+        "charts": [
+            {
+                "level": "3",
+                "levelValue": 3.0,
+                "notes": {
+                    "tap": 171,
+                    "hold": 10,
+                    "slide": 4,
+                    "touch": 26,
+                    "break": 2
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "6",
+                "levelValue": 6.2,
+                "notes": {
+                    "tap": 237,
+                    "hold": 30,
+                    "slide": 8,
+                    "touch": 6,
+                    "break": 2
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "11",
+                "levelValue": 11.2,
+                "notes": {
+                    "tap": 276,
+                    "hold": 106,
+                    "slide": 63,
+                    "touch": 20,
+                    "break": 40
+                },
+                "notesDesigner": "鳩ホルダー"
+            },
+            {
+                "level": "14",
+                "levelValue": 14.0,
+                "notes": {
+                    "tap": 512,
+                    "hold": 56,
+                    "slide": 75,
+                    "touch": 60,
+                    "break": 78
+                },
+                "notesDesigner": "サファ太"
+            }
+        ]
+    },
+    {
+        "id": 11817,
+        "name": "Amereistr",
+        "type": "DX",
+        "rights": "",
+        "artist": "rN",
+        "genre": "maimai",
+        "bpm": "147",
+        "version": "舞萌DX 2026",
+        "charts": [
+            {
+                "level": "5",
+                "levelValue": 5.0,
+                "notes": {
+                    "tap": 231,
+                    "hold": 13,
+                    "slide": 4,
+                    "touch": 8,
+                    "break": 5
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "8",
+                "levelValue": 8.0,
+                "notes": {
+                    "tap": 366,
+                    "hold": 18,
+                    "slide": 10,
+                    "touch": 34,
+                    "break": 8
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "12",
+                "levelValue": 12.5,
+                "notes": {
+                    "tap": 122,
+                    "hold": 53,
+                    "slide": 12,
+                    "touch": 31,
+                    "break": 45
+                },
+                "notesDesigner": "サファ太"
+            },
+            {
+                "level": "13+",
+                "levelValue": 13.9,
+                "notes": {
+                    "tap": 466,
+                    "hold": 102,
+                    "slide": 31,
+                    "touch": 67,
+                    "break": 72
+                },
+                "notesDesigner": "Jack"
+            }
+        ]
+    },
+    {
+        "id": 11818,
+        "name": "World's end BLACKBOX",
+        "type": "DX",
+        "rights": "",
+        "artist": "打打だいず",
+        "genre": "maimai",
+        "bpm": "205",
+        "version": "舞萌DX 2026",
+        "charts": [
+            {
+                "level": "7+",
+                "levelValue": 7.8,
+                "notes": {
+                    "tap": 340,
+                    "hold": 27,
+                    "slide": 8,
+                    "touch": 25,
+                    "break": 6
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "10",
+                "levelValue": 10.5,
+                "notes": {
+                    "tap": 576,
+                    "hold": 20,
+                    "slide": 14,
+                    "touch": 22,
+                    "break": 8
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "13",
+                "levelValue": 13.1,
+                "notes": {
+                    "tap": 671,
+                    "hold": 34,
+                    "slide": 54,
+                    "touch": 70,
+                    "break": 50
+                },
+                "notesDesigner": "Luxizhel"
+            },
+            {
+                "level": "14+",
+                "levelValue": 14.9,
+                "notes": {
+                    "tap": 831,
+                    "hold": 137,
+                    "slide": 116,
+                    "touch": 115,
+                    "break": 123
+                },
+                "notesDesigner": "7sRef -DOVE-"
+            }
+        ]
+    },
+    {
+        "id": 11820,
+        "name": "Xaleid◆scopiX",
+        "type": "DX",
+        "rights": "",
+        "artist": "xi",
+        "genre": "maimai",
+        "bpm": "180",
+        "version": "舞萌DX 2026",
+        "charts": [
+            {
+                "level": "7+",
+                "levelValue": 7.9,
+                "notes": {
+                    "tap": 517,
+                    "hold": 26,
+                    "slide": 12,
+                    "touch": 36,
+                    "break": 9
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "11",
+                "levelValue": 11.0,
+                "notes": {
+                    "tap": 865,
+                    "hold": 51,
+                    "slide": 20,
+                    "touch": 60,
+                    "break": 4
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "13+",
+                "levelValue": 13.7,
+                "notes": {
+                    "tap": 1017,
+                    "hold": 103,
+                    "slide": 90,
+                    "touch": 75,
+                    "break": 72
+                },
+                "notesDesigner": "はっぴー"
+            },
+            {
+                "level": "14+",
+                "levelValue": 14.9,
+                "notes": {
+                    "tap": 1556,
+                    "hold": 143,
+                    "slide": 168,
+                    "touch": 93,
+                    "break": 221
+                },
+                "notesDesigner": "KALEIDXSCOPE"
+            },
+            {
+                "level": "15",
+                "levelValue": 15.0,
+                "notes": {
+                    "tap": 1590,
+                    "hold": 173,
+                    "slide": 103,
+                    "touch": 134,
+                    "break": 222
+                },
+                "notesDesigner": "Xaleid◆scopiX"
+            }
+        ]
+    },
+    {
+        "id": 11821,
+        "name": "Ref:rain (for 7th Heaven)",
+        "type": "DX",
+        "rights": "",
+        "artist": "カモメサノエレクトリックオーケストラ include Limonène",
+        "genre": "maimai",
+        "bpm": "188",
+        "version": "舞萌DX 2026",
+        "charts": [
+            {
+                "level": "4",
+                "levelValue": 4.0,
+                "notes": {
+                    "tap": 279,
+                    "hold": 28,
+                    "slide": 14,
+                    "touch": 32,
+                    "break": 3
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "8",
+                "levelValue": 8.0,
+                "notes": {
+                    "tap": 523,
+                    "hold": 20,
+                    "slide": 19,
+                    "touch": 31,
+                    "break": 28
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "12",
+                "levelValue": 12.5,
+                "notes": {
+                    "tap": 762,
+                    "hold": 58,
+                    "slide": 69,
+                    "touch": 96,
+                    "break": 56
+                },
+                "notesDesigner": "きょむりん ＆ Luxizhel"
+            },
+            {
+                "level": "14",
+                "levelValue": 14.0,
+                "notes": {
+                    "tap": 777,
+                    "hold": 107,
+                    "slide": 147,
+                    "touch": 147,
+                    "break": 47
+                },
+                "notesDesigner": "Jack + Soma"
+            }
+        ]
+    },
+    {
         "id": 11822,
         "name": "Supersonic Generation",
         "type": "DX",
@@ -78635,7 +79127,7 @@
             },
             {
                 "level": "14",
-                "levelValue": 14.3,
+                "levelValue": 14.4,
                 "notes": {
                     "tap": 469,
                     "hold": 51,
@@ -78754,8 +79246,8 @@
                 "notesDesigner": "サファ太"
             },
             {
-                "level": "13+",
-                "levelValue": 13.8,
+                "level": "14",
+                "levelValue": 14.0,
                 "notes": {
                     "tap": 725,
                     "hold": 72,
@@ -78764,6 +79256,126 @@
                     "break": 55
                 },
                 "notesDesigner": "鳩ホルダー"
+            }
+        ]
+    },
+    {
+        "id": 11826,
+        "name": "Lover's Trick",
+        "type": "DX",
+        "rights": "",
+        "artist": "litmus*",
+        "genre": "オンゲキCHUNITHM",
+        "bpm": "130",
+        "version": "舞萌DX 2026",
+        "charts": [
+            {
+                "level": "3",
+                "levelValue": 3.0,
+                "notes": {
+                    "tap": 138,
+                    "hold": 12,
+                    "slide": 6,
+                    "touch": 13,
+                    "break": 2
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "7",
+                "levelValue": 7.0,
+                "notes": {
+                    "tap": 212,
+                    "hold": 16,
+                    "slide": 5,
+                    "touch": 21,
+                    "break": 7
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "10+",
+                "levelValue": 10.8,
+                "notes": {
+                    "tap": 245,
+                    "hold": 82,
+                    "slide": 46,
+                    "touch": 35,
+                    "break": 34
+                },
+                "notesDesigner": "鳩ホルダー"
+            },
+            {
+                "level": "13+",
+                "levelValue": 13.7,
+                "notes": {
+                    "tap": 520,
+                    "hold": 88,
+                    "slide": 37,
+                    "touch": 85,
+                    "break": 18
+                },
+                "notesDesigner": "Jack"
+            }
+        ]
+    },
+    {
+        "id": 11827,
+        "name": "サウンドプレイヤー",
+        "type": "DX",
+        "rights": "",
+        "artist": "tilt-six feat.バル",
+        "genre": "オンゲキCHUNITHM",
+        "bpm": "143",
+        "version": "舞萌DX 2026",
+        "charts": [
+            {
+                "level": "3",
+                "levelValue": 3.0,
+                "notes": {
+                    "tap": 170,
+                    "hold": 11,
+                    "slide": 4,
+                    "touch": 7,
+                    "break": 6
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "7",
+                "levelValue": 7.0,
+                "notes": {
+                    "tap": 261,
+                    "hold": 13,
+                    "slide": 9,
+                    "touch": 27,
+                    "break": 4
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "10",
+                "levelValue": 10.0,
+                "notes": {
+                    "tap": 380,
+                    "hold": 65,
+                    "slide": 44,
+                    "touch": 8,
+                    "break": 22
+                },
+                "notesDesigner": "鳩ホルダー"
+            },
+            {
+                "level": "13+",
+                "levelValue": 13.7,
+                "notes": {
+                    "tap": 551,
+                    "hold": 73,
+                    "slide": 73,
+                    "touch": 107,
+                    "break": 33
+                },
+                "notesDesigner": "サファ太"
             }
         ]
     },
@@ -78815,7 +79427,7 @@
             },
             {
                 "level": "13+",
-                "levelValue": 13.8,
+                "levelValue": 13.7,
                 "notes": {
                     "tap": 494,
                     "hold": 75,
@@ -79811,7 +80423,7 @@
             },
             {
                 "level": "13+",
-                "levelValue": 13.8,
+                "levelValue": 13.9,
                 "notes": {
                     "tap": 675,
                     "hold": 54,
@@ -79930,8 +80542,8 @@
                 "notesDesigner": "サファ太"
             },
             {
-                "level": "13",
-                "levelValue": 13.4,
+                "level": "13+",
+                "levelValue": 13.7,
                 "notes": {
                     "tap": 280,
                     "hold": 34,
@@ -79991,7 +80603,7 @@
             },
             {
                 "level": "13+",
-                "levelValue": 13.7,
+                "levelValue": 13.6,
                 "notes": {
                     "tap": 666,
                     "hold": 65,
@@ -80051,7 +80663,7 @@
             },
             {
                 "level": "14",
-                "levelValue": 14.1,
+                "levelValue": 14.2,
                 "notes": {
                     "tap": 827,
                     "hold": 50,
@@ -80218,8 +80830,8 @@
                 "notesDesigner": ""
             },
             {
-                "level": "10",
-                "levelValue": 10.0,
+                "level": "9+",
+                "levelValue": 9.9,
                 "notes": {
                     "tap": 392,
                     "hold": 27,
@@ -80471,7 +81083,7 @@
             },
             {
                 "level": "14",
-                "levelValue": 14.2,
+                "levelValue": 14.3,
                 "notes": {
                     "tap": 660,
                     "hold": 81,
@@ -80480,6 +81092,246 @@
                     "break": 121
                 },
                 "notesDesigner": "ぴちネコ"
+            }
+        ]
+    },
+    {
+        "id": 11856,
+        "name": "MIRA",
+        "type": "DX",
+        "rights": "©Kanaria",
+        "artist": "Kanaria",
+        "genre": "niconicoボーカロイド",
+        "bpm": "148",
+        "version": "舞萌DX 2026",
+        "charts": [
+            {
+                "level": "2",
+                "levelValue": 2.0,
+                "notes": {
+                    "tap": 118,
+                    "hold": 10,
+                    "slide": 4,
+                    "touch": 18,
+                    "break": 2
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "6",
+                "levelValue": 6.0,
+                "notes": {
+                    "tap": 248,
+                    "hold": 12,
+                    "slide": 8,
+                    "touch": 11,
+                    "break": 3
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "9",
+                "levelValue": 9.5,
+                "notes": {
+                    "tap": 236,
+                    "hold": 43,
+                    "slide": 39,
+                    "touch": 8,
+                    "break": 8
+                },
+                "notesDesigner": "カマボコ君"
+            },
+            {
+                "level": "12+",
+                "levelValue": 12.9,
+                "notes": {
+                    "tap": 311,
+                    "hold": 40,
+                    "slide": 49,
+                    "touch": 87,
+                    "break": 53
+                },
+                "notesDesigner": "サファ太"
+            }
+        ]
+    },
+    {
+        "id": 11857,
+        "name": "空回りライブラリ",
+        "type": "DX",
+        "rights": "©2022 DWANGO CO., Ltd.",
+        "artist": "雪乃イト",
+        "genre": "niconicoボーカロイド",
+        "bpm": "130",
+        "version": "舞萌DX 2026",
+        "charts": [
+            {
+                "level": "3",
+                "levelValue": 3.0,
+                "notes": {
+                    "tap": 152,
+                    "hold": 9,
+                    "slide": 4,
+                    "touch": 9,
+                    "break": 6
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "6",
+                "levelValue": 6.5,
+                "notes": {
+                    "tap": 267,
+                    "hold": 16,
+                    "slide": 4,
+                    "touch": 11,
+                    "break": 4
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "9+",
+                "levelValue": 9.7,
+                "notes": {
+                    "tap": 297,
+                    "hold": 32,
+                    "slide": 37,
+                    "touch": 13,
+                    "break": 39
+                },
+                "notesDesigner": "Luxizhel"
+            },
+            {
+                "level": "12+",
+                "levelValue": 12.8,
+                "notes": {
+                    "tap": 484,
+                    "hold": 55,
+                    "slide": 87,
+                    "touch": 17,
+                    "break": 24
+                },
+                "notesDesigner": "はっぴー"
+            }
+        ]
+    },
+    {
+        "id": 11858,
+        "name": "お呪い",
+        "type": "DX",
+        "rights": "©なきそ",
+        "artist": "なきそ",
+        "genre": "niconicoボーカロイド",
+        "bpm": "115",
+        "version": "舞萌DX 2026",
+        "charts": [
+            {
+                "level": "2",
+                "levelValue": 2.0,
+                "notes": {
+                    "tap": 92,
+                    "hold": 7,
+                    "slide": 6,
+                    "touch": 8,
+                    "break": 5
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "6",
+                "levelValue": 6.2,
+                "notes": {
+                    "tap": 205,
+                    "hold": 8,
+                    "slide": 6,
+                    "touch": 6,
+                    "break": 3
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "10",
+                "levelValue": 10.2,
+                "notes": {
+                    "tap": 210,
+                    "hold": 78,
+                    "slide": 10,
+                    "touch": 18,
+                    "break": 21
+                },
+                "notesDesigner": "きょむりん"
+            },
+            {
+                "level": "13",
+                "levelValue": 13.0,
+                "notes": {
+                    "tap": 382,
+                    "hold": 16,
+                    "slide": 73,
+                    "touch": 39,
+                    "break": 39
+                },
+                "notesDesigner": "アマリリス"
+            }
+        ]
+    },
+    {
+        "id": 11859,
+        "name": "ありきたりな恋の歌",
+        "type": "DX",
+        "rights": "©2023 DWANGO CO., Ltd.",
+        "artist": "GYARI",
+        "genre": "niconicoボーカロイド",
+        "bpm": "180",
+        "version": "舞萌DX 2026",
+        "charts": [
+            {
+                "level": "4",
+                "levelValue": 4.0,
+                "notes": {
+                    "tap": 208,
+                    "hold": 8,
+                    "slide": 4,
+                    "touch": 18,
+                    "break": 6
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "7",
+                "levelValue": 7.5,
+                "notes": {
+                    "tap": 343,
+                    "hold": 19,
+                    "slide": 9,
+                    "touch": 12,
+                    "break": 4
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "10",
+                "levelValue": 10.5,
+                "notes": {
+                    "tap": 411,
+                    "hold": 89,
+                    "slide": 25,
+                    "touch": 28,
+                    "break": 24
+                },
+                "notesDesigner": "はっぴー"
+            },
+            {
+                "level": "13+",
+                "levelValue": 13.7,
+                "notes": {
+                    "tap": 503,
+                    "hold": 53,
+                    "slide": 122,
+                    "touch": 136,
+                    "break": 117
+                },
+                "notesDesigner": "鳩ホルダー"
             }
         ]
     },
@@ -80591,7 +81443,7 @@
             },
             {
                 "level": "14",
-                "levelValue": 14.2,
+                "levelValue": 14.3,
                 "notes": {
                     "tap": 474,
                     "hold": 61,
@@ -80651,7 +81503,7 @@
             },
             {
                 "level": "13",
-                "levelValue": 13.5,
+                "levelValue": 13.4,
                 "notes": {
                     "tap": 664,
                     "hold": 59,
@@ -80724,6 +81576,186 @@
         ]
     },
     {
+        "id": 11864,
+        "name": "少女レイ",
+        "type": "DX",
+        "rights": "©2018 mikitoP",
+        "artist": "みきとP",
+        "genre": "niconicoボーカロイド",
+        "bpm": "150",
+        "version": "舞萌DX 2026",
+        "charts": [
+            {
+                "level": "2",
+                "levelValue": 2.0,
+                "notes": {
+                    "tap": 163,
+                    "hold": 11,
+                    "slide": 4,
+                    "touch": 15,
+                    "break": 6
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "6",
+                "levelValue": 6.5,
+                "notes": {
+                    "tap": 296,
+                    "hold": 12,
+                    "slide": 7,
+                    "touch": 27,
+                    "break": 4
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "9+",
+                "levelValue": 9.9,
+                "notes": {
+                    "tap": 324,
+                    "hold": 33,
+                    "slide": 62,
+                    "touch": 13,
+                    "break": 11
+                },
+                "notesDesigner": "鳩ホルダー"
+            },
+            {
+                "level": "12+",
+                "levelValue": 12.9,
+                "notes": {
+                    "tap": 417,
+                    "hold": 47,
+                    "slide": 104,
+                    "touch": 23,
+                    "break": 31
+                },
+                "notesDesigner": "Luxizhel"
+            }
+        ]
+    },
+    {
+        "id": 11865,
+        "name": "少女A",
+        "type": "DX",
+        "rights": "",
+        "artist": "椎名もた",
+        "genre": "niconicoボーカロイド",
+        "bpm": "130",
+        "version": "舞萌DX 2026",
+        "charts": [
+            {
+                "level": "2",
+                "levelValue": 2.0,
+                "notes": {
+                    "tap": 126,
+                    "hold": 9,
+                    "slide": 4,
+                    "touch": 14,
+                    "break": 6
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "6",
+                "levelValue": 6.2,
+                "notes": {
+                    "tap": 238,
+                    "hold": 12,
+                    "slide": 12,
+                    "touch": 14,
+                    "break": 4
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "9+",
+                "levelValue": 9.9,
+                "notes": {
+                    "tap": 287,
+                    "hold": 120,
+                    "slide": 39,
+                    "touch": 8,
+                    "break": 12
+                },
+                "notesDesigner": "アマリリス"
+            },
+            {
+                "level": "13",
+                "levelValue": 13.3,
+                "notes": {
+                    "tap": 686,
+                    "hold": 29,
+                    "slide": 91,
+                    "touch": 15,
+                    "break": 21
+                },
+                "notesDesigner": "はっぴー"
+            }
+        ]
+    },
+    {
+        "id": 11866,
+        "name": "帝国少女",
+        "type": "DX",
+        "rights": "©2017 DWANGO CO., Ltd.",
+        "artist": "R Sound Design",
+        "genre": "niconicoボーカロイド",
+        "bpm": "118",
+        "version": "舞萌DX 2026",
+        "charts": [
+            {
+                "level": "2",
+                "levelValue": 2.0,
+                "notes": {
+                    "tap": 114,
+                    "hold": 10,
+                    "slide": 4,
+                    "touch": 9,
+                    "break": 4
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "6",
+                "levelValue": 6.0,
+                "notes": {
+                    "tap": 195,
+                    "hold": 15,
+                    "slide": 8,
+                    "touch": 27,
+                    "break": 6
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "9",
+                "levelValue": 9.2,
+                "notes": {
+                    "tap": 283,
+                    "hold": 63,
+                    "slide": 26,
+                    "touch": 14,
+                    "break": 3
+                },
+                "notesDesigner": "はっぴー"
+            },
+            {
+                "level": "13",
+                "levelValue": 13.3,
+                "notes": {
+                    "tap": 506,
+                    "hold": 28,
+                    "slide": 93,
+                    "touch": 49,
+                    "break": 21
+                },
+                "notesDesigner": "カマボコホルダー"
+            }
+        ]
+    },
+    {
         "id": 11867,
         "name": "うぇいびー",
         "type": "DX",
@@ -80759,7 +81791,7 @@
             },
             {
                 "level": "10",
-                "levelValue": 10.5,
+                "levelValue": 10.4,
                 "notes": {
                     "tap": 370,
                     "hold": 72,
@@ -80963,7 +81995,7 @@
             },
             {
                 "level": "13+",
-                "levelValue": 13.8,
+                "levelValue": 13.9,
                 "notes": {
                     "tap": 693,
                     "hold": 112,
@@ -81156,6 +82188,246 @@
         ]
     },
     {
+        "id": 11874,
+        "name": "NO ONE YES MAN",
+        "type": "DX",
+        "rights": "©Pigeon Games",
+        "artist": "MYUKKE.",
+        "genre": "ゲームバラエティ",
+        "bpm": "170",
+        "version": "舞萌DX 2026",
+        "charts": [
+            {
+                "level": "3",
+                "levelValue": 3.0,
+                "notes": {
+                    "tap": 150,
+                    "hold": 11,
+                    "slide": 8,
+                    "touch": 6,
+                    "break": 5
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "7+",
+                "levelValue": 7.7,
+                "notes": {
+                    "tap": 260,
+                    "hold": 14,
+                    "slide": 7,
+                    "touch": 28,
+                    "break": 1
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "12",
+                "levelValue": 12.0,
+                "notes": {
+                    "tap": 365,
+                    "hold": 45,
+                    "slide": 60,
+                    "touch": 11,
+                    "break": 40
+                },
+                "notesDesigner": "Jack"
+            },
+            {
+                "level": "13+",
+                "levelValue": 13.9,
+                "notes": {
+                    "tap": 515,
+                    "hold": 73,
+                    "slide": 81,
+                    "touch": 92,
+                    "break": 66
+                },
+                "notesDesigner": "鳩ホルダー & Luxizhel"
+            }
+        ]
+    },
+    {
+        "id": 11875,
+        "name": "Leave All Behind",
+        "type": "DX",
+        "rights": "©Pigeon Games",
+        "artist": "rider",
+        "genre": "ゲームバラエティ",
+        "bpm": "150",
+        "version": "舞萌DX 2026",
+        "charts": [
+            {
+                "level": "3",
+                "levelValue": 3.0,
+                "notes": {
+                    "tap": 127,
+                    "hold": 11,
+                    "slide": 4,
+                    "touch": 13,
+                    "break": 5
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "6+",
+                "levelValue": 6.8,
+                "notes": {
+                    "tap": 214,
+                    "hold": 15,
+                    "slide": 8,
+                    "touch": 28,
+                    "break": 4
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "11",
+                "levelValue": 11.2,
+                "notes": {
+                    "tap": 285,
+                    "hold": 46,
+                    "slide": 38,
+                    "touch": 26,
+                    "break": 38
+                },
+                "notesDesigner": "鳩ホルダー"
+            },
+            {
+                "level": "13+",
+                "levelValue": 13.8,
+                "notes": {
+                    "tap": 501,
+                    "hold": 39,
+                    "slide": 48,
+                    "touch": 60,
+                    "break": 36
+                },
+                "notesDesigner": "Luxizhel"
+            }
+        ]
+    },
+    {
+        "id": 11876,
+        "name": "Retribution ～ Cycle of Redemption ～",
+        "type": "DX",
+        "rights": "©Pigeon Games",
+        "artist": "Ardolf vs. Daily天利 (原曲： nm-y & Kry.exe)",
+        "genre": "ゲームバラエティ",
+        "bpm": "112",
+        "version": "舞萌DX 2026",
+        "charts": [
+            {
+                "level": "6",
+                "levelValue": 6.0,
+                "notes": {
+                    "tap": 336,
+                    "hold": 6,
+                    "slide": 8,
+                    "touch": 17,
+                    "break": 5
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "8",
+                "levelValue": 8.0,
+                "notes": {
+                    "tap": 341,
+                    "hold": 28,
+                    "slide": 6,
+                    "touch": 49,
+                    "break": 5
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "13",
+                "levelValue": 13.0,
+                "notes": {
+                    "tap": 640,
+                    "hold": 57,
+                    "slide": 36,
+                    "touch": 40,
+                    "break": 29
+                },
+                "notesDesigner": "はっぴー"
+            },
+            {
+                "level": "14",
+                "levelValue": 14.4,
+                "notes": {
+                    "tap": 726,
+                    "hold": 100,
+                    "slide": 93,
+                    "touch": 64,
+                    "break": 105
+                },
+                "notesDesigner": "サファ太"
+            }
+        ]
+    },
+    {
+        "id": 11877,
+        "name": "Luminescence",
+        "type": "DX",
+        "rights": "©Pigeon Games",
+        "artist": "米虾Fomiki & 初云CLoudie",
+        "genre": "ゲームバラエティ",
+        "bpm": "184",
+        "version": "舞萌DX 2026",
+        "charts": [
+            {
+                "level": "4",
+                "levelValue": 4.0,
+                "notes": {
+                    "tap": 203,
+                    "hold": 22,
+                    "slide": 4,
+                    "touch": 7,
+                    "break": 5
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "7+",
+                "levelValue": 7.6,
+                "notes": {
+                    "tap": 316,
+                    "hold": 20,
+                    "slide": 16,
+                    "touch": 26,
+                    "break": 2
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "11",
+                "levelValue": 11.2,
+                "notes": {
+                    "tap": 332,
+                    "hold": 78,
+                    "slide": 61,
+                    "touch": 46,
+                    "break": 61
+                },
+                "notesDesigner": "サファ太"
+            },
+            {
+                "level": "13+",
+                "levelValue": 13.8,
+                "notes": {
+                    "tap": 599,
+                    "hold": 40,
+                    "slide": 72,
+                    "touch": 129,
+                    "break": 42
+                },
+                "notesDesigner": "Jack"
+            }
+        ]
+    },
+    {
         "id": 11878,
         "name": "Pixel Galaxy",
         "type": "DX",
@@ -81216,6 +82488,1002 @@
         ]
     },
     {
+        "id": 11880,
+        "name": "CiRCLE CAMPAiGN",
+        "type": "DX",
+        "rights": "",
+        "artist": "サツキ feat.天音かなた",
+        "genre": "maimai",
+        "bpm": "182",
+        "version": "舞萌DX 2027",
+        "charts": [
+            {
+                "level": "4",
+                "levelValue": 4.0,
+                "notes": {
+                    "tap": 223,
+                    "hold": 9,
+                    "slide": 8,
+                    "touch": 6,
+                    "break": 8
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "7+",
+                "levelValue": 7.8,
+                "notes": {
+                    "tap": 337,
+                    "hold": 18,
+                    "slide": 15,
+                    "touch": 28,
+                    "break": 7
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "11",
+                "levelValue": 11.0,
+                "notes": {
+                    "tap": 418,
+                    "hold": 65,
+                    "slide": 54,
+                    "touch": 19,
+                    "break": 63
+                },
+                "notesDesigner": "サファ太"
+            },
+            {
+                "level": "13+",
+                "levelValue": 13.7,
+                "notes": {
+                    "tap": 661,
+                    "hold": 40,
+                    "slide": 188,
+                    "touch": 37,
+                    "break": 39
+                },
+                "notesDesigner": "はっぴー"
+            }
+        ]
+    },
+    {
+        "id": 11881,
+        "name": "Magical Paradox",
+        "type": "DX",
+        "rights": "",
+        "artist": "Mr.Asyu",
+        "genre": "maimai",
+        "bpm": "192",
+        "version": "舞萌DX 2027",
+        "charts": [
+            {
+                "level": "5",
+                "levelValue": 5.0,
+                "notes": {
+                    "tap": 227,
+                    "hold": 30,
+                    "slide": 4,
+                    "touch": 15,
+                    "break": 3
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "8",
+                "levelValue": 8.5,
+                "notes": {
+                    "tap": 319,
+                    "hold": 16,
+                    "slide": 13,
+                    "touch": 46,
+                    "break": 6
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "11+",
+                "levelValue": 11.7,
+                "notes": {
+                    "tap": 365,
+                    "hold": 84,
+                    "slide": 68,
+                    "touch": 47,
+                    "break": 22
+                },
+                "notesDesigner": "Jack"
+            },
+            {
+                "level": "13+",
+                "levelValue": 13.8,
+                "notes": {
+                    "tap": 737,
+                    "hold": 82,
+                    "slide": 102,
+                    "touch": 45,
+                    "break": 86
+                },
+                "notesDesigner": "サファ太"
+            }
+        ]
+    },
+    {
+        "id": 11882,
+        "name": "殿ッ！？ご乱心！？",
+        "type": "DX",
+        "rights": "",
+        "artist": "Shu feat. 天羽しろっぷ",
+        "genre": "maimai",
+        "bpm": "200",
+        "version": "舞萌DX 2027",
+        "charts": [
+            {
+                "level": "6",
+                "levelValue": 6.0,
+                "notes": {
+                    "tap": 258,
+                    "hold": 14,
+                    "slide": 6,
+                    "touch": 13,
+                    "break": 12
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "8",
+                "levelValue": 8.0,
+                "notes": {
+                    "tap": 264,
+                    "hold": 25,
+                    "slide": 12,
+                    "touch": 30,
+                    "break": 14
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "12+",
+                "levelValue": 12.7,
+                "notes": {
+                    "tap": 434,
+                    "hold": 62,
+                    "slide": 53,
+                    "touch": 15,
+                    "break": 69
+                },
+                "notesDesigner": "はっぴー"
+            },
+            {
+                "level": "14",
+                "levelValue": 14.2,
+                "notes": {
+                    "tap": 498,
+                    "hold": 81,
+                    "slide": 98,
+                    "touch": 96,
+                    "break": 112
+                },
+                "notesDesigner": "ぴちネコ"
+            }
+        ]
+    },
+    {
+        "id": 11899,
+        "name": "イーヴィルガール",
+        "type": "DX",
+        "rights": "",
+        "artist": "Fushi feat.吉乃",
+        "genre": "オンゲキCHUNITHM",
+        "bpm": "180",
+        "version": "舞萌DX 2027",
+        "charts": [
+            {
+                "level": "4",
+                "levelValue": 4.0,
+                "notes": {
+                    "tap": 196,
+                    "hold": 15,
+                    "slide": 4,
+                    "touch": 6,
+                    "break": 6
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "7+",
+                "levelValue": 7.8,
+                "notes": {
+                    "tap": 345,
+                    "hold": 18,
+                    "slide": 8,
+                    "touch": 28,
+                    "break": 5
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "11",
+                "levelValue": 11.2,
+                "notes": {
+                    "tap": 438,
+                    "hold": 99,
+                    "slide": 62,
+                    "touch": 18,
+                    "break": 25
+                },
+                "notesDesigner": "ロシェ@ペンギン"
+            },
+            {
+                "level": "13+",
+                "levelValue": 13.8,
+                "notes": {
+                    "tap": 782,
+                    "hold": 128,
+                    "slide": 78,
+                    "touch": 65,
+                    "break": 67
+                },
+                "notesDesigner": "Luxizhel & 鳩ホルダー"
+            }
+        ]
+    },
+    {
+        "id": 11900,
+        "name": "Dazzle hop",
+        "type": "DX",
+        "rights": "",
+        "artist": "Sampling Masters MEGA",
+        "genre": "オンゲキCHUNITHM",
+        "bpm": "220",
+        "version": "舞萌DX 2027",
+        "charts": [
+            {
+                "level": "6",
+                "levelValue": 6.0,
+                "notes": {
+                    "tap": 229,
+                    "hold": 5,
+                    "slide": 11,
+                    "touch": 14,
+                    "break": 14
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "9",
+                "levelValue": 9.0,
+                "notes": {
+                    "tap": 389,
+                    "hold": 12,
+                    "slide": 19,
+                    "touch": 24,
+                    "break": 6
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "12+",
+                "levelValue": 12.8,
+                "notes": {
+                    "tap": 470,
+                    "hold": 98,
+                    "slide": 79,
+                    "touch": 12,
+                    "break": 75
+                },
+                "notesDesigner": "サファ太"
+            },
+            {
+                "level": "14",
+                "levelValue": 14.2,
+                "notes": {
+                    "tap": 593,
+                    "hold": 58,
+                    "slide": 111,
+                    "touch": 78,
+                    "break": 13
+                },
+                "notesDesigner": "はっぴー"
+            }
+        ]
+    },
+    {
+        "id": 11906,
+        "name": "Unwelcome School",
+        "type": "DX",
+        "rights": "© 2025 NEXON Games Co., Ltd. All Rights Reserved.",
+        "artist": "Mitsukiyo「ブルーアーカイブ -Blue Archive-」",
+        "genre": "ゲームバラエティ",
+        "bpm": "180",
+        "version": "舞萌DX 2027",
+        "charts": [
+            {
+                "level": "4",
+                "levelValue": 4.0,
+                "notes": {
+                    "tap": 172,
+                    "hold": 9,
+                    "slide": 4,
+                    "touch": 10,
+                    "break": 9
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "7",
+                "levelValue": 7.2,
+                "notes": {
+                    "tap": 258,
+                    "hold": 12,
+                    "slide": 6,
+                    "touch": 28,
+                    "break": 7
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "10+",
+                "levelValue": 10.7,
+                "notes": {
+                    "tap": 326,
+                    "hold": 76,
+                    "slide": 48,
+                    "touch": 16,
+                    "break": 13
+                },
+                "notesDesigner": "Luxizhel"
+            },
+            {
+                "level": "12",
+                "levelValue": 12.2,
+                "notes": {
+                    "tap": 566,
+                    "hold": 29,
+                    "slide": 95,
+                    "touch": 33,
+                    "break": 22
+                },
+                "notesDesigner": "緑風 犬三郎"
+            },
+            {
+                "level": "14",
+                "levelValue": 14.1,
+                "notes": {
+                    "tap": 706,
+                    "hold": 17,
+                    "slide": 152,
+                    "touch": 37,
+                    "break": 48
+                },
+                "notesDesigner": "はっぴー"
+            }
+        ]
+    },
+    {
+        "id": 11907,
+        "name": "彩りキャンバス",
+        "type": "DX",
+        "rights": "© 2025 NEXON Games Co., Ltd. All Rights Reserved.",
+        "artist": "SUGAR RUSH「ブルーアーカイブ -Blue Archive-」",
+        "genre": "ゲームバラエティ",
+        "bpm": "180",
+        "version": "舞萌DX 2027",
+        "charts": [
+            {
+                "level": "3",
+                "levelValue": 3.0,
+                "notes": {
+                    "tap": 88,
+                    "hold": 13,
+                    "slide": 2,
+                    "touch": 6,
+                    "break": 3
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "6",
+                "levelValue": 6.5,
+                "notes": {
+                    "tap": 169,
+                    "hold": 16,
+                    "slide": 8,
+                    "touch": 11,
+                    "break": 4
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "10",
+                "levelValue": 10.2,
+                "notes": {
+                    "tap": 235,
+                    "hold": 28,
+                    "slide": 30,
+                    "touch": 20,
+                    "break": 15
+                },
+                "notesDesigner": "はっぴー"
+            },
+            {
+                "level": "13",
+                "levelValue": 13.0,
+                "notes": {
+                    "tap": 333,
+                    "hold": 28,
+                    "slide": 56,
+                    "touch": 22,
+                    "break": 27
+                },
+                "notesDesigner": "アマリリス"
+            }
+        ]
+    },
+    {
+        "id": 11908,
+        "name": "死ぬな！",
+        "type": "DX",
+        "rights": "©blowout Inc.",
+        "artist": "こっちのけんと",
+        "genre": "POPSアニメ",
+        "bpm": "220",
+        "version": "舞萌DX 2027",
+        "charts": [
+            {
+                "level": "3",
+                "levelValue": 3.0,
+                "notes": {
+                    "tap": 141,
+                    "hold": 19,
+                    "slide": 4,
+                    "touch": 19,
+                    "break": 6
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "7",
+                "levelValue": 7.5,
+                "notes": {
+                    "tap": 296,
+                    "hold": 11,
+                    "slide": 7,
+                    "touch": 13,
+                    "break": 4
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "9+",
+                "levelValue": 9.8,
+                "notes": {
+                    "tap": 269,
+                    "hold": 48,
+                    "slide": 43,
+                    "touch": 0,
+                    "break": 15
+                },
+                "notesDesigner": "Luxizhel"
+            },
+            {
+                "level": "13",
+                "levelValue": 13.3,
+                "notes": {
+                    "tap": 457,
+                    "hold": 32,
+                    "slide": 64,
+                    "touch": 58,
+                    "break": 30
+                },
+                "notesDesigner": "ロシェ@ペンギン"
+            }
+        ]
+    },
+    {
+        "id": 11909,
+        "name": "どんぐりGAME",
+        "type": "DX",
+        "rights": "©blowout Inc.",
+        "artist": "こっちのけんと",
+        "genre": "POPSアニメ",
+        "bpm": "130",
+        "version": "舞萌DX 2027",
+        "charts": [
+            {
+                "level": "2",
+                "levelValue": 2.0,
+                "notes": {
+                    "tap": 134,
+                    "hold": 13,
+                    "slide": 4,
+                    "touch": 10,
+                    "break": 5
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "6",
+                "levelValue": 6.5,
+                "notes": {
+                    "tap": 207,
+                    "hold": 19,
+                    "slide": 7,
+                    "touch": 28,
+                    "break": 14
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "10",
+                "levelValue": 10.2,
+                "notes": {
+                    "tap": 237,
+                    "hold": 91,
+                    "slide": 33,
+                    "touch": 39,
+                    "break": 20
+                },
+                "notesDesigner": "サファ太"
+            },
+            {
+                "level": "13+",
+                "levelValue": 13.6,
+                "notes": {
+                    "tap": 326,
+                    "hold": 13,
+                    "slide": 189,
+                    "touch": 57,
+                    "break": 23
+                },
+                "notesDesigner": "はっぴー"
+            }
+        ]
+    },
+    {
+        "id": 11911,
+        "name": "Overdose",
+        "type": "DX",
+        "rights": "Licensed by Sony Music Labels Inc. ©Sony Music Publishing (Japan) Inc.",
+        "artist": "なとり",
+        "genre": "POPSアニメ",
+        "bpm": "118",
+        "version": "舞萌DX 2027",
+        "charts": [
+            {
+                "level": "1",
+                "levelValue": 1.0,
+                "notes": {
+                    "tap": 84,
+                    "hold": 10,
+                    "slide": 3,
+                    "touch": 4,
+                    "break": 2
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "6",
+                "levelValue": 6.5,
+                "notes": {
+                    "tap": 181,
+                    "hold": 8,
+                    "slide": 4,
+                    "touch": 11,
+                    "break": 5
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "9+",
+                "levelValue": 9.7,
+                "notes": {
+                    "tap": 214,
+                    "hold": 12,
+                    "slide": 32,
+                    "touch": 12,
+                    "break": 14
+                },
+                "notesDesigner": "Luxizhel"
+            },
+            {
+                "level": "13",
+                "levelValue": 13.0,
+                "notes": {
+                    "tap": 336,
+                    "hold": 23,
+                    "slide": 88,
+                    "touch": 6,
+                    "break": 15
+                },
+                "notesDesigner": "じゃこレモン"
+            }
+        ]
+    },
+    {
+        "id": 11912,
+        "name": "Bring it on",
+        "type": "DX",
+        "rights": "RFMO Records ©A/N",
+        "artist": "ROF-MAO",
+        "genre": "POPSアニメ",
+        "bpm": "143",
+        "version": "舞萌DX 2027",
+        "charts": [
+            {
+                "level": "3",
+                "levelValue": 3.0,
+                "notes": {
+                    "tap": 141,
+                    "hold": 10,
+                    "slide": 6,
+                    "touch": 10,
+                    "break": 7
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "6",
+                "levelValue": 6.5,
+                "notes": {
+                    "tap": 233,
+                    "hold": 10,
+                    "slide": 10,
+                    "touch": 28,
+                    "break": 6
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "10",
+                "levelValue": 10.2,
+                "notes": {
+                    "tap": 281,
+                    "hold": 31,
+                    "slide": 40,
+                    "touch": 29,
+                    "break": 56
+                },
+                "notesDesigner": "ロシェ@ペンギン"
+            },
+            {
+                "level": "13",
+                "levelValue": 13.4,
+                "notes": {
+                    "tap": 572,
+                    "hold": 84,
+                    "slide": 87,
+                    "touch": 59,
+                    "break": 22
+                },
+                "notesDesigner": "Luxizhel"
+            }
+        ]
+    },
+    {
+        "id": 11913,
+        "name": "モニタリング",
+        "type": "DX",
+        "rights": "© Crypton Future Media, INC. www.piapro.net (+piapro logo) © DECO*27 / © OTOIRO",
+        "artist": "DECO*27",
+        "genre": "niconicoボーカロイド",
+        "bpm": "132",
+        "version": "舞萌DX 2027",
+        "charts": [
+            {
+                "level": "3",
+                "levelValue": 3.0,
+                "notes": {
+                    "tap": 123,
+                    "hold": 11,
+                    "slide": 4,
+                    "touch": 8,
+                    "break": 7
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "6",
+                "levelValue": 6.2,
+                "notes": {
+                    "tap": 202,
+                    "hold": 8,
+                    "slide": 9,
+                    "touch": 26,
+                    "break": 3
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "10+",
+                "levelValue": 10.7,
+                "notes": {
+                    "tap": 330,
+                    "hold": 49,
+                    "slide": 60,
+                    "touch": 17,
+                    "break": 17
+                },
+                "notesDesigner": "Jack"
+            },
+            {
+                "level": "11+",
+                "levelValue": 11.8,
+                "notes": {
+                    "tap": 344,
+                    "hold": 26,
+                    "slide": 97,
+                    "touch": 19,
+                    "break": 11
+                },
+                "notesDesigner": "緑風 犬三郎"
+            },
+            {
+                "level": "13",
+                "levelValue": 13.4,
+                "notes": {
+                    "tap": 439,
+                    "hold": 43,
+                    "slide": 102,
+                    "touch": 31,
+                    "break": 31
+                },
+                "notesDesigner": "カマボコ君"
+            }
+        ]
+    },
+    {
+        "id": 11914,
+        "name": "テトリス",
+        "type": "DX",
+        "rights": "©柊マグネタイト　©瀬奈悠太  ©DWANGO Co., Ltd.　重音テト©線/小山乃舞世/(+twindrill logo)",
+        "artist": "柊マグネタイト",
+        "genre": "niconicoボーカロイド",
+        "bpm": "170",
+        "version": "舞萌DX 2027",
+        "charts": [
+            {
+                "level": "4",
+                "levelValue": 4.0,
+                "notes": {
+                    "tap": 218,
+                    "hold": 7,
+                    "slide": 4,
+                    "touch": 9,
+                    "break": 8
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "7",
+                "levelValue": 7.0,
+                "notes": {
+                    "tap": 320,
+                    "hold": 19,
+                    "slide": 8,
+                    "touch": 24,
+                    "break": 8
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "10+",
+                "levelValue": 10.8,
+                "notes": {
+                    "tap": 346,
+                    "hold": 65,
+                    "slide": 60,
+                    "touch": 26,
+                    "break": 64
+                },
+                "notesDesigner": "サファ太"
+            },
+            {
+                "level": "12",
+                "levelValue": 12.0,
+                "notes": {
+                    "tap": 545,
+                    "hold": 20,
+                    "slide": 142,
+                    "touch": 13,
+                    "break": 21
+                },
+                "notesDesigner": "緑風 犬三郎"
+            },
+            {
+                "level": "13+",
+                "levelValue": 13.7,
+                "notes": {
+                    "tap": 618,
+                    "hold": 38,
+                    "slide": 171,
+                    "touch": 55,
+                    "break": 59
+                },
+                "notesDesigner": "Luxizhel"
+            }
+        ]
+    },
+    {
+        "id": 11916,
+        "name": "有頂天ドリーマーズ",
+        "type": "DX",
+        "rights": "©上海アリス幻樂団",
+        "artist": "森羅万象",
+        "genre": "東方Project",
+        "bpm": "188",
+        "version": "舞萌DX 2027",
+        "charts": [
+            {
+                "level": "4",
+                "levelValue": 4.0,
+                "notes": {
+                    "tap": 135,
+                    "hold": 13,
+                    "slide": 4,
+                    "touch": 7,
+                    "break": 4
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "7",
+                "levelValue": 7.2,
+                "notes": {
+                    "tap": 262,
+                    "hold": 14,
+                    "slide": 7,
+                    "touch": 13,
+                    "break": 6
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "10+",
+                "levelValue": 10.8,
+                "notes": {
+                    "tap": 330,
+                    "hold": 56,
+                    "slide": 21,
+                    "touch": 17,
+                    "break": 22
+                },
+                "notesDesigner": "Luxizhel"
+            },
+            {
+                "level": "13",
+                "levelValue": 13.1,
+                "notes": {
+                    "tap": 481,
+                    "hold": 37,
+                    "slide": 74,
+                    "touch": 18,
+                    "break": 35
+                },
+                "notesDesigner": "Jack"
+            }
+        ]
+    },
+    {
+        "id": 11917,
+        "name": "Eureka",
+        "type": "DX",
+        "rights": "© sasakuration",
+        "artist": "sasakure.UK × ArmyTom (w/z Bitplane)",
+        "genre": "ゲームバラエティ",
+        "bpm": "150",
+        "version": "舞萌DX 2027",
+        "charts": [
+            {
+                "level": "3",
+                "levelValue": 3.0,
+                "notes": {
+                    "tap": 172,
+                    "hold": 10,
+                    "slide": 5,
+                    "touch": 6,
+                    "break": 4
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "7+",
+                "levelValue": 7.7,
+                "notes": {
+                    "tap": 262,
+                    "hold": 28,
+                    "slide": 8,
+                    "touch": 24,
+                    "break": 6
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "11+",
+                "levelValue": 11.8,
+                "notes": {
+                    "tap": 294,
+                    "hold": 88,
+                    "slide": 46,
+                    "touch": 23,
+                    "break": 24
+                },
+                "notesDesigner": "サファ太"
+            },
+            {
+                "level": "14",
+                "levelValue": 14.1,
+                "notes": {
+                    "tap": 629,
+                    "hold": 112,
+                    "slide": 72,
+                    "touch": 60,
+                    "break": 34
+                },
+                "notesDesigner": "Luxizhel vs サファ太"
+            }
+        ]
+    },
+    {
+        "id": 11918,
+        "name": "ニルヴの心臓",
+        "type": "DX",
+        "rights": "© sasakuration",
+        "artist": "TJ.hangneil + Atomic Sphere feat.Annabel",
+        "genre": "ゲームバラエティ",
+        "bpm": "256",
+        "version": "舞萌DX 2027",
+        "charts": [
+            {
+                "level": "6",
+                "levelValue": 6.0,
+                "notes": {
+                    "tap": 278,
+                    "hold": 8,
+                    "slide": 12,
+                    "touch": 9,
+                    "break": 4
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "8",
+                "levelValue": 8.0,
+                "notes": {
+                    "tap": 340,
+                    "hold": 15,
+                    "slide": 8,
+                    "touch": 28,
+                    "break": 3
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "12+",
+                "levelValue": 12.7,
+                "notes": {
+                    "tap": 506,
+                    "hold": 97,
+                    "slide": 18,
+                    "touch": 43,
+                    "break": 9
+                },
+                "notesDesigner": "Luxizhel"
+            },
+            {
+                "level": "14",
+                "levelValue": 14.3,
+                "notes": {
+                    "tap": 585,
+                    "hold": 111,
+                    "slide": 72,
+                    "touch": 33,
+                    "break": 79
+                },
+                "notesDesigner": "サファ太"
+            }
+        ]
+    },
+    {
         "id": 11919,
         "name": "エンジェル ドリーム",
         "type": "DX",
@@ -81263,7 +83531,7 @@
             },
             {
                 "level": "13+",
-                "levelValue": 13.7,
+                "levelValue": 13.6,
                 "notes": {
                     "tap": 592,
                     "hold": 56,
@@ -81516,6 +83784,126 @@
         ]
     },
     {
+        "id": 11951,
+        "name": "サイエンス",
+        "type": "DX",
+        "rights": "©3774. 重音テト©線/小山乃舞世/(+twindrill logo)",
+        "artist": "MIMI",
+        "genre": "niconicoボーカロイド",
+        "bpm": "188",
+        "version": "舞萌DX 2027",
+        "charts": [
+            {
+                "level": "4",
+                "levelValue": 4.0,
+                "notes": {
+                    "tap": 162,
+                    "hold": 13,
+                    "slide": 8,
+                    "touch": 8,
+                    "break": 4
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "7+",
+                "levelValue": 7.7,
+                "notes": {
+                    "tap": 356,
+                    "hold": 12,
+                    "slide": 6,
+                    "touch": 26,
+                    "break": 4
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "10",
+                "levelValue": 10.0,
+                "notes": {
+                    "tap": 359,
+                    "hold": 72,
+                    "slide": 47,
+                    "touch": 42,
+                    "break": 12
+                },
+                "notesDesigner": "はっぴー"
+            },
+            {
+                "level": "13",
+                "levelValue": 13.0,
+                "notes": {
+                    "tap": 530,
+                    "hold": 61,
+                    "slide": 93,
+                    "touch": 32,
+                    "break": 34
+                },
+                "notesDesigner": "サファ太"
+            }
+        ]
+    },
+    {
+        "id": 12025,
+        "name": "魔法仕掛けのファンタジア",
+        "type": "DX",
+        "rights": "",
+        "artist": "igel",
+        "genre": "maimai",
+        "bpm": "280",
+        "version": "舞萌DX 2026",
+        "charts": [
+            {
+                "level": "5",
+                "levelValue": 5.0,
+                "notes": {
+                    "tap": 164,
+                    "hold": 15,
+                    "slide": 8,
+                    "touch": 15,
+                    "break": 4
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "8",
+                "levelValue": 8.0,
+                "notes": {
+                    "tap": 248,
+                    "hold": 8,
+                    "slide": 18,
+                    "touch": 15,
+                    "break": 2
+                },
+                "notesDesigner": "-"
+            },
+            {
+                "level": "12",
+                "levelValue": 12.2,
+                "notes": {
+                    "tap": 477,
+                    "hold": 50,
+                    "slide": 50,
+                    "touch": 4,
+                    "break": 36
+                },
+                "notesDesigner": "アマリリス"
+            },
+            {
+                "level": "14+",
+                "levelValue": 14.8,
+                "notes": {
+                    "tap": 620,
+                    "hold": 97,
+                    "slide": 87,
+                    "touch": 105,
+                    "break": 146
+                },
+                "notesDesigner": "lynx magical symphony"
+            }
+        ]
+    },
+    {
         "id": 100018,
         "name": "[協]Love You",
         "type": "SD",
@@ -81534,30 +83922,6 @@
                     "slide": 30,
                     "touch": 0,
                     "break": 6
-                },
-                "notesDesigner": ""
-            }
-        ]
-    },
-    {
-        "id": 100022,
-        "name": "[蔵]In Chaos",
-        "type": "SD",
-        "rights": "",
-        "artist": "Hiro「Crackin’DJ」",
-        "genre": "宴会場",
-        "bpm": "140",
-        "version": "舞萌DX 2024",
-        "charts": [
-            {
-                "level": "14+?",
-                "levelValue": 14.7,
-                "notes": {
-                    "tap": 824,
-                    "hold": 0,
-                    "slide": 110,
-                    "touch": 0,
-                    "break": 9
                 },
                 "notesDesigner": ""
             }
@@ -81606,6 +83970,30 @@
                     "slide": 81,
                     "touch": 0,
                     "break": 34
+                },
+                "notesDesigner": ""
+            }
+        ]
+    },
+    {
+        "id": 100207,
+        "name": "[蛸]時空を超えて久しぶり！",
+        "type": "SD",
+        "rights": "©SEGA",
+        "artist": "アルル(CV 園崎未恵)「ぷよぷよ」",
+        "genre": "宴会場",
+        "bpm": "145",
+        "version": "舞萌DX 2027",
+        "charts": [
+            {
+                "level": "12+?",
+                "levelValue": 12.7,
+                "notes": {
+                    "tap": 478,
+                    "hold": 119,
+                    "slide": 18,
+                    "touch": 20,
+                    "break": 8
                 },
                 "notesDesigner": ""
             }
@@ -82128,54 +84516,6 @@
         ]
     },
     {
-        "id": 110606,
-        "name": "[右]The wheel to the right",
-        "type": "DX",
-        "rights": "",
-        "artist": "Sampling Masters MEGA",
-        "genre": "宴会場",
-        "bpm": "200",
-        "version": "舞萌DX 2024",
-        "charts": [
-            {
-                "level": "14+?",
-                "levelValue": 14.7,
-                "notes": {
-                    "tap": 603,
-                    "hold": 20,
-                    "slide": 185,
-                    "touch": 0,
-                    "break": 200
-                },
-                "notesDesigner": ""
-            }
-        ]
-    },
-    {
-        "id": 110631,
-        "name": "[逆]KING is BACK!!",
-        "type": "DX",
-        "rights": "",
-        "artist": "A-One",
-        "genre": "宴会場",
-        "bpm": "176",
-        "version": "舞萌DX 2024",
-        "charts": [
-            {
-                "level": "13+?",
-                "levelValue": 13.7,
-                "notes": {
-                    "tap": 777,
-                    "hold": 24,
-                    "slide": 138,
-                    "touch": 0,
-                    "break": 96
-                },
-                "notesDesigner": ""
-            }
-        ]
-    },
-    {
         "id": 110647,
         "name": "[協]エイリアンエイリアン",
         "type": "DX",
@@ -82206,6 +84546,42 @@
                     "slide": 59,
                     "touch": 54,
                     "break": 85
+                },
+                "notesDesigner": ""
+            }
+        ]
+    },
+    {
+        "id": 110781,
+        "name": "[協]Seyana. ～何でも言うことを聞いてくれるアカネチャン～",
+        "type": "DX",
+        "rights": "©2018 VOCALOMAKETS Powered by Bumpy Factory Corporation. ©Copyright  2014 AI,Inc. All Rights Reserved. ©AHS Co. Ltd.",
+        "artist": "GYARI",
+        "genre": "宴会場",
+        "bpm": "144",
+        "version": "舞萌DX 2026",
+        "charts": [
+            {
+                "level": "13?",
+                "levelValue": 13.0,
+                "notes": {
+                    "tap": 642,
+                    "hold": 44,
+                    "slide": 41,
+                    "touch": 7,
+                    "break": 49
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "13?",
+                "levelValue": 13.0,
+                "notes": {
+                    "tap": 112,
+                    "hold": 58,
+                    "slide": 0,
+                    "touch": 184,
+                    "break": 142
                 },
                 "notesDesigner": ""
             }
@@ -82668,6 +85044,30 @@
         ]
     },
     {
+        "id": 111545,
+        "name": "[餡]隠密あんみつDX",
+        "type": "DX",
+        "rights": "",
+        "artist": "カルロス袴田 feat. 日南めい, 古川由彩",
+        "genre": "宴会場",
+        "bpm": "155",
+        "version": "舞萌DX 2027",
+        "charts": [
+            {
+                "level": "12+?",
+                "levelValue": 12.7,
+                "notes": {
+                    "tap": 444,
+                    "hold": 10,
+                    "slide": 8,
+                    "touch": 0,
+                    "break": 278
+                },
+                "notesDesigner": ""
+            }
+        ]
+    },
+    {
         "id": 111557,
         "name": "[蛸]不機嫌なスリーカード",
         "type": "DX",
@@ -82794,6 +85194,90 @@
                     "slide": 63,
                     "touch": 50,
                     "break": 61
+                },
+                "notesDesigner": ""
+            }
+        ]
+    },
+    {
+        "id": 111638,
+        "name": "[耐]星界ちゃんと可不ちゃんのおつかい合騒曲",
+        "type": "DX",
+        "rights": "© 2022 DWANGO Co.,Ltd. © KAMITSUBAKI STUDIO",
+        "artist": "南ノ南",
+        "genre": "宴会場",
+        "bpm": "220",
+        "version": "舞萌DX 2026",
+        "charts": [
+            {
+                "level": "14?",
+                "levelValue": 14.0,
+                "notes": {
+                    "tap": 866,
+                    "hold": 21,
+                    "slide": 277,
+                    "touch": 84,
+                    "break": 49
+                },
+                "notesDesigner": ""
+            }
+        ]
+    },
+    {
+        "id": 111670,
+        "name": "[奏]のじゃロリック",
+        "type": "DX",
+        "rights": "",
+        "artist": "なみぐる feat.ちょこ 桃寝ちのい",
+        "genre": "宴会場",
+        "bpm": "160",
+        "version": "舞萌DX 2027",
+        "charts": [
+            {
+                "level": "13?",
+                "levelValue": 13.0,
+                "notes": {
+                    "tap": 577,
+                    "hold": 66,
+                    "slide": 73,
+                    "touch": 17,
+                    "break": 110
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "13?",
+                "levelValue": 13.0,
+                "notes": {
+                    "tap": 581,
+                    "hold": 62,
+                    "slide": 75,
+                    "touch": 23,
+                    "break": 83
+                },
+                "notesDesigner": ""
+            }
+        ]
+    },
+    {
+        "id": 111697,
+        "name": "[音]ラビットホール",
+        "type": "DX",
+        "rights": "© Crypton Future Media, INC. www.piapro.net (+piapro logo) © DECO*27 © OTOIRO",
+        "artist": "DECO*27",
+        "genre": "宴会場",
+        "bpm": "173",
+        "version": "舞萌DX 2027",
+        "charts": [
+            {
+                "level": "13+?",
+                "levelValue": 13.7,
+                "notes": {
+                    "tap": 956,
+                    "hold": 19,
+                    "slide": 120,
+                    "touch": 32,
+                    "break": 68
                 },
                 "notesDesigner": ""
             }
@@ -82974,6 +85458,66 @@
                     "slide": 123,
                     "touch": 28,
                     "break": 25
+                },
+                "notesDesigner": ""
+            }
+        ]
+    },
+    {
+        "id": 111859,
+        "name": "[騒]ありきたりな恋の歌",
+        "type": "DX",
+        "rights": "©2023 DWANGO CO., Ltd.",
+        "artist": "GYARI",
+        "genre": "宴会場",
+        "bpm": "180",
+        "version": "舞萌DX 2026",
+        "charts": [
+            {
+                "level": "13+?",
+                "levelValue": 13.7,
+                "notes": {
+                    "tap": 544,
+                    "hold": 89,
+                    "slide": 77,
+                    "touch": 14,
+                    "break": 24
+                },
+                "notesDesigner": ""
+            },
+            {
+                "level": "13+?",
+                "levelValue": 13.7,
+                "notes": {
+                    "tap": 239,
+                    "hold": 40,
+                    "slide": 67,
+                    "touch": 235,
+                    "break": 263
+                },
+                "notesDesigner": ""
+            }
+        ]
+    },
+    {
+        "id": 111908,
+        "name": "[耐]死ぬな！",
+        "type": "DX",
+        "rights": "©blowout Inc.",
+        "artist": "こっちのけんと",
+        "genre": "宴会場",
+        "bpm": "220",
+        "version": "舞萌DX 2027",
+        "charts": [
+            {
+                "level": "13?",
+                "levelValue": 13.0,
+                "notes": {
+                    "tap": 438,
+                    "hold": 44,
+                    "slide": 64,
+                    "touch": 65,
+                    "break": 61
                 },
                 "notesDesigner": ""
             }

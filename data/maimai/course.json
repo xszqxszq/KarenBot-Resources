@@ -1,6 +1,6 @@
 [
     {
-        "id": 551001,
+        "id": 601001,
         "name": "初段",
         "mode": 1,
         "random": false,
@@ -13,13 +13,13 @@
                 "difficulty": 0
             },
             {
-                "id": 11052,
-                "name": "グリーンライツ・セレナーデ",
+                "id": 10706,
+                "name": "シャルル",
                 "difficulty": 0
             },
             {
-                "id": 10319,
-                "name": "幻想のサテライト",
+                "id": 11202,
+                "name": "物凄いヴァイブスで魔理沙が物凄いラップ",
                 "difficulty": 0
             },
             {
@@ -38,7 +38,7 @@
         }
     },
     {
-        "id": 551002,
+        "id": 601002,
         "name": "二段",
         "mode": 1,
         "random": false,
@@ -51,18 +51,18 @@
                 "difficulty": 1
             },
             {
-                "id": 11136,
-                "name": "Oath Act",
+                "id": 11776,
+                "name": "ゆけむり魂温泉 II",
                 "difficulty": 1
             },
             {
-                "id": 11265,
-                "name": "Alice in 冷凍庫",
+                "id": 11695,
+                "name": "寝起きヤシの木",
                 "difficulty": 1
             },
             {
-                "id": 11697,
-                "name": "ラビットホール",
+                "id": 11726,
+                "name": "Trust",
                 "difficulty": 1
             }
         ],
@@ -76,7 +76,7 @@
         }
     },
     {
-        "id": 551003,
+        "id": 601003,
         "name": "三段",
         "mode": 1,
         "random": false,
@@ -89,18 +89,18 @@
                 "difficulty": 1
             },
             {
-                "id": 11411,
-                "name": "エンヴィーベイビー",
+                "id": 11831,
+                "name": "きゅびずむ",
                 "difficulty": 1
             },
             {
-                "id": 11491,
-                "name": "Luminaria",
+                "id": 535,
+                "name": "色は匂へど散りぬるを",
                 "difficulty": 1
             },
             {
-                "id": 11638,
-                "name": "星界ちゃんと可不ちゃんのおつかい合騒曲",
+                "id": 647,
+                "name": "エイリアンエイリアン",
                 "difficulty": 1
             }
         ],
@@ -114,7 +114,7 @@
         }
     },
     {
-        "id": 551004,
+        "id": 601004,
         "name": "四段",
         "mode": 1,
         "random": false,
@@ -127,13 +127,13 @@
                 "difficulty": 2
             },
             {
-                "id": 11276,
-                "name": "今、誰が為のかがり火へ",
+                "id": 311,
+                "name": "シアワセうさぎ",
                 "difficulty": 2
             },
             {
-                "id": 10535,
-                "name": "色は匂へど散りぬるを",
+                "id": 11765,
+                "name": "愛包ダンスホール",
                 "difficulty": 2
             },
             {
@@ -152,7 +152,7 @@
         }
     },
     {
-        "id": 551005,
+        "id": 601005,
         "name": "五段",
         "mode": 1,
         "random": false,
@@ -160,8 +160,8 @@
         "upper": 0.0,
         "musics": [
             {
-                "id": 579,
-                "name": "ポップミュージックは僕のもの",
+                "id": 599,
+                "name": "踊れオーケストラ",
                 "difficulty": 2
             },
             {
@@ -170,13 +170,13 @@
                 "difficulty": 2
             },
             {
-                "id": 11333,
-                "name": "Southern Cross",
+                "id": 11688,
+                "name": "まっすぐ→→→ストリーム！",
                 "difficulty": 2
             },
             {
-                "id": 11770,
-                "name": "Ultimate taste",
+                "id": 11583,
+                "name": "インターネットサバイバー",
                 "difficulty": 2
             }
         ],
@@ -190,7 +190,7 @@
         }
     },
     {
-        "id": 551006,
+        "id": 601006,
         "name": "六段",
         "mode": 1,
         "random": false,
@@ -198,18 +198,18 @@
         "upper": 0.0,
         "musics": [
             {
-                "id": 439,
-                "name": "最終鬼畜妹・一部声",
+                "id": 11591,
+                "name": "ULTRA SYNERGY MATRIX",
                 "difficulty": 2
             },
             {
-                "id": 11405,
-                "name": "エータ・ベータ・イータ",
+                "id": 750,
+                "name": "初音ミクの激唱",
                 "difficulty": 2
             },
             {
-                "id": 432,
-                "name": "幸せになれる隠しコマンドがあるらしい",
+                "id": 572,
+                "name": "Scream out! -maimai SONIC WASHER Edit-",
                 "difficulty": 2
             },
             {
@@ -228,7 +228,7 @@
         }
     },
     {
-        "id": 551007,
+        "id": 601007,
         "name": "七段",
         "mode": 1,
         "random": false,
@@ -241,18 +241,18 @@
                 "difficulty": 3
             },
             {
-                "id": 634,
-                "name": "GET!! 夢&DREAM",
+                "id": 11261,
+                "name": "雨とペトラ",
                 "difficulty": 3
             },
             {
-                "id": 11580,
-                "name": "解けないように",
+                "id": 732,
+                "name": "LOVE EAST",
                 "difficulty": 3
             },
             {
-                "id": 11767,
-                "name": "デビルじゃないもん",
+                "id": 11727,
+                "name": "ラヴィ",
                 "difficulty": 3
             }
         ],
@@ -266,7 +266,7 @@
         }
     },
     {
-        "id": 551008,
+        "id": 601008,
         "name": "八段",
         "mode": 1,
         "random": false,
@@ -274,18 +274,18 @@
         "upper": 0.0,
         "musics": [
             {
-                "id": 11017,
-                "name": "福宿音屋魂音泉",
+                "id": 11365,
+                "name": "アンビバレンス",
                 "difficulty": 3
             },
             {
-                "id": 11048,
-                "name": "ナイト・オブ・ナイツ (Cranky Remix)",
+                "id": 10204,
+                "name": "ナイト・オブ・ナイツ",
                 "difficulty": 3
             },
             {
-                "id": 11615,
-                "name": "ぽわわん劇場",
+                "id": 11545,
+                "name": "隠密あんみつDX",
                 "difficulty": 3
             },
             {
@@ -304,7 +304,7 @@
         }
     },
     {
-        "id": 551009,
+        "id": 601009,
         "name": "九段",
         "mode": 1,
         "random": false,
@@ -312,8 +312,8 @@
         "upper": 0.0,
         "musics": [
             {
-                "id": 11699,
-                "name": "新人類",
+                "id": 11796,
+                "name": "ウルトラトレーラー",
                 "difficulty": 3
             },
             {
@@ -322,13 +322,13 @@
                 "difficulty": 3
             },
             {
-                "id": 798,
-                "name": "セイクリッド　ルイン",
+                "id": 11776,
+                "name": "ゆけむり魂温泉 II",
                 "difficulty": 3
             },
             {
-                "id": 11496,
-                "name": "Destiny Runner",
+                "id": 446,
+                "name": "GEMINI -M-",
                 "difficulty": 3
             }
         ],
@@ -342,7 +342,7 @@
         }
     },
     {
-        "id": 551010,
+        "id": 601010,
         "name": "十段",
         "mode": 1,
         "random": false,
@@ -350,23 +350,23 @@
         "upper": 0.0,
         "musics": [
             {
-                "id": 840,
-                "name": "Imperishable Night 2006 (2016 Refine)",
+                "id": 682,
+                "name": "人生リセットボタン",
                 "difficulty": 3
             },
             {
-                "id": 11207,
-                "name": "Ether Strike",
+                "id": 11536,
+                "name": "Ether Second",
                 "difficulty": 3
             },
             {
-                "id": 11412,
-                "name": "初音天地開闢神話",
+                "id": 10602,
+                "name": "taboo tears you up",
                 "difficulty": 3
             },
             {
-                "id": 227,
-                "name": "Garakuta Doll Play",
+                "id": 379,
+                "name": "Caliburne ～Story of the Legendary sword～",
                 "difficulty": 3
             }
         ],
@@ -380,7 +380,7 @@
         }
     },
     {
-        "id": 551101,
+        "id": 601101,
         "name": "真初段",
         "mode": 2,
         "random": false,
@@ -393,13 +393,13 @@
                 "difficulty": 3
             },
             {
-                "id": 11133,
-                "name": "Catch the Wave",
+                "id": 11603,
+                "name": "つるぺったん",
                 "difficulty": 3
             },
             {
-                "id": 759,
-                "name": "サドマミホリック",
+                "id": 11839,
+                "name": "ももいろの鍵",
                 "difficulty": 3
             },
             {
@@ -418,7 +418,7 @@
         }
     },
     {
-        "id": 551102,
+        "id": 601102,
         "name": "真二段",
         "mode": 2,
         "random": false,
@@ -431,8 +431,8 @@
                 "difficulty": 3
             },
             {
-                "id": 11199,
-                "name": "悪戯センセーション",
+                "id": 11362,
+                "name": "響け！CHIREI MY WAY!",
                 "difficulty": 3
             },
             {
@@ -441,8 +441,8 @@
                 "difficulty": 2
             },
             {
-                "id": 11532,
-                "name": "ヱデン",
+                "id": 11198,
+                "name": "アスノヨゾラ哨戒班",
                 "difficulty": 3
             }
         ],
@@ -456,7 +456,7 @@
         }
     },
     {
-        "id": 551103,
+        "id": 601103,
         "name": "真三段",
         "mode": 2,
         "random": false,
@@ -464,8 +464,8 @@
         "upper": 0.0,
         "musics": [
             {
-                "id": 11599,
-                "name": "まにまに",
+                "id": 11260,
+                "name": "ネガティブ進化論",
                 "difficulty": 3
             },
             {
@@ -479,8 +479,8 @@
                 "difficulty": 2
             },
             {
-                "id": 709,
-                "name": "アウターサイエンス",
+                "id": 726,
+                "name": "アンノウン・マザーグース",
                 "difficulty": 3
             }
         ],
@@ -494,7 +494,7 @@
         }
     },
     {
-        "id": 551104,
+        "id": 601104,
         "name": "真四段",
         "mode": 2,
         "random": false,
@@ -502,19 +502,19 @@
         "upper": 0.0,
         "musics": [
             {
-                "id": 11715,
-                "name": "ライアーダンサー",
+                "id": 764,
+                "name": "フィクサー",
+                "difficulty": 3
+            },
+            {
+                "id": 11341,
+                "name": "紅星ミゼラブル～廃憶編",
                 "difficulty": 3
             },
             {
                 "id": 581,
                 "name": "ねぇ、壊れタ人形ハ何処へ棄テらレるノ？",
                 "difficulty": 2
-            },
-            {
-                "id": 204,
-                "name": "ナイト・オブ・ナイツ",
-                "difficulty": 3
             },
             {
                 "id": 453,
@@ -532,7 +532,7 @@
         }
     },
     {
-        "id": 551105,
+        "id": 601105,
         "name": "真五段",
         "mode": 2,
         "random": false,
@@ -540,8 +540,8 @@
         "upper": 0.0,
         "musics": [
             {
-                "id": 11583,
-                "name": "インターネットサバイバー",
+                "id": 10404,
+                "name": "響縁",
                 "difficulty": 3
             },
             {
@@ -555,8 +555,8 @@
                 "difficulty": 3
             },
             {
-                "id": 673,
-                "name": "咲キ誇レ常世ノ華",
+                "id": 11724,
+                "name": "Everybody Say HARDCORE TANO*C",
                 "difficulty": 3
             }
         ],
@@ -570,7 +570,7 @@
         }
     },
     {
-        "id": 551106,
+        "id": 601106,
         "name": "真六段",
         "mode": 2,
         "random": false,
@@ -578,13 +578,13 @@
         "upper": 0.0,
         "musics": [
             {
-                "id": 11316,
-                "name": "We Are Us",
-                "difficulty": 3
+                "id": 11763,
+                "name": "ダーリンダンス",
+                "difficulty": 4
             },
             {
-                "id": 11710,
-                "name": "サイバーサンダーサイダー",
+                "id": 11770,
+                "name": "Ultimate taste",
                 "difficulty": 3
             },
             {
@@ -593,8 +593,8 @@
                 "difficulty": 4
             },
             {
-                "id": 700,
-                "name": "疾走あんさんぶる",
+                "id": 154,
+                "name": "DO RORO DERODERO ON DO RORO",
                 "difficulty": 3
             }
         ],
@@ -608,7 +608,7 @@
         }
     },
     {
-        "id": 551107,
+        "id": 601107,
         "name": "真七段",
         "mode": 2,
         "random": false,
@@ -616,18 +616,18 @@
         "upper": 0.0,
         "musics": [
             {
-                "id": 11460,
-                "name": "Neon Kingdom",
+                "id": 11232,
+                "name": "Never Give Up!",
+                "difficulty": 4
+            },
+            {
+                "id": 223,
+                "name": "夜咄ディセイブ",
                 "difficulty": 3
             },
             {
-                "id": 11208,
-                "name": "Cyaegha",
-                "difficulty": 3
-            },
-            {
-                "id": 451,
-                "name": "頓珍漢の宴",
+                "id": 11807,
+                "name": "ウタヒメナイトストーム",
                 "difficulty": 3
             },
             {
@@ -646,7 +646,7 @@
         }
     },
     {
-        "id": 551108,
+        "id": 601108,
         "name": "真八段",
         "mode": 2,
         "random": false,
@@ -659,8 +659,8 @@
                 "difficulty": 3
             },
             {
-                "id": 11213,
-                "name": "Arty Party",
+                "id": 592,
+                "name": "Sakura Fubuki",
                 "difficulty": 3
             },
             {
@@ -669,8 +669,8 @@
                 "difficulty": 4
             },
             {
-                "id": 556,
-                "name": "夜明けまであと３秒",
+                "id": 191,
+                "name": "脳漿炸裂ガール",
                 "difficulty": 3
             }
         ],
@@ -684,7 +684,7 @@
         }
     },
     {
-        "id": 551109,
+        "id": 601109,
         "name": "真九段",
         "mode": 2,
         "random": false,
@@ -692,8 +692,8 @@
         "upper": 0.0,
         "musics": [
             {
-                "id": 11675,
-                "name": "勦滅",
+                "id": 11299,
+                "name": "NAGAREBOSHI☆ROCKET",
                 "difficulty": 3
             },
             {
@@ -707,8 +707,8 @@
                 "difficulty": 4
             },
             {
-                "id": 11687,
-                "name": "MarbleBlue.",
+                "id": 11315,
+                "name": "Falsum Atlantis.",
                 "difficulty": 3
             }
         ],
@@ -722,7 +722,7 @@
         }
     },
     {
-        "id": 551110,
+        "id": 601110,
         "name": "真十段",
         "mode": 2,
         "random": false,
@@ -730,14 +730,14 @@
         "upper": 0.0,
         "musics": [
             {
-                "id": 11295,
-                "name": "脳天直撃",
+                "id": 11307,
+                "name": "Yorugao",
                 "difficulty": 3
             },
             {
-                "id": 11026,
-                "name": "TEmPTaTiON",
-                "difficulty": 3
+                "id": 365,
+                "name": "ガラテアの螺旋",
+                "difficulty": 4
             },
             {
                 "id": 11470,
@@ -745,8 +745,8 @@
                 "difficulty": 3
             },
             {
-                "id": 11619,
-                "name": "KHYMΞXΛ",
+                "id": 746,
+                "name": "larva",
                 "difficulty": 3
             }
         ],
@@ -760,16 +760,16 @@
         }
     },
     {
-        "id": 551111,
-        "name": "真皆伝",
+        "id": 601111,
+        "name": "真皆传",
         "mode": 2,
         "random": false,
         "lower": 0.0,
         "upper": 0.0,
         "musics": [
             {
-                "id": 11223,
-                "name": "Heavenly Blast",
+                "id": 773,
+                "name": "SILENT BLUE",
                 "difficulty": 3
             },
             {
@@ -798,8 +798,8 @@
         }
     },
     {
-        "id": 551112,
-        "name": "裏皆伝",
+        "id": 601112,
+        "name": "里皆传",
         "mode": 2,
         "random": false,
         "lower": 0.0,
@@ -811,8 +811,8 @@
                 "difficulty": 4
             },
             {
-                "id": 11612,
-                "name": "Latent Kingdom",
+                "id": 11818,
+                "name": "World's end BLACKBOX",
                 "difficulty": 3
             },
             {
@@ -836,7 +836,7 @@
         }
     },
     {
-        "id": 552201,
+        "id": 602201,
         "name": "EXPERT初級",
         "mode": 3,
         "random": true,
@@ -853,7 +853,7 @@
         }
     },
     {
-        "id": 552202,
+        "id": 602202,
         "name": "EXPERT中級",
         "mode": 3,
         "random": true,
@@ -870,12 +870,12 @@
         }
     },
     {
-        "id": 552203,
+        "id": 602203,
         "name": "EXPERT上級",
         "mode": 3,
         "random": true,
         "lower": 11.7,
-        "upper": 12.6,
+        "upper": 12.5,
         "musics": [],
         "life": 500,
         "recover": 50,
@@ -887,11 +887,11 @@
         }
     },
     {
-        "id": 552204,
+        "id": 602204,
         "name": "EXPERT超上級",
         "mode": 3,
         "random": true,
-        "lower": 12.7,
+        "lower": 12.6,
         "upper": 13.9,
         "musics": [],
         "life": 400,
@@ -904,7 +904,7 @@
         }
     },
     {
-        "id": 552301,
+        "id": 602301,
         "name": "MASTER初級",
         "mode": 3,
         "random": true,
@@ -921,7 +921,7 @@
         }
     },
     {
-        "id": 552302,
+        "id": 602302,
         "name": "MASTER中級",
         "mode": 3,
         "random": true,
@@ -938,7 +938,7 @@
         }
     },
     {
-        "id": 552303,
+        "id": 602303,
         "name": "MASTER上級",
         "mode": 3,
         "random": true,
@@ -955,7 +955,7 @@
         }
     },
     {
-        "id": 552304,
+        "id": 602304,
         "name": "MASTER超上級",
         "mode": 3,
         "random": true,
