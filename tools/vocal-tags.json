@@ -6565,6 +6565,21 @@
       "needs_review": false,
       "note": "THBWiki：ってゐ！～因幡総動員～ 石鹸屋版",
       "reviewed_at": "2026-12-24"
+    },
+    "フラグメンツ-t.v.maimaiedit-::発熱巫女~ず": {
+      "name": "フラグメンツ -T.V. maimai edit-",
+      "artist": "発熱巫女~ず",
+      "humans": [
+        "capo"
+      ],
+      "producers": [
+        "発熱巫女~ず"
+      ],
+      "kind": "human",
+      "source": "llm",
+      "needs_review": false,
+      "note": "THBWiki 未命中 maimai edit 版；発熱巫女～ず 主唱 capo",
+      "reviewed_at": "2026-12-24"
     }
   },
   "no_split_names": [
