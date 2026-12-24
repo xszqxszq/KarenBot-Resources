@@ -86,9 +86,9 @@ for kind, a, b in clusters:
 with open(TOOLS + "/reports/artist-inventory.tsv", "w", encoding="utf-8", newline="\n") as f:
     f.write('count\tgenres\ttoken\traw_forms\tsongs\n')
     for t, v in sorted(tokens.items(), key=lambda kv: -kv[1]["count"]):
-        songs = " | ".join(v["songs"])
-        songs = " | ".join(v["songs"])
-        f.write(str(v["count"]) + chr(9) + ",".join(f"{g}:{n}" for g,n in v["genres"].most_common()) + chr(9) + t + chr(9) + " | ".join(f"{r}×{n}" for r,n in v["raw"].most_common()) + chr(9) + songs + chr(10))
+        song_list = " | ".join(v["songs"])
+        song_list = " | ".join(v["songs"])
+        f.write(str(v["count"]) + chr(9) + ",".join(f"{g}:{n}" for g,n in v["genres"].most_common()) + chr(9) + t + chr(9) + " | ".join(f"{r}×{n}" for r,n in v["raw"].most_common()) + chr(9) + song_list + chr(10))
 with open(TOOLS + "/reports/artist-decorated-examples.txt", "w", encoding="utf-8", newline="\n") as f:
     for name, rx in FORMS.items():
         f.write(f"== {name} ==\n")
