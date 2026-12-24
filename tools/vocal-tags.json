@@ -5709,6 +5709,830 @@
       "vocadb_name": "抜錨",
       "vocadb_candidates": 2,
       "note": ""
+    },
+    "物凄い勢いでけーねが物凄いうた::halozy": {
+      "name": "物凄い勢いでけーねが物凄いうた",
+      "artist": "Halozy",
+      "humans": [
+        "ななひら"
+      ],
+      "producers": [
+        "Halozy"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：物凄いベスト",
+      "reviewed_at": "2026-12-24"
+    },
+    "badapple!!feat.nomico::masayoshiminoshima": {
+      "name": "Bad Apple!! feat.nomico",
+      "artist": "Masayoshi Minoshima",
+      "humans": [
+        "nomico"
+      ],
+      "producers": [
+        "Masayoshi Minoshima"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：Lovelight",
+      "reviewed_at": "2026-12-24"
+    },
+    "diveintothesky~initialized~::a-one": {
+      "name": "Dive into The Sky ～initialized～",
+      "artist": "A-One",
+      "humans": [
+        "Nana Takahashi"
+      ],
+      "producers": [
+        "A-One"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：KARMA SCREEN",
+      "reviewed_at": "2026-12-24"
+    },
+    "driveyourfire::a-one": {
+      "name": "Drive Your Fire",
+      "artist": "A-One",
+      "humans": [
+        "あき",
+        "越田Rute隆人"
+      ],
+      "producers": [
+        "A-One"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：A-One ALL TIME BEST Ⅰ ～NON STOP MEGA MIX～",
+      "reviewed_at": "2026-12-24"
+    },
+    "hanipaganda::暁records": {
+      "name": "HANIPAGANDA",
+      "artist": "暁Records",
+      "humans": [
+        "Stack"
+      ],
+      "producers": [
+        "暁Records"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：HANIPAGANDA",
+      "reviewed_at": "2026-12-24"
+    },
+    "idoratrizeworld::a-one": {
+      "name": "Idoratrize World",
+      "artist": "A-One",
+      "humans": [
+        "あき",
+        "越田Rute隆人"
+      ],
+      "producers": [
+        "A-One"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：Idoratrize World",
+      "reviewed_at": "2026-12-24"
+    },
+    "jimangshot::じまんぐ": {
+      "name": "Jimang Shot",
+      "artist": "じまんぐ",
+      "humans": [
+        "じまんぐ"
+      ],
+      "producers": [
+        "じまんぐ"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：流麗祭彩",
+      "reviewed_at": "2026-12-24"
+    },
+    "loveeast::暁records": {
+      "name": "LOVE EAST",
+      "artist": "暁Records",
+      "humans": [
+        "Stack"
+      ],
+      "producers": [
+        "暁Records"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：東方PARTYBOX03",
+      "reviewed_at": "2026-12-24"
+    },
+    "moneymoney::暁records": {
+      "name": "Money Money",
+      "artist": "暁Records",
+      "humans": [
+        "Stack"
+      ],
+      "producers": [
+        "暁Records"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：Money Money",
+      "reviewed_at": "2026-12-24"
+    },
+    "noroutine::a-one": {
+      "name": "No Routine",
+      "artist": "A-One",
+      "humans": [
+        "越田Rute隆人"
+      ],
+      "producers": [
+        "A-One"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：THE BEST OF NON-STOP TOHO EUROBEAT 2012-2013",
+      "reviewed_at": "2026-12-24"
+    },
+    "oathact::暁records": {
+      "name": "Oath Act",
+      "artist": "暁Records",
+      "humans": [
+        "Stack"
+      ],
+      "producers": [
+        "暁Records"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：Lovely Faith -to the beginning 02-",
+      "reviewed_at": "2026-12-24"
+    },
+    "phantasmbrigade::silverforest": {
+      "name": "Phantasm Brigade",
+      "artist": "Silver Forest",
+      "humans": [
+        "さゆり"
+      ],
+      "producers": [
+        "Silver Forest"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：Phantasm Brigade",
+      "reviewed_at": "2026-12-24"
+    },
+    "prismatic::cielarc": {
+      "name": "Prismatic",
+      "artist": "CielArc",
+      "humans": [
+        "ゆずり"
+      ],
+      "producers": [
+        "CielArc"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：Prismatic（CielArc）",
+      "reviewed_at": "2026-12-24"
+    },
+    "sweetlittlesister::silverforest": {
+      "name": "sweet little sister",
+      "artist": "Silver Forest",
+      "humans": [
+        "さゆり"
+      ],
+      "producers": [
+        "Silver Forest"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：紅き月のアリア",
+      "reviewed_at": "2026-12-24"
+    },
+    "warning×warning×warning::暁records": {
+      "name": "WARNING×WARNING×WARNING",
+      "artist": "暁Records",
+      "humans": [
+        "Stack"
+      ],
+      "producers": [
+        "暁Records"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：WARNING×WARNING×WARNING -to the beginning 05-",
+      "reviewed_at": "2026-12-24"
+    },
+    "whitetravelinggirl::a-one": {
+      "name": "White Traveling Girl",
+      "artist": "A-One",
+      "humans": [
+        "あき"
+      ],
+      "producers": [
+        "A-One"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：A-One 音ゲーBEST！！",
+      "reviewed_at": "2026-12-24"
+    },
+    "witchesnight::liztriangle": {
+      "name": "Witches night",
+      "artist": "Liz Triangle",
+      "humans": [
+        "lily-an"
+      ],
+      "producers": [
+        "Liz Triangle"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：STARTER LIZ TRIANGLE BEST",
+      "reviewed_at": "2026-12-24"
+    },
+    "さよならヒストリー::森羅万象": {
+      "name": "さよならヒストリー",
+      "artist": "森羅万象",
+      "humans": [
+        "あやぽんず＊",
+        "あよ"
+      ],
+      "producers": [
+        "森羅万象"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：ぽっぷ（森羅万象）",
+      "reviewed_at": "2026-12-24"
+    },
+    "つるぺったん::silverforest": {
+      "name": "つるぺったん",
+      "artist": "Silver Forest",
+      "humans": [
+        "さゆり"
+      ],
+      "producers": [
+        "Silver Forest"
+      ],
+      "kind": "human",
+      "source": "llm",
+      "needs_review": false,
+      "note": "THBWiki 命中器乐专辑；原曲为さゆり演唱",
+      "reviewed_at": "2026-12-24"
+    },
+    "みんなの::豚乙女": {
+      "name": "みんなの",
+      "artist": "豚乙女",
+      "humans": [
+        "ランコ"
+      ],
+      "producers": [
+        "豚乙女"
+      ],
+      "kind": "human",
+      "source": "llm",
+      "needs_review": false,
+      "note": "THBWiki 未命中；豚乙女 主唱ランコ",
+      "reviewed_at": "2026-12-24"
+    },
+    "もうみんなしねばいいのに::谷屋楽": {
+      "name": "もうみんなしねばいいのに",
+      "artist": "谷屋楽",
+      "humans": [
+        "miko"
+      ],
+      "producers": [
+        "谷屋楽"
+      ],
+      "kind": "human",
+      "source": "llm",
+      "needs_review": false,
+      "note": "THBWiki 命中的是翻唱专辑；原版 miko",
+      "reviewed_at": "2026-12-24"
+    },
+    "ゆけむり魂温泉ii::魂音泉": {
+      "name": "ゆけむり魂温泉 II",
+      "artist": "魂音泉",
+      "humans": [
+        "ｙｔｒ"
+      ],
+      "producers": [
+        "魂音泉"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：Elysion II：TOHO Geek",
+      "reviewed_at": "2026-12-24"
+    },
+    "アマノジャクリバースfeat.ytr::魂音泉": {
+      "name": "アマノジャクリバース feat. ｙｔｒ",
+      "artist": "魂音泉",
+      "humans": [
+        "ｙｔｒ"
+      ],
+      "producers": [
+        "魂音泉"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：THE SELECTED WORKS OF TAMAONSEN 3",
+      "reviewed_at": "2026-12-24"
+    },
+    "ケロ9destiny::silverforest": {
+      "name": "ケロ⑨destiny",
+      "artist": "Silver Forest",
+      "humans": [
+        "さゆり"
+      ],
+      "producers": [
+        "Silver Forest"
+      ],
+      "kind": "human",
+      "source": "llm",
+      "needs_review": false,
+      "note": "原版演唱さゆり；THBWiki 命中的是めらみぽっぷ重录版",
+      "reviewed_at": "2026-12-24"
+    },
+    "スカーレット警察のゲットーパトロール24時::七条レタスグループ": {
+      "name": "スカーレット警察のゲットーパトロール24時",
+      "artist": "七条レタスグループ",
+      "humans": [
+        "96",
+        "miko",
+        "小紺ココ",
+        "岩杉夏"
+      ],
+      "producers": [
+        "七条レタスグループ"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：スカーレット警察・総集編 春の特別警戒スペシャル",
+      "reviewed_at": "2026-12-24"
+    },
+    "ソリッド::豚乙女": {
+      "name": "ソリッド",
+      "artist": "豚乙女",
+      "humans": [
+        "ランコ"
+      ],
+      "producers": [
+        "豚乙女"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：大貧民",
+      "reviewed_at": "2026-12-24"
+    },
+    "トランスダンスアナーキー::暁records": {
+      "name": "トランスダンスアナーキー",
+      "artist": "暁Records",
+      "humans": [
+        "Stack"
+      ],
+      "producers": [
+        "暁Records"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：Metamorphosis",
+      "reviewed_at": "2026-12-24"
+    },
+    "ハウリング::liztriangle": {
+      "name": "ハウリング",
+      "artist": "Liz Triangle",
+      "humans": [
+        "lily-an"
+      ],
+      "producers": [
+        "Liz Triangle"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：Yellow（同人专辑）",
+      "reviewed_at": "2026-12-24"
+    },
+    "三妖精sayya!!!::森羅万象": {
+      "name": "三妖精SAY YA!!!",
+      "artist": "森羅万象",
+      "humans": [
+        "あやぽんず＊",
+        "あよ"
+      ],
+      "producers": [
+        "森羅万象"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：ぽっぷ（森羅万象）",
+      "reviewed_at": "2026-12-24"
+    },
+    "下克上々::豚乙女": {
+      "name": "下克上々",
+      "artist": "豚乙女",
+      "humans": [
+        "ランコ"
+      ],
+      "producers": [
+        "豚乙女"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：豚BEST3 大盛りチャレンジ",
+      "reviewed_at": "2026-12-24"
+    },
+    "今、誰が為のかがり火へ::幽閉サテライト(produce:嵯峨飛鳥arranged:iceon)": {
+      "name": "今、誰が為のかがり火へ",
+      "artist": "幽閉サテライト(Produce:嵯峨飛鳥 Arranged:Iceon)",
+      "humans": [
+        "Senya"
+      ],
+      "producers": [
+        "幽閉サテライト(Produce:嵯峨飛鳥 Arranged:Iceon)"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：今、誰が為のかがり火へ",
+      "reviewed_at": "2026-12-24"
+    },
+    "儚きもの人間::豚乙女": {
+      "name": "儚きもの人間",
+      "artist": "豚乙女",
+      "humans": [
+        "ランコ"
+      ],
+      "producers": [
+        "豚乙女"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：りていく+",
+      "reviewed_at": "2026-12-24"
+    },
+    "全力ハッピーライフ::森羅万象": {
+      "name": "全力ハッピーライフ",
+      "artist": "森羅万象",
+      "humans": [
+        "あやぽんず＊"
+      ],
+      "producers": [
+        "森羅万象"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：SOUND VOLTEX×東方Project ULTIMATE COMPILATION REITAISAI 15th",
+      "reviewed_at": "2026-12-24"
+    },
+    "囲い無き世は一期の月影::豚乙女": {
+      "name": "囲い無き世は一期の月影",
+      "artist": "豚乙女",
+      "humans": [
+        "ランコ"
+      ],
+      "producers": [
+        "豚乙女"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：りていく+",
+      "reviewed_at": "2026-12-24"
+    },
+    "大輪の魂(feat.ao,司芭扶)::魂音泉": {
+      "name": "大輪の魂 (feat. AO, 司芭扶)",
+      "artist": "魂音泉",
+      "humans": [
+        "AO",
+        "たま",
+        "司芭扶"
+      ],
+      "producers": [
+        "魂音泉"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：Soul Flower",
+      "reviewed_at": "2026-12-24"
+    },
+    "天狗の落とし文feat.ytr::魂音泉": {
+      "name": "天狗の落とし文 feat. ｙｔｒ",
+      "artist": "魂音泉",
+      "humans": [
+        "天狗の落とし文ｙｔｒ"
+      ],
+      "producers": [
+        "魂音泉"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "曲名自带 feat.",
+      "reviewed_at": "2026-12-24"
+    },
+    "幻想のサテライト::豚乙女": {
+      "name": "幻想のサテライト",
+      "artist": "豚乙女",
+      "humans": [
+        "ランコ"
+      ],
+      "producers": [
+        "豚乙女"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：幻想ホモ・ルーデンス",
+      "reviewed_at": "2026-12-24"
+    },
+    "幽闇に目醒めしは::セブンスヘブンmaxion": {
+      "name": "幽闇に目醒めしは",
+      "artist": "セブンスヘブンMAXION",
+      "humans": [
+        "おだちえり"
+      ],
+      "producers": [
+        "セブンスヘブンMAXION"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：FormerFrontier1+2",
+      "reviewed_at": "2026-12-24"
+    },
+    "待チ人ハ来ズ。::豚乙女": {
+      "name": "待チ人ハ来ズ。",
+      "artist": "豚乙女",
+      "humans": [
+        "ランコ"
+      ],
+      "producers": [
+        "豚乙女"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：りていく+",
+      "reviewed_at": "2026-12-24"
+    },
+    "悪戯センセーション::森羅万象": {
+      "name": "悪戯センセーション",
+      "artist": "森羅万象",
+      "humans": [
+        "あやぽんず＊"
+      ],
+      "producers": [
+        "森羅万象"
+      ],
+      "kind": "human",
+      "source": "llm",
+      "needs_review": false,
+      "note": "THBWiki 条目缺演唱字段；森羅万象主唱",
+      "reviewed_at": "2026-12-24"
+    },
+    "月に叢雲華に風::幽閉サテライト(produce:嵯峨飛鳥arranged:iceon)": {
+      "name": "月に叢雲華に風",
+      "artist": "幽閉サテライト(Produce:嵯峨飛鳥 Arranged:Iceon)",
+      "humans": [
+        "Senya"
+      ],
+      "producers": [
+        "幽閉サテライト(Produce:嵯峨飛鳥 Arranged:Iceon)"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：月に叢雲華に風",
+      "reviewed_at": "2026-12-24"
+    },
+    "有頂天ドリーマーズ::森羅万象": {
+      "name": "有頂天ドリーマーズ",
+      "artist": "森羅万象",
+      "humans": [
+        "あやぽんず＊"
+      ],
+      "producers": [
+        "森羅万象"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：エモ",
+      "reviewed_at": "2026-12-24"
+    },
+    "東方妖々夢~themaximummovingabout~::石鹸屋": {
+      "name": "東方妖々夢 ～the maximum moving about～",
+      "artist": "石鹸屋",
+      "humans": [
+        "厚志",
+        "秀三"
+      ],
+      "producers": [
+        "石鹸屋"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：東方ファイブスター",
+      "reviewed_at": "2026-12-24"
+    },
+    "橙の幻想郷音頭::発熱巫女~ず": {
+      "name": "橙の幻想郷音頭",
+      "artist": "発熱巫女～ず",
+      "humans": [
+        "capo"
+      ],
+      "producers": [
+        "発熱巫女～ず"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：eclipse I",
+      "reviewed_at": "2026-12-24"
+    },
+    "泡沫、哀のまほろば::幽閉サテライト(produce:嵯峨飛鳥arranged:iceon)": {
+      "name": "泡沫、哀のまほろば",
+      "artist": "幽閉サテライト(Produce:嵯峨飛鳥 Arranged:Iceon)",
+      "humans": [
+        "Senya"
+      ],
+      "producers": [
+        "幽閉サテライト(Produce:嵯峨飛鳥 Arranged:Iceon)"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：泡沫、哀のまほろば",
+      "reviewed_at": "2026-12-24"
+    },
+    "無間嫉妬劇場『666』::森羅万象": {
+      "name": "無間嫉妬劇場『666』",
+      "artist": "森羅万象",
+      "humans": [
+        "あやぽんず＊",
+        "あよ"
+      ],
+      "producers": [
+        "森羅万象"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：エモ",
+      "reviewed_at": "2026-12-24"
+    },
+    "物凄いヴァイブスで魔理沙が物凄いラップ::魂音泉": {
+      "name": "物凄いヴァイブスで魔理沙が物凄いラップ",
+      "artist": "魂音泉",
+      "humans": [
+        "ｙｔｒ"
+      ],
+      "producers": [
+        "魂音泉"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：Elysion II：TOHO Geek",
+      "reviewed_at": "2026-12-24"
+    },
+    "紅に染まる恋の花::幽閉サテライト(produce:嵯峨飛鳥arranged:iceon)": {
+      "name": "紅に染まる恋の花",
+      "artist": "幽閉サテライト(Produce:嵯峨飛鳥 Arranged:Iceon)",
+      "humans": [
+        "Marcia"
+      ],
+      "producers": [
+        "幽閉サテライト(Produce:嵯峨飛鳥 Arranged:Iceon)"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：紅に染まる恋の花",
+      "reviewed_at": "2026-12-24"
+    },
+    "色は匂へど散りぬるを::幽閉サテライト(produce:嵯峨飛鳥arranged:iceon)": {
+      "name": "色は匂へど散りぬるを",
+      "artist": "幽閉サテライト(Produce:嵯峨飛鳥 Arranged:Iceon)",
+      "humans": [
+        "Senya"
+      ],
+      "producers": [
+        "幽閉サテライト(Produce:嵯峨飛鳥 Arranged:Iceon)"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：色は匂へど散りぬるを（幽闭星光）",
+      "reviewed_at": "2026-12-24"
+    },
+    "華鳥風月::幽閉サテライト(produce:嵯峨飛鳥arranged:iceon)": {
+      "name": "華鳥風月",
+      "artist": "幽閉サテライト(Produce:嵯峨飛鳥 Arranged:Iceon)",
+      "humans": [
+        "Senya"
+      ],
+      "producers": [
+        "幽閉サテライト(Produce:嵯峨飛鳥 Arranged:Iceon)"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：華鳥風月（同人专辑）",
+      "reviewed_at": "2026-12-24"
+    },
+    "蒼空に舞え、墨染の桜::silverforest": {
+      "name": "蒼空に舞え、墨染の桜",
+      "artist": "Silver Forest",
+      "humans": [
+        "さゆり"
+      ],
+      "producers": [
+        "Silver Forest"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：Silver Forest 2006-2016 BESTⅣ",
+      "reviewed_at": "2026-12-24"
+    },
+    "隠然::豚乙女": {
+      "name": "隠然",
+      "artist": "豚乙女",
+      "humans": [
+        "ランコ"
+      ],
+      "producers": [
+        "豚乙女"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：豚BEST4 やわらか10年本仕込",
+      "reviewed_at": "2026-12-24"
+    },
+    "響け!chireimyway!::森羅万象": {
+      "name": "響け！CHIREI MY WAY!",
+      "artist": "森羅万象",
+      "humans": [
+        "cheluce",
+        "あやぽんず＊",
+        "あよ",
+        "めらみぽっぷ"
+      ],
+      "producers": [
+        "森羅万象"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：シンクロ3",
+      "reviewed_at": "2026-12-24"
+    },
+    "響縁::豚乙女": {
+      "name": "響縁",
+      "artist": "豚乙女",
+      "humans": [
+        "ランコ"
+      ],
+      "producers": [
+        "豚乙女"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：りていく+",
+      "reviewed_at": "2026-12-24"
     }
   },
   "no_split_names": [
