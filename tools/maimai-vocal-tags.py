@@ -687,7 +687,7 @@ def cmd_merge(args, kb, meta):
     for key, tag in tags.items():
         mm = meta["tags"].get(key)
         if not mm or not mm.get("match"):
-            if key not in meta["tags"]:
+            if key not in meta["tags"] and key not in {v.get("key") for v in meta["new_tags"].values()}:
                 report["unmapped_tags"].append(key)
             continue
         if args.region_alias == "split" and mm.get("region"):

@@ -738,6 +738,112 @@
         "Last Note.",
         "last-note"
       ]
+    },
+    "ランコ": {
+      "key": "ranko",
+      "name": "ランコ",
+      "aliases": [
+        "ランコ"
+      ]
+    },
+    "nanatakahashi": {
+      "key": "nana-takahashi",
+      "name": "Nana Takahashi",
+      "aliases": [
+        "Nana Takahashi"
+      ]
+    },
+    "miko": {
+      "key": "miko",
+      "name": "miko",
+      "aliases": [
+        "miko"
+      ]
+    },
+    "さゆり": {
+      "key": "sayuri",
+      "name": "さゆり",
+      "aliases": [
+        "さゆり"
+      ]
+    },
+    "senya": {
+      "key": "senya",
+      "name": "Senya",
+      "aliases": [
+        "Senya",
+        "senya",
+        "sennzai"
+      ]
+    },
+    "stack": {
+      "key": "stack",
+      "name": "Stack",
+      "aliases": [
+        "Stack"
+      ]
+    },
+    "あやぽんず*": {
+      "key": "ayaponzu",
+      "name": "あやぽんず＊",
+      "aliases": [
+        "あやぽんず＊",
+        "あやぽんず",
+        "ayaponzu"
+      ]
+    },
+    "越田rute隆人": {
+      "key": "rute",
+      "name": "越田Rute隆人",
+      "aliases": [
+        "越田Rute隆人",
+        "Rute"
+      ]
+    },
+    "あよ": {
+      "key": "ayo",
+      "name": "あよ",
+      "aliases": [
+        "あよ",
+        "ayo"
+      ]
+    },
+    "あき": {
+      "key": "aki",
+      "name": "あき",
+      "aliases": [
+        "あき"
+      ]
+    },
+    "lily-an": {
+      "key": "lily-an",
+      "name": "lily-an",
+      "aliases": [
+        "lily-an"
+      ]
+    },
+    "meramipop": {
+      "key": "meramipop",
+      "name": "めらみぽっぷ",
+      "aliases": [
+        "めらみぽっぷ",
+        "meramipop"
+      ]
+    },
+    "capo": {
+      "key": "capo",
+      "name": "capo",
+      "aliases": [
+        "capo"
+      ]
+    },
+    "ytr": {
+      "key": "ytr",
+      "name": "ｙｔｒ",
+      "aliases": [
+        "ｙｔｒ",
+        "ytr"
+      ]
     }
   }
 }

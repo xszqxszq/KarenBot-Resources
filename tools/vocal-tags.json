@@ -6533,6 +6533,38 @@
       "needs_review": false,
       "note": "THBWiki：りていく+",
       "reviewed_at": "2026-12-24"
+    },
+    "screamout!-maimaisonicwasheredit-::a-one": {
+      "name": "Scream out! -maimai SONIC WASHER Edit-",
+      "artist": "A-One",
+      "humans": [
+        "あき",
+        "越田Rute隆人"
+      ],
+      "producers": [
+        "A-One"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：TOHO EUROBEAT VOL.7 原版演唱（maimai edit 仅剪短）",
+      "reviewed_at": "2026-12-24"
+    },
+    "ってゐ!~えいえんてゐver~::石鹸屋": {
+      "name": "ってゐ！ ～えいえんてゐVer～",
+      "artist": "石鹸屋",
+      "humans": [
+        "TUSK",
+        "秀三"
+      ],
+      "producers": [
+        "石鹸屋"
+      ],
+      "kind": "human",
+      "source": "wiki",
+      "needs_review": false,
+      "note": "THBWiki：ってゐ！～因幡総動員～ 石鹸屋版",
+      "reviewed_at": "2026-12-24"
     }
   },
   "no_split_names": [
