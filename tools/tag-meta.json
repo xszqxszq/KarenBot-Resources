@@ -1,0 +1,743 @@
+{
+  "tags": {
+    "teto": {
+      "region": true,
+      "full_tag": "teto-all",
+      "match": {
+        "vocals": [
+          "teto"
+        ]
+      }
+    },
+    "kafu": {
+      "region": true,
+      "full_tag": "kafu-all",
+      "match": {
+        "vocals": [
+          "kafu"
+        ]
+      },
+      "aliases": [
+        "可不"
+      ]
+    },
+    "kamitsubaki": {
+      "region": true,
+      "full_tag": "kamitsubaki-all",
+      "match": {
+        "vocals": [
+          "kafu",
+          "sekai",
+          "rime"
+        ]
+      }
+    },
+    "koharu": {
+      "region": true,
+      "full_tag": "koharu-all",
+      "match": {
+        "vocals": [
+          "koharu",
+          "karin",
+          "chifuyu"
+        ]
+      }
+    },
+    "yukari": {
+      "region": true,
+      "full_tag": "yukari-all",
+      "match": {
+        "vocals": [
+          "yukari"
+        ]
+      }
+    },
+    "zunko": {
+      "region": true,
+      "full_tag": "zunko-all",
+      "match": {
+        "vocals": [
+          "zunko",
+          "zundamon",
+          "kiritan"
+        ]
+      },
+      "aliases": [
+        "俊达萌",
+        "ずんだもん"
+      ]
+    },
+    "kairiki": {
+      "match": {
+        "producers": [
+          "かいりきベア"
+        ]
+      }
+    },
+    "deco27": {
+      "match": {
+        "producers": [
+          "DECO*27"
+        ]
+      }
+    },
+    "surii": {
+      "match": {
+        "producers": [
+          "すりぃ"
+        ]
+      },
+      "aliases": [
+        "three",
+        "三"
+      ]
+    },
+    "iyowa": {
+      "match": {
+        "producers": [
+          "いよわ"
+        ]
+      },
+      "aliases": [
+        "iyowa",
+        "胃弱"
+      ]
+    },
+    "syudou": {
+      "match": {
+        "producers": [
+          "syudou"
+        ]
+      }
+    },
+    "cosmo": {
+      "match": {
+        "producers": [
+          "cosMo＠暴走P"
+        ]
+      },
+      "aliases": [
+        "暴走P"
+      ]
+    },
+    "sasakure": {
+      "match": {
+        "producers": [
+          "sasakure.UK"
+        ]
+      },
+      "aliases": [
+        "飒飒酷热",
+        "sskr"
+      ]
+    },
+    "pinocchiop": {
+      "match": {
+        "producers": [
+          "ピノキオピー",
+          "ピノキオP"
+        ]
+      },
+      "aliases": [
+        "匹诺曹",
+        "匹"
+      ]
+    },
+    "yukopi": {
+      "match": {
+        "producers": [
+          "ゆこぴ"
+        ]
+      }
+    },
+    "gyari": {
+      "match": {
+        "producers": [
+          "GYARI"
+        ]
+      }
+    },
+    "hangneil": {
+      "match": {
+        "producers": [
+          "TJ.hangneil"
+        ]
+      },
+      "aliases": [
+        "吴奇隆"
+      ]
+    },
+    "kaf": {
+      "match": {
+        "producers": [
+          "花譜"
+        ],
+        "humans": [
+          "花譜"
+        ]
+      }
+    },
+    "nanahira": {
+      "match": {
+        "producers": [
+          "ななひら"
+        ],
+        "humans": [
+          "ななひら"
+        ]
+      },
+      "aliases": [
+        "nanahira"
+      ]
+    },
+    "beatmario": {
+      "match": {
+        "producers": [
+          "ビートまりお",
+          "COOL&CREATE"
+        ],
+        "humans": [
+          "ビートまりお",
+          "ビートまりお母",
+          "ビートまりおとまろん",
+          "まろん"
+        ]
+      },
+      "note": "COOL&CREATE 与ビートまりお等价，含任一即算",
+      "aliases": [
+        "beat mario",
+        "马里奥"
+      ]
+    },
+    "kocchi": {
+      "match": {
+        "producers": [
+          "こっちのけんと"
+        ],
+        "humans": [
+          "こっちのけんと"
+        ]
+      }
+    },
+    "saegusa": {
+      "match": {
+        "producers": [
+          "三枝明那"
+        ],
+        "humans": [
+          "三枝明那"
+        ]
+      }
+    },
+    "higuchi": {
+      "match": {
+        "producers": [
+          "樋口楓"
+        ],
+        "humans": [
+          "樋口楓"
+        ]
+      }
+    },
+    "sana": {
+      "match": {
+        "producers": [
+          "名取さな"
+        ],
+        "humans": [
+          "名取さな"
+        ]
+      }
+    },
+    "himehina": {
+      "match": {
+        "producers": [
+          "HIMEHINA"
+        ],
+        "humans": [
+          "HIMEHINA"
+        ]
+      }
+    },
+    "patra": {
+      "match": {
+        "producers": [
+          "周防パトラ"
+        ],
+        "humans": [
+          "周防パトラ"
+        ]
+      }
+    },
+    "omega": {
+      "match": {
+        "producers": [
+          "おめがシスターズ"
+        ],
+        "humans": [
+          "おめがシスターズ"
+        ]
+      }
+    },
+    "monmate": {
+      "match": {
+        "producers": [
+          "MonsterZ MATE"
+        ],
+        "humans": [
+          "MonsterZ MATE"
+        ]
+      }
+    }
+  },
+  "new_tags": {
+    "teto-all": {
+      "name": "重音Teto",
+      "aliases": [
+        "重音Teto",
+        "重音テト",
+        "teto",
+        "重音"
+      ]
+    },
+    "kafu-all": {
+      "name": "可不",
+      "aliases": [
+        "可不",
+        "音乐的同位体 可不",
+        "音楽的同位体 可不",
+        "kafu"
+      ]
+    },
+    "yukari-all": {
+      "name": "结月缘",
+      "aliases": [
+        "结月缘",
+        "結月ゆかり",
+        "yukari"
+      ]
+    },
+    "zunko-all": {
+      "name": "东北俊子",
+      "aliases": [
+        "东北俊子",
+        "東北ずん子",
+        "ずんだもん",
+        "zunko",
+        "zundamon"
+      ]
+    },
+    "koharu-all": {
+      "name": "小春六花・夏色花梨・花隈千冬",
+      "aliases": [
+        "小春六花・夏色花梨・花隈千冬",
+        "小春六花",
+        "夏色花梨",
+        "花隈千冬",
+        "koharu"
+      ]
+    },
+    "kamitsubaki-all": {
+      "name": "神椿",
+      "aliases": [
+        "神椿市协奏中。",
+        "神椿",
+        "kamitsubaki"
+      ]
+    },
+    "miku": {
+      "name": "初音未来",
+      "aliases": [
+        "初音ミク",
+        "初音未来",
+        "初音",
+        "miku"
+      ]
+    },
+    "rin": {
+      "name": "镜音铃",
+      "aliases": [
+        "鏡音リン",
+        "镜音铃",
+        "rin"
+      ]
+    },
+    "len": {
+      "name": "镜音连",
+      "aliases": [
+        "鏡音レン",
+        "镜音连",
+        "len"
+      ]
+    },
+    "luka": {
+      "name": "巡音流歌",
+      "aliases": [
+        "巡音ルカ",
+        "巡音流歌",
+        "luka"
+      ]
+    },
+    "meiko": {
+      "name": "MEIKO",
+      "aliases": [
+        "MEIKO",
+        "meiko"
+      ]
+    },
+    "kaito": {
+      "name": "KAITO",
+      "aliases": [
+        "KAITO",
+        "kaito"
+      ]
+    },
+    "gumi": {
+      "name": "GUMI",
+      "aliases": [
+        "GUMI",
+        "gumi"
+      ]
+    },
+    "ia": {
+      "name": "IA",
+      "aliases": [
+        "IA"
+      ]
+    },
+    "flower": {
+      "name": "v flower",
+      "aliases": [
+        "v flower",
+        "vflower"
+      ]
+    },
+    "una": {
+      "name": "音街ウナ",
+      "aliases": [
+        "音街ウナ",
+        "una"
+      ]
+    },
+    "yuki": {
+      "name": "歌愛ユキ",
+      "aliases": [
+        "歌愛ユキ",
+        "kaaiyuki"
+      ]
+    },
+    "akari": {
+      "name": "紲星あかり",
+      "aliases": [
+        "紲星あかり"
+      ]
+    },
+    "sekai": {
+      "name": "星界",
+      "aliases": [
+        "星界"
+      ]
+    },
+    "rime": {
+      "name": "裏命",
+      "aliases": [
+        "裏命"
+      ]
+    },
+    "one": {
+      "name": "ONE",
+      "aliases": [
+        "ONE"
+      ]
+    },
+    "ナユタン星人": {
+      "name": "ナユタン星人",
+      "aliases": [
+        "ナユタン星人",
+        "nayutan",
+        "奶油糖星人"
+      ],
+      "key": "nayutan"
+    },
+    "wowaka": {
+      "name": "wowaka",
+      "aliases": [
+        "wowaka",
+        "wwk"
+      ]
+    },
+    "kemu": {
+      "name": "kemu",
+      "aliases": [
+        "kemu",
+        "堀江晶太"
+      ]
+    },
+    "kanaria": {
+      "name": "Kanaria",
+      "aliases": [
+        "Kanaria",
+        "kanaria"
+      ]
+    },
+    "junky": {
+      "name": "Junky",
+      "aliases": [
+        "Junky"
+      ]
+    },
+    "ぬゆり": {
+      "name": "ぬゆり",
+      "aliases": [
+        "ぬゆり",
+        "nuyuri"
+      ],
+      "key": "nuyuri"
+    },
+    "じん": {
+      "name": "じん",
+      "aliases": [
+        "じん",
+        "自然之敌P"
+      ],
+      "key": "jin"
+    },
+    "みきとp": {
+      "name": "みきとP",
+      "aliases": [
+        "みきとP",
+        "みきとp"
+      ],
+      "key": "mikitop"
+    },
+    "ハチ": {
+      "name": "ハチ",
+      "aliases": [
+        "ハチ",
+        "hachi",
+        "八爷"
+      ],
+      "key": "hachi"
+    },
+    "40mp": {
+      "name": "40mP",
+      "aliases": [
+        "40mP"
+      ],
+      "key": "40mp"
+    },
+    "livetune": {
+      "name": "livetune",
+      "aliases": [
+        "livetune",
+        "kz"
+      ]
+    },
+    "orangestar": {
+      "name": "Orangestar",
+      "aliases": [
+        "Orangestar",
+        "蜜柑星",
+        "蜜柑星P",
+        "橘子星",
+        "橘星"
+      ]
+    },
+    "slave.v-v-r": {
+      "name": "SLAVE.V-V-R",
+      "aliases": [
+        "SLAVE.V-V-R"
+      ],
+      "key": "slave-v-v-r"
+    },
+    "バルーン": {
+      "name": "バルーン",
+      "aliases": [
+        "バルーン",
+        "balloon"
+      ],
+      "key": "balloon"
+    },
+    "m.s.sproject": {
+      "name": "M.S.S Project",
+      "aliases": [
+        "M.S.S Project"
+      ],
+      "key": "mss-project"
+    },
+    "はるまきごはん": {
+      "name": "はるまきごはん",
+      "aliases": [
+        "はるまきごはん",
+        "春卷饭"
+      ],
+      "key": "harumakigohan"
+    },
+    "八王子p": {
+      "name": "八王子P",
+      "aliases": [
+        "八王子P",
+        "p王子",
+        "八王子"
+      ],
+      "key": "hachioji-p"
+    },
+    "akane": {
+      "key": "akane",
+      "name": "琴葉茜",
+      "aliases": [
+        "琴葉茜"
+      ]
+    },
+    "aoi": {
+      "key": "aoi",
+      "name": "琴葉葵",
+      "aliases": [
+        "琴葉葵"
+      ]
+    },
+    "lily": {
+      "key": "lily",
+      "name": "Lily",
+      "aliases": [
+        "Lily"
+      ]
+    },
+    "n-buna": {
+      "key": "n-buna",
+      "name": "ナブナ/n-buna",
+      "aliases": [
+        "n-buna",
+        "拿不拿"
+      ]
+    },
+    "まらしぃ": {
+      "key": "marasy",
+      "name": "まらしぃ",
+      "aliases": [
+        "まらしぃ",
+        "marasy",
+        "触手猴"
+      ]
+    },
+    "れるりり": {
+      "key": "reruriri",
+      "name": "れるりり",
+      "aliases": [
+        "れるりり"
+      ]
+    },
+    "samfree": {
+      "key": "samfree",
+      "name": "samfree",
+      "aliases": [
+        "samfree"
+      ]
+    },
+    "ツミキ": {
+      "key": "tsumiki",
+      "name": "ツミキ",
+      "aliases": [
+        "ツミキ",
+        "积木P",
+        "积木"
+      ]
+    },
+    "柊マグネタイト": {
+      "key": "hieru-magnetite",
+      "name": "柊マグネタイト",
+      "aliases": [
+        "柊マグネタイト",
+        "柊磁铁"
+      ]
+    },
+    "雄之助": {
+      "key": "yunosuke",
+      "name": "雄之助",
+      "aliases": [
+        "雄之助"
+      ]
+    },
+    "キノシタ": {
+      "key": "kinoshita",
+      "name": "キノシタ",
+      "aliases": [
+        "キノシタ"
+      ]
+    },
+    "マサラダ": {
+      "key": "masarada",
+      "name": "マサラダ",
+      "aliases": [
+        "マサラダ"
+      ]
+    },
+    "なみぐる": {
+      "key": "namiguru",
+      "name": "なみぐる",
+      "aliases": [
+        "なみぐる"
+      ]
+    },
+    "どぶウサギ": {
+      "key": "dobusagi",
+      "name": "どぶウサギ",
+      "aliases": [
+        "どぶウサギ"
+      ]
+    },
+    "さつきがてんこもり": {
+      "key": "satsuki",
+      "name": "さつき が てんこもり",
+      "aliases": [
+        "さつき が てんこもり"
+      ]
+    },
+    "椎名もた": {
+      "key": "shiinamota",
+      "name": "椎名もた",
+      "aliases": [
+        "椎名もた",
+        "ぽわぽわP"
+      ]
+    },
+    "蜂屋ななし": {
+      "key": "hachiya",
+      "name": "蜂屋ななし",
+      "aliases": [
+        "蜂屋ななし"
+      ]
+    },
+    "ユリイ・カノン": {
+      "key": "yurii",
+      "name": "ユリイ・カノン",
+      "aliases": [
+        "ユリイ・カノン"
+      ]
+    },
+    "森羅万象": {
+      "key": "shinrabansho",
+      "name": "森羅万象",
+      "aliases": [
+        "森羅万象",
+        "森罗万象"
+      ]
+    },
+    "t+pazolite": {
+      "key": "t-pazolite",
+      "name": "t+pazolite",
+      "aliases": [
+        "t+pazolite",
+        "tpz"
+      ]
+    },
+    "lastnote": {
+      "key": "last-note",
+      "name": "Last Note.",
+      "aliases": [
+        "Last Note.",
+        "last-note"
+      ]
+    }
+  }
+}

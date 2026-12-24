@@ -41,3 +41,6 @@ data/.fonts
 /data/chunithm/cover-*.json
 
 /data/database
+
+# tag 工具的可再生产出物
+tools/reports/

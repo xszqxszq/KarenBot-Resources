@@ -1,0 +1,349 @@
+{
+  "_note": "别名 -> 正式名（可多个，归一化后的 key）。只收 artist 字段里能明确判定为同一人的写法（a.k.a./CV 括号/社团署名/ jokes）；包含关系、编辑距离只做候选，不当自动合并依据。同人不同名义（NAOKI underground、cosMo@暴走AlterEgo、ハチ/米津玄師、バルーン/須田景凪）按策略保持独立。",
+  "aliases": {
+    "じーざす": [
+      "じーざすP"
+    ],
+    "三森すずこシマ": [
+      "三森すずこ"
+    ],
+    "iosystrax": [
+      "IOSYS"
+    ],
+    "waikurosurvive": [
+      "WAiKURO"
+    ],
+    "waikuro": [
+      "BlackY"
+    ],
+    "blackyooh": [
+      "BlackY",
+      "Yooh"
+    ],
+    "光吉猛修の父": [
+      "光吉猛修"
+    ],
+    "cosmo": [
+      "cosMo@暴走P"
+    ]
+  },
+  "rejected": {
+    "_note": "LLM 逐对分析后判定为不同人 / 不合并的候选对，留档避免重复分析",
+    "asana|sana": "Asana（D.watt feat.）与 Sana（Shoichiro Hirata feat.）是两个歌手",
+    "cosio|cosmo": "COSIO（BEMANI）≠ cosMo@暴走P",
+    "cosmo|cosmo@暴走alterego": "同人不同名义，按策略分开",
+    "cosmo|cosmograph": "Cosmograph 是另一个人",
+    "halfby|halozy": "两个不同的社团",
+    "hana|hanamina": "Hana 是 HaNaMiNa 的客座歌手，不并入社团",
+    "hana|keitarouhanada": "不同人",
+    "hiro|masahiro\"godspeed\"aoki": "不同人",
+    "hiro|shoichirohirata": "不同人",
+    "hiro|takahiroeguchi": "不同人",
+    "hiro|yasuhiro[康寛]": "不同人",
+    "igel|rigeltheatre": "不同人",
+    "iris|iriss-frantzz": "不同人（Iriss-Frantzz 是 s-don 的别名）",
+    "junca|junky": "不同人",
+    "kalon|kanone": "不同人",
+    "konoco|kotoko": "不同人",
+    "lapix|lopit": "不同人",
+    "manami|masaki": "不同人",
+    "naoki|naokiunderground": "同人不同名义，按策略分开",
+    "shiki|suimi": "不同人",
+    "sugar|sugarrush": "不同人",
+    "taishi|tatsh": "不同人",
+    "taishi|tn-shi": "不同人",
+    "yama|yamajet": "不同人",
+    "yosh|djyoshitaka": "Yosh（Survive Said The Prophet 主唱）≠ DJ YOSHITAKA",
+    "yosh|masayoshiiimori": "不同人",
+    "yosh|masayoshiminoshima": "不同人",
+    "caramell|caramelldansen": "后者是曲名被塞进 artist，不是别名",
+    "blacky|blackyooh": "BlackYooh 是 BlackY×Yooh 的合作名义，已按 aliases 展开为两人"
+  },
+  "member_of": {
+    "_note": "成员 -> 所属社团：歌曲同时计入社团 tag。仅登记用户点名的（森羅万象）；其余社团不隐式关联。",
+    "あやぽんず＊": [
+      "森羅万象"
+    ],
+    "あよ": [
+      "森羅万象"
+    ],
+    "ビートまりお": [
+      "COOL&CREATE"
+    ],
+    "あまね": [
+      "COOL&CREATE"
+    ]
+  },
+  "display": {
+    "_note": "审阅通过的显示名/别名（尚未建 tag 的 artist）。建 tag 时把条目搬进 tag-meta new_tags 即可。",
+    "hiro": {
+      "name": "Hiro",
+      "aliases": [
+        "师匠"
+      ]
+    },
+    "イロドリミドリ": {
+      "name": "彩绿",
+      "aliases": [
+        "イロドリミドリ",
+        "irodori"
+      ]
+    },
+    "blacky": {
+      "name": "BlackY",
+      "aliases": [
+        "黑Y"
+      ]
+    },
+    "redalice": {
+      "name": "REDALiCE",
+      "aliases": [
+        "小红"
+      ]
+    },
+    "kobaryo": {
+      "name": "Kobaryo",
+      "aliases": [
+        "口爸"
+      ]
+    },
+    "幽閉サテライト": {
+      "name": "幽闭星光",
+      "aliases": [
+        "幽闭卫星",
+        "幽閉サテライト"
+      ]
+    },
+    "laur": {
+      "name": "Laur",
+      "aliases": [
+        "老二"
+      ]
+    },
+    "samplingmastersmega": {
+      "name": "Sampling Masters MEGA",
+      "aliases": [
+        "采样大师"
+      ]
+    },
+    "発熱巫女~ず": {
+      "name": "发热巫女",
+      "aliases": [
+        "發熱巫女"
+      ]
+    },
+    "黒魔": {
+      "name": "黑魔",
+      "aliases": [
+        "黒魔"
+      ]
+    },
+    "かねこちはる": {
+      "name": "金子千春",
+      "aliases": [
+        "かねこちはる"
+      ]
+    },
+    "tatsh": {
+      "name": "Tatsh",
+      "aliases": [
+        "清水",
+        "清水大爷",
+        "清水达也"
+      ]
+    },
+    "hardcoretano*c": {
+      "name": "Hardcore Tano*C",
+      "aliases": [
+        "塔诺西",
+        "tanoc",
+        "塔诺C"
+      ]
+    },
+    "モリモリあつし": {
+      "name": "モリモリあつし",
+      "aliases": [
+        "morimori",
+        "森森"
+      ]
+    },
+    "まふまふ": {
+      "name": "まふまふ",
+      "aliases": [
+        "mafumafu"
+      ]
+    },
+    "かめりあ": {
+      "name": "かめりあ",
+      "aliases": [
+        "山茶花"
+      ]
+    },
+    "rintarosoma": {
+      "name": "rintarosoma",
+      "aliases": [
+        "铃太郎"
+      ]
+    },
+    "ebimayo": {
+      "name": "EBIMAYO",
+      "aliases": [
+        "麻油"
+      ]
+    },
+    "cool&create": {
+      "name": "COOL&CREATE",
+      "aliases": [
+        "cool&create"
+      ]
+    },
+    "usao": {
+      "name": "USAO",
+      "aliases": [
+        "兔子头",
+        "山奥"
+      ]
+    },
+    "hitechninja": {
+      "name": "HiTECH NINJA",
+      "aliases": [
+        "高科技忍者"
+      ]
+    },
+    "ヒゲドライバー": {
+      "name": "ヒゲドライバー",
+      "aliases": [
+        "胡子司机"
+      ]
+    },
+    "silverforest": {
+      "name": "Silver Forest",
+      "aliases": [
+        "银森",
+        "银色森林"
+      ]
+    },
+    "massivenewkrew": {
+      "name": "Massive New Krew",
+      "aliases": [
+        "MNK"
+      ]
+    },
+    "打打だいず": {
+      "name": "打打大豆",
+      "aliases": [
+        "打打だいず",
+        "打打"
+      ]
+    },
+    "siromaru": {
+      "name": "siromaru",
+      "aliases": [
+        "白丸"
+      ]
+    },
+    "ああああ": {
+      "name": "啊啊啊啊",
+      "aliases": [
+        "ああああ",
+        "aaaa"
+      ]
+    },
+    "駄々子": {
+      "name": "駄々子",
+      "aliases": [
+        "哒哒子"
+      ]
+    },
+    "ナナホシ管弦楽団": {
+      "name": "七星管弦乐团",
+      "aliases": [
+        "ナナホシ管弦楽団"
+      ]
+    },
+    "オンゲキシューターズ": {
+      "name": "音击Shooters",
+      "aliases": [
+        "オンゲキシューターズ"
+      ]
+    },
+    "the明星ロケッツ": {
+      "name": "THE明星火箭",
+      "aliases": [
+        "THE明星ロケッツ"
+      ]
+    },
+    "削除": {
+      "name": "削除",
+      "aliases": [
+        "删除"
+      ]
+    },
+    "暁records": {
+      "name": "晓Records",
+      "aliases": [
+        "暁Records"
+      ]
+    },
+    "岸田教団": {
+      "name": "岸田教团",
+      "aliases": [
+        "岸田教団"
+      ]
+    },
+    "伊東歌詞太郎": {
+      "name": "伊东歌词太郎",
+      "aliases": [
+        "伊東歌詞太郎"
+      ]
+    },
+    "月鈴那知": {
+      "name": "月铃那知",
+      "aliases": [
+        "月鈴那知"
+      ]
+    },
+    "山本真央樹": {
+      "name": "山本真央树",
+      "aliases": [
+        "山本真央樹"
+      ]
+    },
+    "小仏凪": {
+      "name": "小佛凪",
+      "aliases": [
+        "小仏凪"
+      ]
+    },
+    "佐倉薫": {
+      "name": "佐仓薰",
+      "aliases": [
+        "佐倉薫"
+      ]
+    },
+    "原口沙輔": {
+      "name": "原口沙辅",
+      "aliases": [
+        "原口沙輔"
+      ]
+    },
+    "葉月ゆら": {
+      "name": "叶月ゆら",
+      "aliases": [
+        "葉月ゆら"
+      ]
+    },
+    "長縄まりあ": {
+      "name": "长绳玛丽亚",
+      "aliases": [
+        "長縄まりあ"
+      ]
+    },
+    "小宮真央": {
+      "name": "小宫真央",
+      "aliases": [
+        "小宮真央"
+      ]
+    }
+  }
+}

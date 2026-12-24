@@ -1,0 +1,5726 @@
+{
+  "vocals": {
+    "miku": {
+      "name": "初音ミク",
+      "aliases": [
+        "初音ミク",
+        "hatsune miku",
+        "初音未来"
+      ],
+      "company": "Crypton",
+      "in_title": true
+    },
+    "rin": {
+      "name": "鏡音リン",
+      "aliases": [
+        "鏡音リン",
+        "kagamine rin",
+        "镜音铃"
+      ],
+      "company": "Crypton",
+      "in_title": true
+    },
+    "len": {
+      "name": "鏡音レン",
+      "aliases": [
+        "鏡音レン",
+        "kagamine len",
+        "镜音连"
+      ],
+      "company": "Crypton",
+      "in_title": true
+    },
+    "luka": {
+      "name": "巡音ルカ",
+      "aliases": [
+        "巡音ルカ",
+        "megurine luka",
+        "巡音流歌"
+      ],
+      "company": "Crypton",
+      "in_title": true
+    },
+    "meiko": {
+      "name": "MEIKO",
+      "aliases": [
+        "MEIKO",
+        "meiko"
+      ],
+      "company": "Crypton",
+      "in_title": true
+    },
+    "kaito": {
+      "name": "KAITO",
+      "aliases": [
+        "KAITO",
+        "kaito"
+      ],
+      "company": "Crypton",
+      "in_title": true
+    },
+    "gumi": {
+      "name": "GUMI",
+      "aliases": [
+        "GUMI",
+        "megpoid"
+      ],
+      "company": "INTERNET",
+      "in_title": true
+    },
+    "una": {
+      "name": "音街ウナ",
+      "aliases": [
+        "音街ウナ",
+        "otomachi una"
+      ],
+      "company": "INTERNET",
+      "in_title": true
+    },
+    "yuki": {
+      "name": "歌愛ユキ",
+      "aliases": [
+        "歌愛ユキ",
+        "kaai yuki"
+      ],
+      "company": "AHS",
+      "in_title": true
+    },
+    "zundamon": {
+      "name": "ずんだもん",
+      "aliases": [
+        "ずんだもん",
+        "zundamon"
+      ],
+      "company": "SSS",
+      "in_title": true,
+      "company2": "AHS"
+    },
+    "kiritan": {
+      "name": "東北きりたん",
+      "aliases": [
+        "東北きりたん",
+        "kiritan"
+      ],
+      "company": "SSS",
+      "in_title": true
+    },
+    "zunko": {
+      "name": "東北ずん子",
+      "aliases": [
+        "東北ずん子",
+        "tohoku zunko",
+        "东北俊子"
+      ],
+      "company": "SSS",
+      "in_title": true
+    },
+    "koharu": {
+      "name": "小春六花",
+      "aliases": [
+        "小春六花",
+        "koharu rikka"
+      ],
+      "company": "AHS",
+      "in_title": true
+    },
+    "karin": {
+      "name": "夏色花梨",
+      "aliases": [
+        "夏色花梨",
+        "natsuiro karin"
+      ],
+      "company": "AHS",
+      "in_title": true
+    },
+    "chifuyu": {
+      "name": "花隈千冬",
+      "aliases": [
+        "花隈千冬",
+        "hanakuma chifuyu"
+      ],
+      "company": "AHS",
+      "in_title": true
+    },
+    "akari": {
+      "name": "紲星あかり",
+      "aliases": [
+        "紲星あかり",
+        "akari kizunari"
+      ],
+      "company": "VOCALOMAKETS",
+      "in_title": true
+    },
+    "yukari": {
+      "name": "結月ゆかり",
+      "aliases": [
+        "結月ゆかり",
+        "yuzuki yukari",
+        "结月缘"
+      ],
+      "company": "VOCALOMAKETS",
+      "in_title": true
+    },
+    "teto": {
+      "name": "重音テト",
+      "aliases": [
+        "重音テト",
+        "kasane teto",
+        "重音teto"
+      ],
+      "company": "TWINDRILL",
+      "in_title": true
+    },
+    "kafu": {
+      "name": "可不",
+      "aliases": [
+        "可不",
+        "kafu"
+      ],
+      "company": "KAMITSUBAKI",
+      "in_title": true
+    },
+    "sekai": {
+      "name": "星界",
+      "aliases": [
+        "星界",
+        "sekai"
+      ],
+      "company": "KAMITSUBAKI",
+      "in_title": true
+    },
+    "rime": {
+      "name": "裏命",
+      "aliases": [
+        "裏命",
+        "rime"
+      ],
+      "company": "KAMITSUBAKI",
+      "in_title": true
+    },
+    "flower": {
+      "name": "v flower",
+      "aliases": [
+        "v flower",
+        "vflower",
+        "flower"
+      ],
+      "in_title": false
+    },
+    "ia": {
+      "name": "IA",
+      "aliases": [
+        "IA"
+      ],
+      "in_title": false
+    },
+    "one": {
+      "name": "ONE",
+      "aliases": [
+        "ONE"
+      ],
+      "in_title": false
+    },
+    "popy": {
+      "name": "POPY",
+      "aliases": [
+        "POPY"
+      ],
+      "in_title": false
+    },
+    "rose": {
+      "name": "ROSE",
+      "aliases": [
+        "ROSE"
+      ],
+      "in_title": false
+    },
+    "vip": {
+      "name": "V.I.P",
+      "aliases": [
+        "V.I.P"
+      ],
+      "in_title": false
+    },
+    "akane": {
+      "name": "琴葉茜",
+      "aliases": [
+        "琴葉茜"
+      ],
+      "in_title": true
+    },
+    "aoi": {
+      "name": "琴葉葵",
+      "aliases": [
+        "琴葉葵"
+      ],
+      "in_title": true
+    },
+    "tsuina": {
+      "name": "ついなちゃん",
+      "aliases": [
+        "ついなちゃん"
+      ],
+      "in_title": true
+    },
+    "sora": {
+      "name": "桜乃そら",
+      "aliases": [
+        "桜乃そら"
+      ],
+      "in_title": true
+    },
+    "hime": {
+      "name": "鳴花ヒメ",
+      "aliases": [
+        "鳴花ヒメ"
+      ],
+      "in_title": true
+    },
+    "meiko-meika": {
+      "name": "鳴花メイコ",
+      "aliases": [
+        "鳴花メイコ"
+      ],
+      "in_title": true
+    },
+    "lily": {
+      "name": "lily",
+      "aliases": [
+        "lily"
+      ],
+      "in_title": false
+    },
+    "iroha": {
+      "name": "猫村いろは",
+      "aliases": [
+        "猫村いろは"
+      ],
+      "in_title": false
+    },
+    "vy1": {
+      "name": "VY1",
+      "aliases": [
+        "vy1"
+      ],
+      "in_title": false
+    },
+    "rei": {
+      "name": "足立レイ",
+      "aliases": [
+        "足立レイ"
+      ],
+      "in_title": false
+    },
+    "gekiyaku": {
+      "name": "ゲキヤク",
+      "aliases": [
+        "ゲキヤク"
+      ],
+      "in_title": false
+    },
+    "xinhua": {
+      "name": "心華",
+      "aliases": [
+        "心華",
+        "xin hua"
+      ],
+      "in_title": false
+    },
+    "chishou": {
+      "name": "知声",
+      "aliases": [
+        "知声"
+      ],
+      "in_title": false,
+      "note": "CeVIO 声库，名称待确认"
+    }
+  },
+  "rights_vocals": {
+    "teto": "重音テト",
+    "yukari": "結月ゆかり",
+    "akari": "紲星あかり",
+    "kiritan": "東北きりたん",
+    "gumi": "GUMI\\(Megpoid\\)",
+    "una": "©MTK/INTERNET",
+    "miku": "初音ミク"
+  },
+  "companies": {
+    "Crypton": "Crypton",
+    "INTERNET": "INTERNET Co",
+    "AHS": "AHS Co",
+    "VOCALOMAKETS": "VOCALOMAKETS",
+    "SSS": "SSS LLC",
+    "KAMITSUBAKI": "KAMITSUBAKI|神椿",
+    "TWINDRILL": "TWINDRILL|ツインドリル",
+    "SEKAI": "Colorful Palette"
+  },
+  "utaite": [
+    "米津玄師",
+    "Eve",
+    "まふまふ",
+    "そらまふうらさか",
+    "伊東歌詞太郎",
+    "天月-あまつき-",
+    "un:c",
+    "コニー",
+    "はしやん",
+    "Circle of friends",
+    "赤飯",
+    "hanzo",
+    "ろん",
+    "れをる",
+    "ビートまりお",
+    "尾崎順子",
+    "ぽてんしゃる0",
+    "ななひら",
+    "花譜",
+    "HIMEHINA",
+    "周防パトラ",
+    "おめがシスターズ",
+    "MonsterZ MATE",
+    "名取さな",
+    "樋口楓",
+    "三枝明那",
+    "こっちのけんと",
+    "Annabel",
+    "まめこ"
+  ],
+  "dual_identity_artists": [
+    "はるまきごはん",
+    "バルーン",
+    "じん",
+    "Eve",
+    "れをる",
+    "煮ル果実",
+    "syudou",
+    "キタニタツヤ",
+    "カンザキイオリ"
+  ],
+  "songs": {
+    "ハッピーシンセサイザ::easypop": {
+      "name": "ハッピーシンセサイザ",
+      "artist": "EasyPop",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "EasyPop"
+      ],
+      "companies": [
+        "Crypton",
+        "INTERNET"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "gumi",
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 3177,
+      "vocadb_name": "ハッピーシンセサイザ",
+      "vocadb_candidates": 4,
+      "note": "ミク&GUMI 合唱（VocaDB 误报ルカ）",
+      "reviewed_at": "2026-12-24"
+    },
+    "ルカルカ★ナイトフィーバー::samfree": {
+      "name": "ルカルカ★ナイトフィーバー",
+      "artist": "samfree",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "samfree"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "luka"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 1435,
+      "vocadb_name": "ルカルカ★ナイトフィーバー",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "メランコリック::junky": {
+      "name": "メランコリック",
+      "artist": "Junky",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "Junky"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "rin"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 4129,
+      "vocadb_name": "メランコリック",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "教えて!!魔法のlyric::ちょむp<advancedmix>": {
+      "name": "教えて!! 魔法のLyric",
+      "artist": "ちょむP <advanced mix>",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ちょむP <advanced mix>"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 407753,
+      "vocadb_name": "教えて!! 魔法のLyric（プレビュー版）",
+      "vocadb_candidates": 5,
+      "note": ""
+    },
+    "zigg-zagg::junky": {
+      "name": "ZIGG-ZAGG",
+      "artist": "Junky",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "Junky"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 3012,
+      "vocadb_name": "ZIGG-ZAGG",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "ワールズエンド・ダンスホール::wowaka": {
+      "name": "ワールズエンド・ダンスホール",
+      "artist": "wowaka",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "wowaka"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "luka",
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 20,
+      "vocadb_name": "ワールズエンド・ダンスホール",
+      "vocadb_candidates": 3,
+      "note": "ミク&ルカ 合唱",
+      "reviewed_at": "2026-12-24"
+    },
+    "パンダヒーロー::ハチ": {
+      "name": "パンダヒーロー",
+      "artist": "ハチ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ハチ"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "gumi"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 2978,
+      "vocadb_name": "パンダヒーロー",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "マトリョシカ::ハチ": {
+      "name": "マトリョシカ",
+      "artist": "ハチ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ハチ"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "gumi",
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 368,
+      "vocadb_name": "マトリョシカ",
+      "vocadb_candidates": 1,
+      "note": "ミク&GUMI 合唱",
+      "reviewed_at": "2026-12-24"
+    },
+    "メグメグ☆ファイアーエンドレスナイト::samfree": {
+      "name": "メグメグ☆ファイアーエンドレスナイト",
+      "artist": "samfree",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "samfree"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "gumi"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 7031,
+      "vocadb_name": "メグメグ☆ファイアーエンドレスナイト",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "tellyourworld::livetune": {
+      "name": "Tell Your World",
+      "artist": "livetune",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "livetune"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_candidates": 0,
+      "note": "Google/ミク曲",
+      "reviewed_at": "2026-12-24"
+    },
+    "おちゃめ機能::ゴジマジp": {
+      "name": "おちゃめ機能",
+      "artist": "ゴジマジP",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ゴジマジP"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "teto"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 4322,
+      "vocadb_name": "おちゃめ機能 -Full ver.-",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "ダンシング☆サムライ::mathru(かにみそp)": {
+      "name": "ダンシング☆サムライ",
+      "artist": "mathru(かにみそP)",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "mathru"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "len"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 258622,
+      "vocadb_name": "ダンシング☆サムライ",
+      "vocadb_candidates": 5,
+      "note": ""
+    },
+    "bad∞end∞night::ひとしずくp・やま△": {
+      "name": "BAD∞END∞NIGHT",
+      "artist": "ひとしずくP・やま△",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ひとしずくP",
+        "やま△"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku",
+        "gumi",
+        "rin",
+        "len",
+        "luka",
+        "meiko",
+        "kaito"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_candidates": 0,
+      "note": "7声库合唱（知识确认）",
+      "reviewed_at": "2026-12-24"
+    },
+    "ロミオとシンデレラ::doriko": {
+      "name": "ロミオとシンデレラ",
+      "artist": "doriko",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "doriko"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 1032,
+      "vocadb_name": "ロミオとシンデレラ",
+      "vocadb_candidates": 5,
+      "note": ""
+    },
+    "sweetiex2::dixieflatline": {
+      "name": "Sweetiex2",
+      "artist": "Dixie Flatline",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "Dixie Flatline"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 3533,
+      "vocadb_name": "Sweetiex2",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "腐れ外道とチョコレゐト::ピノキオp": {
+      "name": "腐れ外道とチョコレゐト",
+      "artist": "ピノキオP",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ピノキオP"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 136,
+      "vocadb_name": "腐れ外道とチョコレゐト",
+      "vocadb_candidates": 5,
+      "note": ""
+    },
+    "39::sasakure.ukxdeco*27": {
+      "name": "39",
+      "artist": "sasakure.UK x DECO*27",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "DECO*27",
+        "sasakure.UK"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 14480,
+      "vocadb_name": "39",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "i♥::junky": {
+      "name": "I ♥",
+      "artist": "Junky",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "Junky"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "rin"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 10057,
+      "vocadb_name": "I ♥",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "*ハロー、プラネット。::sasakure.uk": {
+      "name": "＊ハロー、プラネット。",
+      "artist": "sasakure.UK",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "sasakure.UK"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 2924,
+      "vocadb_name": "＊ハロー、プラネット。",
+      "vocadb_candidates": 4,
+      "note": ""
+    },
+    "イアイア★ナイトオブデザイア::samfree": {
+      "name": "イアイア★ナイトオブデザイア",
+      "artist": "samfree",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "samfree"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "ia"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 8945,
+      "vocadb_name": "イアイア★ナイトオブデザイア",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "ローリンガール::wowaka": {
+      "name": "ローリンガール",
+      "artist": "wowaka",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "wowaka"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 1501,
+      "vocadb_name": "ローリンガール",
+      "vocadb_candidates": 5,
+      "note": ""
+    },
+    "脳漿炸裂ガール::れるりり": {
+      "name": "脳漿炸裂ガール",
+      "artist": "れるりり",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "れるりり"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "gumi",
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 17189,
+      "vocadb_name": "脳漿炸裂ガール",
+      "vocadb_candidates": 6,
+      "note": "ミク&GUMI 合唱",
+      "reviewed_at": "2026-12-24"
+    },
+    "放課後ストライド::lastnote.": {
+      "name": "放課後ストライド",
+      "artist": "Last Note.",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "Last Note."
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "gumi"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 18495,
+      "vocadb_name": "放課後ストライド",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "カゲロウデイズ::じん": {
+      "name": "カゲロウデイズ",
+      "artist": "じん",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "じん"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "ia"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 4979,
+      "vocadb_name": "カゲロウデイズ",
+      "vocadb_candidates": 4,
+      "note": "じん IA 曲（VocaDB 误报ミク）",
+      "reviewed_at": "2026-12-24"
+    },
+    "夜咄ディセイブ::じん": {
+      "name": "夜咄ディセイブ",
+      "artist": "じん",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "じん"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "ia"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 23087,
+      "vocadb_name": "夜咄ディセイブ",
+      "vocadb_candidates": 3,
+      "note": "じん IA 曲",
+      "reviewed_at": "2026-12-24"
+    },
+    "いーあるふぁんくらぶ::みきとp": {
+      "name": "いーあるふぁんくらぶ",
+      "artist": "みきとP",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "みきとP"
+      ],
+      "companies": [
+        "Crypton",
+        "INTERNET"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "gumi",
+        "rin"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 15785,
+      "vocadb_name": "いーあるふぁんくらぶ",
+      "vocadb_candidates": 5,
+      "note": "GUMI&リン 合唱",
+      "reviewed_at": "2026-12-24"
+    },
+    "nyancatex::daniwell": {
+      "name": "Nyan Cat EX",
+      "artist": "daniwell",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "daniwell"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_candidates": 0,
+      "note": "ミク「ニャ」",
+      "reviewed_at": "2026-12-24"
+    },
+    "ぽっぴっぽー::": {
+      "name": "ぽっぴっぽー",
+      "artist": " ",
+      "genre": "niconicoボーカロイド",
+      "producers": [],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_candidates": 0,
+      "note": "ラマーズP ミク曲",
+      "reviewed_at": "2026-12-24"
+    },
+    "トルコ行進曲-オワタ\\(^o^)/::オワタp": {
+      "name": "トルコ行進曲 - オワタ＼(^o^)／",
+      "artist": "オワタP",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "オワタP"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 776240,
+      "vocadb_name": "トルコ行進曲 - オワタ＼(^o^)／ ver.2025",
+      "vocadb_candidates": 8,
+      "note": ""
+    },
+    "裏表ラバーズ::wowaka": {
+      "name": "裏表ラバーズ",
+      "artist": "wowaka",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "wowaka"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 1508,
+      "vocadb_name": "裏表ラバーズ",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "ダブルラリアット::アゴアニキ": {
+      "name": "ダブルラリアット",
+      "artist": "アゴアニキ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "アゴアニキ"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "luka"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 3129,
+      "vocadb_name": "ダブルラリアット",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "からくりピエロ::40mp": {
+      "name": "からくりピエロ",
+      "artist": "40mP",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "40mP"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 1363,
+      "vocadb_name": "からくりピエロ",
+      "vocadb_candidates": 4,
+      "note": ""
+    },
+    "ネトゲ廃人シュプレヒコール::さつきがてんこもり": {
+      "name": "ネトゲ廃人シュプレヒコール",
+      "artist": "さつき が てんこもり",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "さつき が てんこもり"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 12443,
+      "vocadb_name": "ネトゲ廃人シュプレヒコール",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "magician'soperation::ezfg": {
+      "name": "magician's operation",
+      "artist": "EZFG",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "EZFG"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "luka"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 13735,
+      "vocadb_name": "magician's operation",
+      "vocadb_candidates": 5,
+      "note": ""
+    },
+    "六兆年と一夜物語::kemu": {
+      "name": "六兆年と一夜物語",
+      "artist": "kemu",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "kemu"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "ia"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 11219,
+      "vocadb_name": "六兆年と一夜物語",
+      "vocadb_candidates": 4,
+      "note": ""
+    },
+    "みくみくにしてあげる♪【してやんよ】::ika": {
+      "name": "みくみくにしてあげる♪【してやんよ】",
+      "artist": "ika",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ika"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 1355,
+      "vocadb_name": "みくみくにしてあげる♪【してやんよ】",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "リリリリ★バーニングナイト::samfree": {
+      "name": "リリリリ★バーニングナイト",
+      "artist": "samfree",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "samfree"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "lily"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 1366,
+      "vocadb_name": "リリリリ★バーニングナイト",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "ハロ/ハワユ::ナノウ": {
+      "name": "ハロ／ハワユ",
+      "artist": "ナノウ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ナノウ"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 1416,
+      "vocadb_name": "ハロ／ハワユ",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "ロストワンの号哭::neru": {
+      "name": "ロストワンの号哭",
+      "artist": "Neru",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "Neru"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "rin"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 19094,
+      "vocadb_name": "ロストワンの号哭",
+      "vocadb_candidates": 4,
+      "note": ""
+    },
+    "深海少女::ゆうゆ": {
+      "name": "深海少女",
+      "artist": "ゆうゆ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ゆうゆ"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 8735,
+      "vocadb_name": "深海少女",
+      "vocadb_candidates": 5,
+      "note": ""
+    },
+    "m.s.s.planet::m.s.sproject": {
+      "name": "M.S.S.Planet",
+      "artist": "M.S.S Project",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "M.S.S Project"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "gumi",
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 32800,
+      "vocadb_name": "M.S.S.Planet",
+      "vocadb_candidates": 1,
+      "note": "VocaDB 双歌姬，GUMI+ミク",
+      "reviewed_at": "2026-12-24"
+    },
+    "heartbeats::向日葵×emon(tes.)": {
+      "name": "Heart Beats",
+      "artist": "向日葵×emon(Tes.)",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "emon",
+        "向日葵"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "luka"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 1803,
+      "vocadb_name": "Heart Beats",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "二息歩行::deco*27": {
+      "name": "二息歩行",
+      "artist": "DECO*27",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "DECO*27"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 5859,
+      "vocadb_name": "二息歩行",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "shakeit!::emon": {
+      "name": "shake it!",
+      "artist": "emon",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "emon"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 11593,
+      "vocadb_name": "shake it！",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "アンハッピーリフレイン::wowaka": {
+      "name": "アンハッピーリフレイン",
+      "artist": "wowaka",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "wowaka"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 1500,
+      "vocadb_name": "アンハッピーリフレイン",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "どうしてこうなった::うどんゲルゲ": {
+      "name": "どうしてこうなった",
+      "artist": "うどんゲルゲ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "うどんゲルゲ"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 3002,
+      "vocadb_name": "どうしてこうなった",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "デッドレッドガールズ::marudaruma": {
+      "name": "デッドレッドガールズ",
+      "artist": "MARUDARUMA",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "MARUDARUMA"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "gumi"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 29311,
+      "vocadb_name": "デッドレッドガールズ",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "赤心性:カマトト荒療治::スズム": {
+      "name": "赤心性：カマトト荒療治",
+      "artist": "スズム",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "スズム"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "len"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 31394,
+      "vocadb_name": "赤心性：カマトト荒療治",
+      "vocadb_candidates": 2,
+      "note": "按原曲判为鏡音レン；VocaDB 命中的是赤飯人唱版，请确认",
+      "reviewed_at": "2026-12-24"
+    },
+    "イノコリ先生::honeyworks": {
+      "name": "イノコリ先生",
+      "artist": "HoneyWorks",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "HoneyWorks"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "flower"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 54259,
+      "vocadb_name": "イノコリ先生",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "ウミユリ海底譚::n-buna": {
+      "name": "ウミユリ海底譚",
+      "artist": "n-buna",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "n-buna"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 49871,
+      "vocadb_name": "ウミユリ海底譚",
+      "vocadb_candidates": 4,
+      "note": "收录为ミク原曲",
+      "reviewed_at": "2026-12-24"
+    },
+    "ストリーミングハート::deco*27": {
+      "name": "ストリーミングハート",
+      "artist": "DECO*27",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "DECO*27"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 48029,
+      "vocadb_name": "ストリーミングハート",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "ありふれたせかいせいふく::ピノキオピー": {
+      "name": "ありふれたせかいせいふく",
+      "artist": "ピノキオピー",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ピノキオピー"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 13351,
+      "vocadb_name": "ありふれたせかいせいふく",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "頓珍漢の宴::ピノキオピー": {
+      "name": "頓珍漢の宴",
+      "artist": "ピノキオピー",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ピノキオピー"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 81933,
+      "vocadb_name": "頓珍漢の宴",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "キミノヨゾラ哨戒班::orangestar": {
+      "name": "キミノヨゾラ哨戒班",
+      "artist": "Orangestar",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "Orangestar"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "ia"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_candidates": 0,
+      "note": "Orangestar IA 曲",
+      "reviewed_at": "2026-12-24"
+    },
+    "恋愛裁判::40mp": {
+      "name": "恋愛裁判",
+      "artist": "40mP",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "40mP"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 57519,
+      "vocadb_name": "恋愛裁判",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "パーフェクト生命::ナユタン星人": {
+      "name": "パーフェクト生命",
+      "artist": "ナユタン星人",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ナユタン星人"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 102259,
+      "vocadb_name": "パーフェクト生命",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "stargazer::骨盤p": {
+      "name": "StargazeR",
+      "artist": "骨盤P",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "骨盤P"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 2922,
+      "vocadb_name": "StargazeR",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "だんだん早くなる::40mp": {
+      "name": "だんだん早くなる",
+      "artist": "40mP",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "40mP"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 81641,
+      "vocadb_name": "だんだん早くなる",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "ヘルシーエンド::椎名もた(ぽわぽわp)": {
+      "name": "ヘルシーエンド",
+      "artist": "椎名もた (ぽわぽわP)",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "椎名もた"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 101406,
+      "vocadb_name": "ヘルシーエンド",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "東京リアルワールド::outofservice": {
+      "name": "東京リアルワールド",
+      "artist": "out of service",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "out of service"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "ia"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 28486,
+      "vocadb_name": "東京リアルワールド",
+      "vocadb_candidates": 4,
+      "note": ""
+    },
+    "やめろ!聴くな!::slave.v-v-r": {
+      "name": "やめろ！聴くな！",
+      "artist": "SLAVE.V-V-R",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "SLAVE.V-V-R"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "yukari"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 76339,
+      "vocadb_name": "やめろ！聴くな！",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "echo::circrush": {
+      "name": "ECHO",
+      "artist": "CIRCRUSH",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "CIRCRUSH"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "gumi"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 68814,
+      "vocadb_name": "ECHO",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "handinhand::livetune": {
+      "name": "Hand in Hand",
+      "artist": "livetune",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "livetune"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_candidates": 0,
+      "note": "マジカルミライ2015 ミク曲",
+      "reviewed_at": "2026-12-24"
+    },
+    "ゴーストルール::deco*27": {
+      "name": "ゴーストルール",
+      "artist": "DECO*27",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "DECO*27"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 112085,
+      "vocadb_name": "ゴーストルール",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "白ゆき::n-buna": {
+      "name": "白ゆき",
+      "artist": "n-buna",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "n-buna"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 119843,
+      "vocadb_name": "白ゆき",
+      "vocadb_candidates": 4,
+      "note": ""
+    },
+    "踊れオーケストラ::yasuhiro(康寛)": {
+      "name": "踊れオーケストラ",
+      "artist": "YASUHIRO(康寛)",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "YASUHIRO"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "ia"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 123914,
+      "vocadb_name": "踊れオーケストラ",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "リンカーネイション::kemu": {
+      "name": "リンカーネイション",
+      "artist": "kemu",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "kemu"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "gumi"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 24309,
+      "vocadb_name": "リンカーネイション",
+      "vocadb_candidates": 2,
+      "note": "kemu GUMI 曲（VocaDB 误报リン）",
+      "reviewed_at": "2026-12-24"
+    },
+    "ラブチーノ::junky": {
+      "name": "ラブチーノ",
+      "artist": "Junky",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "Junky"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_candidates": 0,
+      "note": "Junky ミク曲",
+      "reviewed_at": "2026-12-24"
+    },
+    "arrow::niki": {
+      "name": "ARROW",
+      "artist": "niki",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "niki"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "lily"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 129859,
+      "vocadb_name": "ARROW",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "バッド・ダンス・ホール::ぱなまん/カラスヤサボウ": {
+      "name": "バッド・ダンス・ホール",
+      "artist": "ぱなまん/カラスヤサボウ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ぱなまん",
+        "カラスヤサボウ"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [],
+      "humans": [
+        "ぱなまん",
+        "カラスヤサボウ"
+      ],
+      "kind": "human",
+      "source": "manual",
+      "needs_review": false,
+      "vocadb_candidates": 0,
+      "note": "用户确认：人唱",
+      "reviewed_at": "2026-12-24"
+    },
+    "ないせんのうた::ナイセン-momoco-": {
+      "name": "ないせんのうた",
+      "artist": "ナイセン - momoco-",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ナイセン - momoco"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [],
+      "humans": [
+        "ナイセン",
+        "momoco"
+      ],
+      "kind": "human",
+      "source": "manual",
+      "needs_review": false,
+      "vocadb_candidates": 0,
+      "note": "用户确认：人唱",
+      "reviewed_at": "2026-12-24"
+    },
+    "エイリアンエイリアン::ナユタン星人": {
+      "name": "エイリアンエイリアン",
+      "artist": "ナユタン星人",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ナユタン星人"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 106773,
+      "vocadb_name": "エイリアンエイリアン",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "フラジール::ぬゆり": {
+      "name": "フラジール",
+      "artist": "ぬゆり",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ぬゆり"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "gumi"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 130889,
+      "vocadb_name": "フラジール",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "ドーナツホール::ハチ": {
+      "name": "ドーナツホール",
+      "artist": "ハチ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ハチ"
+      ],
+      "companies": [
+        "Crypton",
+        "INTERNET"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "gumi"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 42676,
+      "vocadb_name": "ドーナツホール",
+      "vocadb_candidates": 3,
+      "note": "rights 另含 Crypton"
+    },
+    "しねばいいのに::どぶウサギ": {
+      "name": "しねばいいのに",
+      "artist": "どぶウサギ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "どぶウサギ"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "kaito"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 8242,
+      "vocadb_name": "しねばいいのに",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "共感覚おばけ::ササノマリイ": {
+      "name": "共感覚おばけ",
+      "artist": "ササノマリイ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ササノマリイ"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 88601,
+      "vocadb_name": "共感覚おばけ",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "ダンスロボットダンス::ナユタン星人": {
+      "name": "ダンスロボットダンス",
+      "artist": "ナユタン星人",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ナユタン星人"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 141649,
+      "vocadb_name": "ダンスロボットダンス",
+      "vocadb_candidates": 5,
+      "note": ""
+    },
+    "アルカリレットウセイ::かいりきベア": {
+      "name": "アルカリレットウセイ",
+      "artist": "かいりきベア",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "かいりきベア"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 140751,
+      "vocadb_name": "アルカリレットウセイ",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "ドクハク::maretu": {
+      "name": "ドクハク",
+      "artist": "MARETU",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "MARETU"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 145258,
+      "vocadb_name": "ドクハク",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "キレキャリオン::ポリスピカデリー": {
+      "name": "キレキャリオン",
+      "artist": "ポリスピカデリー",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ポリスピカデリー"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 143259,
+      "vocadb_name": "キレキャリオン",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "シャルル::バルーン": {
+      "name": "シャルル",
+      "artist": "バルーン",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "バルーン"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [],
+      "humans": [
+        "バルーン"
+      ],
+      "kind": "human",
+      "source": "manual",
+      "needs_review": false,
+      "vocadb_id": 135628,
+      "vocadb_name": "シャルル",
+      "vocadb_candidates": 3,
+      "note": "用户确认：maimai 收录为バルーン自唱版",
+      "reviewed_at": "2026-12-24"
+    },
+    "バレリーコ::みきとp": {
+      "name": "バレリーコ",
+      "artist": "みきとP",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "みきとP"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "gumi"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 62650,
+      "vocadb_name": "バレリーコ",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "アウターサイエンス::じん": {
+      "name": "アウターサイエンス",
+      "artist": "じん",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "じん"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "ia"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 28646,
+      "vocadb_name": "アウターサイエンス",
+      "vocadb_candidates": 2,
+      "note": "じん IA 曲",
+      "reviewed_at": "2026-12-24"
+    },
+    "拝啓ドッペルゲンガー::kemu": {
+      "name": "拝啓ドッペルゲンガー",
+      "artist": "kemu",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "kemu"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "gumi"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 158222,
+      "vocadb_name": "拝啓ドッペルゲンガー",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "アンノウン・マザーグース::wowaka": {
+      "name": "アンノウン・マザーグース",
+      "artist": "wowaka",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "wowaka"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 164107,
+      "vocadb_name": "アンノウン・マザーグース",
+      "vocadb_candidates": 1,
+      "note": "wowaka ミク曲",
+      "reviewed_at": "2026-12-24"
+    },
+    "妄想感傷代償連盟::deco*27": {
+      "name": "妄想感傷代償連盟",
+      "artist": "DECO*27",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "DECO*27"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 131090,
+      "vocadb_name": "妄想感傷代償連盟",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "インビジブル::kemu": {
+      "name": "インビジブル",
+      "artist": "kemu",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "kemu"
+      ],
+      "companies": [
+        "Crypton",
+        "INTERNET"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "gumi"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 8251,
+      "vocadb_name": "インビジブル",
+      "vocadb_candidates": 4,
+      "note": "kemu GUMI 曲；VocaDB 另列リン，未采纳",
+      "reviewed_at": "2026-12-24"
+    },
+    "彗星ハネムーン::ナユタン星人": {
+      "name": "彗星ハネムーン",
+      "artist": "ナユタン星人",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ナユタン星人"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 153260,
+      "vocadb_name": "彗星ハネムーン",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "このピアノでお前を8759632145回ぶん殴る::slave.v-v-r": {
+      "name": "このピアノでお前を8759632145回ぶん殴る",
+      "artist": "SLAVE.V-V-R",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "SLAVE.V-V-R"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "iroha"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 124188,
+      "vocadb_name": "このピアノでお前を8759632145回ぶん殴る",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "フィクサー::ぬゆり": {
+      "name": "フィクサー",
+      "artist": "ぬゆり",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ぬゆり"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "flower"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 152247,
+      "vocadb_name": "フィクサー",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "seyana.~何でも言うことを聞いてくれるアカネチャン~::gyari": {
+      "name": "Seyana. ～何でも言うことを聞いてくれるアカネチャン～",
+      "artist": "GYARI",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "GYARI"
+      ],
+      "companies": [
+        "AHS",
+        "VOCALOMAKETS"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "akane",
+        "akari"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_candidates": 0,
+      "note": "琴葉茜；rights 含 VOCALOMAKETS，あかり参与待确认",
+      "reviewed_at": "2026-12-24"
+    },
+    "ヒバナ::deco*27": {
+      "name": "ヒバナ",
+      "artist": "DECO*27",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "DECO*27"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 164074,
+      "vocadb_name": "ヒバナ",
+      "vocadb_candidates": 4,
+      "note": ""
+    },
+    "ロキ::みきとp": {
+      "name": "ロキ",
+      "artist": "みきとP",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "みきとP"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "rin",
+        "len"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 185363,
+      "vocadb_name": "ロキ",
+      "vocadb_candidates": 3,
+      "note": "リン&レン（レン在 VocaDB 为 support）",
+      "reviewed_at": "2026-12-24"
+    },
+    "ナイトメア☆パーティーナイト::くちばしp": {
+      "name": "ナイトメア☆パーティーナイト",
+      "artist": "くちばしP",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "くちばしP"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 3004,
+      "vocadb_name": "ナイトメア☆パーティーナイト",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "結ンデ開イテ羅刹ト骸::ハチ": {
+      "name": "結ンデ開イテ羅刹ト骸",
+      "artist": "ハチ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ハチ"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 2982,
+      "vocadb_name": "結ンデ開イテ羅刹ト骸",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "敗北の少年::kemu": {
+      "name": "敗北の少年",
+      "artist": "kemu",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "kemu"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "gumi"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 12139,
+      "vocadb_name": "敗北の少年",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "命ばっかり::ぬゆり": {
+      "name": "命ばっかり",
+      "artist": "ぬゆり",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ぬゆり"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "flower"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 164101,
+      "vocadb_name": "命ばっかり",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "終点::cosmo@暴走p": {
+      "name": "終点",
+      "artist": "cosMo@暴走P",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "cosMo@暴走P"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 36360,
+      "vocadb_name": "終点",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "world'sendumbrella::ハチ": {
+      "name": "WORLD'S END UMBRELLA",
+      "artist": "ハチ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ハチ"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 1572,
+      "vocadb_name": "WORLD'S END UMBRELLA retake ver.",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "メルト::supercell": {
+      "name": "メルト",
+      "artist": "supercell",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "supercell"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 520919,
+      "vocadb_name": "メルト",
+      "vocadb_candidates": 4,
+      "note": ""
+    },
+    "メルティランドナイトメア::はるまきごはんfeat.初音ミク": {
+      "name": "メルティランドナイトメア",
+      "artist": "はるまきごはん feat.初音ミク",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "はるまきごはん"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 178226,
+      "vocadb_name": "メルティランドナイトメア",
+      "vocadb_candidates": 3,
+      "note": "artist 显式 feat.初音ミク",
+      "reviewed_at": "2026-12-24"
+    },
+    "アディショナルメモリー::じん": {
+      "name": "アディショナルメモリー",
+      "artist": "じん",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "じん"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "manual",
+      "needs_review": false,
+      "vocadb_id": 203445,
+      "vocadb_name": "アディショナルメモリー",
+      "vocadb_candidates": 3,
+      "note": "用户确认：初音ミク",
+      "reviewed_at": "2026-12-24"
+    },
+    "strobe♡girl::colate": {
+      "name": "Strobe♡Girl",
+      "artist": "colate",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "colate"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "gumi"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 249728,
+      "vocadb_name": "Strobe♡Girl",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "デンパラダイム::lumo": {
+      "name": "デンパラダイム",
+      "artist": "lumo",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "lumo"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 28500,
+      "vocadb_name": "デンパラダイム",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "骸骨楽団とリリア::トーマ": {
+      "name": "骸骨楽団とリリア",
+      "artist": "トーマ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "トーマ"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 556,
+      "vocadb_name": "骸骨楽団とリリア",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "星屑ユートピア::otetsu": {
+      "name": "星屑ユートピア",
+      "artist": "otetsu",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "otetsu"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "luka"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 1047,
+      "vocadb_name": "星屑ユートピア",
+      "vocadb_candidates": 4,
+      "note": ""
+    },
+    "アマツキツネ::まらしぃ": {
+      "name": "アマツキツネ",
+      "artist": "まらしぃ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "まらしぃ"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "rin"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 15691,
+      "vocadb_name": "アマツキツネ",
+      "vocadb_candidates": 5,
+      "note": ""
+    },
+    "cocktail::xyz": {
+      "name": "CocktaiL",
+      "artist": "XYZ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "XYZ"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_candidates": 0,
+      "note": "XYZ feat.初音ミク",
+      "reviewed_at": "2026-12-24"
+    },
+    "太陽系デスコ::ナユタン星人": {
+      "name": "太陽系デスコ",
+      "artist": "ナユタン星人",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ナユタン星人"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 773190,
+      "vocadb_name": "太陽系デスコ",
+      "vocadb_candidates": 4,
+      "note": ""
+    },
+    "だからパンを焼いたんだ::あわのあゆむ": {
+      "name": "だからパンを焼いたんだ",
+      "artist": "あわのあゆむ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "あわのあゆむ"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 203581,
+      "vocadb_name": "だからパンを焼いたんだ",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "quietroom::有機酸": {
+      "name": "quiet room",
+      "artist": "有機酸",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "有機酸"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 166579,
+      "vocadb_name": "quiet room",
+      "vocadb_candidates": 2,
+      "note": "收录为ミク原曲（如为有機酸自唱版请改 human）",
+      "reviewed_at": "2026-12-24"
+    },
+    "イカサマライフゲイム::kemu": {
+      "name": "イカサマライフゲイム",
+      "artist": "kemu",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "kemu"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "gumi"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 9194,
+      "vocadb_name": "イカサマライフゲイム",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "39みゅーじっく!::みきとp": {
+      "name": "39みゅーじっく！",
+      "artist": "みきとP",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "みきとP"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 127519,
+      "vocadb_name": "39みゅーじっく!",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "ビターチョコデコレーション::syudou": {
+      "name": "ビターチョコデコレーション",
+      "artist": "syudou",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "syudou"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 221277,
+      "vocadb_name": "ビターチョコデコレーション",
+      "vocadb_candidates": 3,
+      "note": "syudou ミク曲",
+      "reviewed_at": "2026-12-24"
+    },
+    "アンドロイドガール::deco*27": {
+      "name": "アンドロイドガール",
+      "artist": "DECO*27",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "DECO*27"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 230406,
+      "vocadb_name": "アンドロイドガール",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "スロウダウナー::ろくろ": {
+      "name": "スロウダウナー",
+      "artist": "ろくろ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ろくろ"
+      ],
+      "companies": [
+        "Crypton",
+        "INTERNET"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "gumi",
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 197165,
+      "vocadb_name": "スロウダウナー",
+      "vocadb_candidates": 2,
+      "note": "rights 含 Crypton+INTERNET，双歌姬",
+      "reviewed_at": "2026-12-24"
+    },
+    "クレイジー・ビート::さつきがてんこもり": {
+      "name": "クレイジー・ビート",
+      "artist": "さつき が てんこもり",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "さつき が てんこもり"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "len",
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 217828,
+      "vocadb_name": "クレイジー・ビート",
+      "vocadb_candidates": 3,
+      "note": "VocaDB 双歌姬",
+      "reviewed_at": "2026-12-24"
+    },
+    "バイオレンストリガー::八王子p": {
+      "name": "バイオレンストリガー",
+      "artist": "八王子P",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "八王子P"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 219144,
+      "vocadb_name": "バイオレンストリガー",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "グラーヴェ::niki": {
+      "name": "グラーヴェ",
+      "artist": "niki",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "niki"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 153134,
+      "vocadb_name": "グラーヴェ",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "killerb::梅とら": {
+      "name": "KILLER B",
+      "artist": "梅とら",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "梅とら"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "gumi",
+        "ia",
+        "luka",
+        "miku",
+        "rin"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 178309,
+      "vocadb_name": "KILLER B",
+      "vocadb_candidates": 1,
+      "note": "5声库合唱（知识确认）",
+      "reviewed_at": "2026-12-24"
+    },
+    "アスヘノbrave::m.s.sproject": {
+      "name": "アスヘノBRAVE",
+      "artist": "M.S.S Project",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "M.S.S Project"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_candidates": 0,
+      "note": "M.S.S Project ミク曲",
+      "reviewed_at": "2026-12-24"
+    },
+    "深海シティアンダーグラウンド::田中b": {
+      "name": "深海シティアンダーグラウンド",
+      "artist": "田中Ｂ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "田中B"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "rin"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 11073,
+      "vocadb_name": "深海シティアンダーグラウンド",
+      "vocadb_candidates": 4,
+      "note": ""
+    },
+    "表裏一体::すりぃ": {
+      "name": "表裏一体",
+      "artist": "すりぃ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "すりぃ"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "len",
+        "rin"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 192629,
+      "vocadb_name": "表裏一体",
+      "vocadb_candidates": 1,
+      "note": "すりぃ リン&レン",
+      "reviewed_at": "2026-12-24"
+    },
+    "catchthewave::livetune": {
+      "name": "Catch the Wave",
+      "artist": "livetune",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "livetune"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_candidates": 0,
+      "note": "kz/livetune ミク曲",
+      "reviewed_at": "2026-12-24"
+    },
+    "命に嫌われている::カンザキイオリ": {
+      "name": "命に嫌われている",
+      "artist": "カンザキイオリ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "カンザキイオリ"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 164273,
+      "vocadb_name": "命に嫌われている。",
+      "vocadb_candidates": 3,
+      "note": "カンザキイオリ ミク曲",
+      "reviewed_at": "2026-12-24"
+    },
+    "アンクローズ・ヒューマン::作曲:カジャ作詞:傘村トータ編曲:ねじ式調声:シリア": {
+      "name": "アンクローズ・ヒューマン",
+      "artist": "作曲：カジャ　作詞：傘村トータ　編曲：ねじ式　調声：シリア",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ねじ式",
+        "カジャ",
+        "シリア",
+        "作曲:カジャ 作詞:傘村トータ 編曲:ねじ式 調声:シリア",
+        "傘村トータ"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 256042,
+      "vocadb_name": "アンクローズ・ヒューマン",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "乙女解剖::deco*27": {
+      "name": "乙女解剖",
+      "artist": "DECO*27",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "DECO*27"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 222749,
+      "vocadb_name": "乙女解剖",
+      "vocadb_candidates": 4,
+      "note": ""
+    },
+    "絶え間なく藍色::獅子志司": {
+      "name": "絶え間なく藍色",
+      "artist": "獅子志司",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "獅子志司"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 243647,
+      "vocadb_name": "絶え間なく藍色",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "ガランド::ピコン": {
+      "name": "ガランド",
+      "artist": "ピコン",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ピコン"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 194055,
+      "vocadb_name": "ガランド",
+      "vocadb_candidates": 2,
+      "note": "ピコン ミク曲（VocaDB 把 P 主列为 Vocalist）",
+      "reviewed_at": "2026-12-24"
+    },
+    "とりあえずアナタがいなくなるまえに::作詞作曲:椎名もた編曲:ktg映像:yumasaito": {
+      "name": "とりあえずアナタがいなくなるまえに",
+      "artist": "作詞作曲：椎名もた　編曲：KTG　映像：Yuma Saito",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "KTG",
+        "作詞作曲:椎名もた 編曲:KTG 映像:Yuma Saito",
+        "椎名もた"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 239528,
+      "vocadb_name": "とりあえずアナタがいなくなるまえに",
+      "vocadb_candidates": 1,
+      "note": "ぽわぽわP ミク曲",
+      "reviewed_at": "2026-12-24"
+    },
+    "明星ギャラクティカ::ナユタン星人": {
+      "name": "明星ギャラクティカ",
+      "artist": "ナユタン星人",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ナユタン星人"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 184758,
+      "vocadb_name": "明星ギャラクティカ",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "絶対にチョコミントを食べるアオイチャン::gyari": {
+      "name": "絶対にチョコミントを食べるアオイチャン",
+      "artist": "GYARI",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "GYARI"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "akane",
+        "aoi"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 248895,
+      "vocadb_name": "絶対にチョコミントを食べるアオイチャン",
+      "vocadb_candidates": 1,
+      "note": "GYARI 琴葉茜・葵",
+      "reviewed_at": "2026-12-24"
+    },
+    "デリヘル呼んだら君が来た::ナナホシ管弦楽団": {
+      "name": "デリヘル呼んだら君が来た",
+      "artist": "ナナホシ管弦楽団",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ナナホシ管弦楽団"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "ia",
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "manual",
+      "needs_review": false,
+      "vocadb_id": 57459,
+      "vocadb_name": "デリヘル呼んだら君が来た",
+      "vocadb_candidates": 2,
+      "note": "用户确认：IA+初音ミク",
+      "reviewed_at": "2026-12-24"
+    },
+    "ネガティブ進化論::deco*27": {
+      "name": "ネガティブ進化論",
+      "artist": "DECO*27",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "DECO*27"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 265018,
+      "vocadb_name": "ネガティブ進化論",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "雨とペトラ::バルーン": {
+      "name": "雨とペトラ",
+      "artist": "バルーン",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "バルーン"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "flower"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 150978,
+      "vocadb_name": "雨とペトラ",
+      "vocadb_candidates": 2,
+      "note": "バルーン v flower",
+      "reviewed_at": "2026-12-24"
+    },
+    "永遠にゲームで対戦したいキリタン::gyari": {
+      "name": "永遠にゲームで対戦したいキリタン",
+      "artist": "GYARI",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "GYARI"
+      ],
+      "companies": [
+        "VOCALOMAKETS",
+        "SSS"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "kiritan",
+        "akari"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 266510,
+      "vocadb_name": "永遠にゲームで対戦したいキリタン",
+      "vocadb_candidates": 1,
+      "note": "rights 含 SSS+VOCALOMAKETS",
+      "reviewed_at": "2026-12-24"
+    },
+    "king::kanaria": {
+      "name": "KING",
+      "artist": "Kanaria",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "Kanaria"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "gumi"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 290384,
+      "vocadb_name": "KING",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "幽霊東京::ayase": {
+      "name": "幽霊東京",
+      "artist": "Ayase",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "Ayase"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 262740,
+      "vocadb_name": "幽霊東京",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "alicein冷凍庫::orangestar": {
+      "name": "Alice in 冷凍庫",
+      "artist": "Orangestar",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "Orangestar"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "ia"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 114987,
+      "vocadb_name": "Alice in 冷凍庫",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "ディカディズム::ぬゆり": {
+      "name": "ディカディズム",
+      "artist": "ぬゆり",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ぬゆり"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "flower"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 189940,
+      "vocadb_name": "ディカディズム",
+      "vocadb_candidates": 1,
+      "note": "v flower；VocaDB 另列心華，未采纳",
+      "reviewed_at": "2026-12-24"
+    },
+    "猫猫的宇宙論::ナユタン星人": {
+      "name": "猫猫的宇宙論",
+      "artist": "ナユタン星人",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ナユタン星人"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 972952,
+      "vocadb_name": "猫猫的宇宙論",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "ラットが死んだnewwords::p.i.n.a.": {
+      "name": "ラットが死んだnew words",
+      "artist": "P.I.N.A.",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "P.I.N.A."
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "manual",
+      "needs_review": false,
+      "vocadb_candidates": 0,
+      "note": "用户确认：初音ミク",
+      "reviewed_at": "2026-12-24"
+    },
+    "阿吽のビーツ::羽生まゐご": {
+      "name": "阿吽のビーツ",
+      "artist": "羽生まゐご",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "羽生まゐご"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "flower"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 165658,
+      "vocadb_name": "阿吽のビーツ",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "再会::はるまきごはん": {
+      "name": "再会",
+      "artist": "はるまきごはん",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "はるまきごはん"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [],
+      "humans": [
+        "はるまきごはん"
+      ],
+      "kind": "human",
+      "source": "manual",
+      "needs_review": false,
+      "vocadb_id": 243895,
+      "vocadb_name": "再会",
+      "vocadb_candidates": 4,
+      "note": "用户确认 maimai 收录为はるまきごはん自唱版",
+      "reviewed_at": "2026-12-24"
+    },
+    "約束::はるまきごはん": {
+      "name": "約束",
+      "artist": "はるまきごはん",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "はるまきごはん"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [],
+      "humans": [
+        "はるまきごはん"
+      ],
+      "kind": "human",
+      "source": "manual",
+      "needs_review": false,
+      "vocadb_id": 253487,
+      "vocadb_name": "約束",
+      "vocadb_candidates": 1,
+      "note": "用户确认：人唱版",
+      "reviewed_at": "2026-12-24"
+    },
+    "トラフィック・ジャム::煮ル果実": {
+      "name": "トラフィック・ジャム",
+      "artist": "煮ル果実",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "煮ル果実"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "flower"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 251205,
+      "vocadb_name": "トラフィック・ジャム",
+      "vocadb_candidates": 2,
+      "note": "煮ル果実 v flower",
+      "reviewed_at": "2026-12-24"
+    },
+    "アルティメットセンパイ::ピノキオピー": {
+      "name": "アルティメットセンパイ",
+      "artist": "ピノキオピー",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ピノキオピー"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [
+        "ピノキオピー"
+      ],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 257182,
+      "vocadb_name": "アルティメットセンパイ",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "テレキャスタービーボーイ::すりぃ": {
+      "name": "テレキャスタービーボーイ",
+      "artist": "すりぃ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "すりぃ"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "len"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 233017,
+      "vocadb_name": "テレキャスタービーボーイ",
+      "vocadb_candidates": 4,
+      "note": ""
+    },
+    "僕は空気が嫁ない::cosmo@暴走p": {
+      "name": "僕は空気が嫁ない",
+      "artist": "cosMo＠暴走P",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "cosMo@暴走P"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "gumi"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 37858,
+      "vocadb_name": "僕は空気が嫁ない",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "デッドマンズバラッド::cosmo@暴走p": {
+      "name": "デッドマンズバラッド",
+      "artist": "cosMo＠暴走P",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "cosMo@暴走P"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku",
+        "una"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 299140,
+      "vocadb_name": "デッドマンズバラッド",
+      "vocadb_candidates": 1,
+      "note": "VocaDB 双歌姬",
+      "reviewed_at": "2026-12-24"
+    },
+    "ポッピンキャンディ☆フィーバー!::キノシタ": {
+      "name": "ポッピンキャンディ☆フィーバー！",
+      "artist": "キノシタ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "キノシタ"
+      ],
+      "companies": [
+        "Crypton",
+        "INTERNET"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "una"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 200005,
+      "vocadb_name": "ポッピンキャンディ☆フィーバー！",
+      "vocadb_candidates": 3,
+      "note": "rights 另含 Crypton"
+    },
+    "悪魔の踊り方::キタニタツヤ": {
+      "name": "悪魔の踊り方",
+      "artist": "キタニタツヤ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "キタニタツヤ"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [],
+      "humans": [
+        "キタニタツヤ"
+      ],
+      "kind": "human",
+      "source": "manual",
+      "needs_review": false,
+      "vocadb_id": 191674,
+      "vocadb_name": "悪魔の踊り方",
+      "vocadb_candidates": 3,
+      "note": "用户确认：人唱版",
+      "reviewed_at": "2026-12-24"
+    },
+    "ノイローゼ::蜂屋ななし": {
+      "name": "ノイローゼ",
+      "artist": "蜂屋ななし",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "蜂屋ななし"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "flower"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 232574,
+      "vocadb_name": "ノイローゼ",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "グッバイ宣言::chinozo": {
+      "name": "グッバイ宣言",
+      "artist": "Chinozo",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "Chinozo"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "flower"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 278267,
+      "vocadb_name": "グッバイ宣言",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "春嵐::john": {
+      "name": "春嵐",
+      "artist": "john",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "john"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 263327,
+      "vocadb_name": "春嵐",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "ラグトレイン::稲葉曇": {
+      "name": "ラグトレイン",
+      "artist": "稲葉曇",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "稲葉曇"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "yuki"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 288238,
+      "vocadb_name": "ラグトレイン",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "アカツキアライヴァル::lastnote.": {
+      "name": "アカツキアライヴァル",
+      "artist": "Last Note.",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "Last Note."
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "luka",
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 9553,
+      "vocadb_name": "アカツキアライヴァル",
+      "vocadb_candidates": 2,
+      "note": "VocaDB 双歌姬",
+      "reviewed_at": "2026-12-24"
+    },
+    "リモコン::じーざす(ワンダフル☆オポチュニティ!)": {
+      "name": "リモコン",
+      "artist": "じーざす（ワンダフル☆オポチュニティ！）",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "じーざす"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "len",
+        "rin"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 3387,
+      "vocadb_name": "リモコン",
+      "vocadb_candidates": 10,
+      "note": "リン&レン 合唱",
+      "reviewed_at": "2026-12-24"
+    },
+    "ontherocks::osterproject": {
+      "name": "on the rocks",
+      "artist": "OSTER project",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "OSTER project"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "meiko",
+        "kaito"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 203921,
+      "vocadb_name": "on the rocks",
+      "vocadb_candidates": 3,
+      "note": "MEIKO&KAITO 合唱",
+      "reviewed_at": "2026-12-24"
+    },
+    "needle::deco*27/初音ミク/leo/need「プロジェクトセカイカラフルステージ!feat.初音ミク」": {
+      "name": "needLe",
+      "artist": "DECO*27 / 初音ミク / Leo/need「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "DECO*27",
+        "Leo",
+        "need「プロジェクトセカイ カラフルステージ!"
+      ],
+      "companies": [
+        "Crypton",
+        "SEKAI"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 291467,
+      "vocadb_name": "needLe",
+      "vocadb_candidates": 2,
+      "note": "rights 另含 SEKAI"
+    },
+    "ヴァンパイア::deco*27": {
+      "name": "ヴァンパイア",
+      "artist": "DECO*27",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "DECO*27"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 321205,
+      "vocadb_name": "ヴァンパイア",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "エンヴィーベイビー::kanaria": {
+      "name": "エンヴィーベイビー",
+      "artist": "Kanaria",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "Kanaria"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "gumi"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 315198,
+      "vocadb_name": "エンヴィーベイビー",
+      "vocadb_candidates": 4,
+      "note": ""
+    },
+    "初音天地開闢神話::cosmo@暴走p": {
+      "name": "初音天地開闢神話",
+      "artist": "cosMo＠暴走P",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "cosMo@暴走P"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 343868,
+      "vocadb_name": "初音天地開闢神話",
+      "vocadb_candidates": 4,
+      "note": ""
+    },
+    "ジャンキーナイトタウンオーケストラ::すりぃ": {
+      "name": "ジャンキーナイトタウンオーケストラ",
+      "artist": "すりぃ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "すりぃ"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "len"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 265022,
+      "vocadb_name": "ジャンキーナイトタウンオーケストラ",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "終焉逃避行::柊マグネタイト": {
+      "name": "終焉逃避行",
+      "artist": "柊マグネタイト",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "柊マグネタイト"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 306267,
+      "vocadb_name": "終焉逃避行",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "エゴロック::すりぃ": {
+      "name": "エゴロック",
+      "artist": "すりぃ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "すりぃ"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "len"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 202936,
+      "vocadb_name": "エゴロック",
+      "vocadb_candidates": 5,
+      "note": ""
+    },
+    "ただ選択があった::フロクロ": {
+      "name": "ただ選択があった",
+      "artist": "フロクロ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "フロクロ"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "teto"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 320458,
+      "vocadb_name": "ただ選択があった",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "アニマル::deco*27": {
+      "name": "アニマル",
+      "artist": "DECO*27",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "DECO*27"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 371426,
+      "vocadb_name": "アニマル",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "ジレンマ::deco*27": {
+      "name": "ジレンマ",
+      "artist": "DECO*27",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "DECO*27"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 371451,
+      "vocadb_name": "ジレンマ",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "eye::kanaria": {
+      "name": "EYE",
+      "artist": "Kanaria",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "Kanaria"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "gumi"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 345108,
+      "vocadb_name": "EYE",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "群青讃歌::eve/初音ミク、星乃一歌、花里みのり、小豆沢こはね、天馬司、宵崎奏「プロジェクトセカイカラフルステージ!feat.初音ミク」": {
+      "name": "群青讃歌",
+      "artist": "Eve / 初音ミク、星乃一歌、花里みのり、小豆沢こはね、天馬司、宵崎奏「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」",
+      "genre": "niconicoボーカロイド",
+      "producers": [],
+      "companies": [
+        "Crypton",
+        "SEKAI"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [
+        "Eve"
+      ],
+      "kind": "sekai_collab",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_candidates": 0,
+      "note": "プロセカ合作：Eve+ミク+真人 Unit",
+      "reviewed_at": "2026-12-24"
+    },
+    "セカイ::deco*27×堀江晶太(kemu)/初音ミク、星乃一歌、天馬司、宵崎奏「プロジェクトセカイカラフルステージ!feat.初音ミク」": {
+      "name": "セカイ",
+      "artist": "DECO*27 × 堀江晶太(kemu) / 初音ミク、星乃一歌、天馬司、宵崎奏「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "DECO*27",
+        "堀江晶太"
+      ],
+      "companies": [
+        "Crypton",
+        "SEKAI"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 290231,
+      "vocadb_name": "セカイ",
+      "vocadb_candidates": 3,
+      "note": "rights 另含 SEKAI"
+    },
+    "ワーワーワールド::giga&mitchiem/初音ミク、花里みのり、小豆沢こはね「プロジェクトセカイカラフルステージ!feat.初音ミク」": {
+      "name": "ワーワーワールド",
+      "artist": "Giga & Mitchie M / 初音ミク、花里みのり、小豆沢こはね「プロジェクトセカイ カラフルステージ！ feat. 初音ミク」",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "Giga",
+        "Mitchie M"
+      ],
+      "companies": [
+        "Crypton",
+        "SEKAI"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "sekai_collab",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 290577,
+      "vocadb_name": "ワーワーワールド",
+      "vocadb_candidates": 3,
+      "note": "プロセカ合作：ミク+真人 Unit",
+      "reviewed_at": "2026-12-24"
+    },
+    "キュートなカノジョ::syudoufeat.音楽的同位体可不(kafu)": {
+      "name": "キュートなカノジョ",
+      "artist": "syudou　feat.音楽的同位体　可不（KAFU）",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "syudou"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "kafu"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 316298,
+      "vocadb_name": "キュートなカノジョ",
+      "vocadb_candidates": 4,
+      "note": "artist 显式 feat.可不",
+      "reviewed_at": "2026-12-24"
+    },
+    "へべれけジャンキー::syudou": {
+      "name": "へべれけジャンキー",
+      "artist": "syudou",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "syudou"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 324798,
+      "vocadb_name": "へべれけジャンキー",
+      "vocadb_candidates": 1,
+      "note": "syudou ミク曲",
+      "reviewed_at": "2026-12-24"
+    },
+    "きゅうくらりん::いよわ": {
+      "name": "きゅうくらりん",
+      "artist": "いよわ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "いよわ"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "kafu"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 349763,
+      "vocadb_name": "きゅうくらりん",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "回る空うさぎ::orangestar": {
+      "name": "回る空うさぎ",
+      "artist": "Orangestar",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "Orangestar"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 654825,
+      "vocadb_name": "回る空うさぎ (Original Mix)",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "ボッカデラベリタ::柊キライ": {
+      "name": "ボッカデラベリタ",
+      "artist": "柊キライ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "柊キライ"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "flower"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 279848,
+      "vocadb_name": "ボッカデラベリタ",
+      "vocadb_candidates": 2,
+      "note": "柊キライ v flower",
+      "reviewed_at": "2026-12-24"
+    },
+    "『んっあっあっ。』::slave.v-v-r": {
+      "name": "『んっあっあっ。』",
+      "artist": "SLAVE.V-V-R",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "SLAVE.V-V-R"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 324306,
+      "vocadb_name": "『んっあっあっ。』",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "独りんぼエンヴィー::koyori(電ポルp)": {
+      "name": "独りんぼエンヴィー",
+      "artist": "koyori（電ポルP）",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "koyori"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 18479,
+      "vocadb_name": "独りんぼエンヴィー",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "ロータスイーター::青栗鼠": {
+      "name": "ロータスイーター",
+      "artist": "青栗鼠",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "青栗鼠"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "yuki"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 329034,
+      "vocadb_name": "ロータスイーター",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "神っぽいな::ピノキオピー": {
+      "name": "神っぽいな",
+      "artist": "ピノキオピー",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ピノキオピー"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 354245,
+      "vocadb_name": "神っぽいな",
+      "vocadb_candidates": 2,
+      "note": "ピノキオピー ミク曲",
+      "reviewed_at": "2026-12-24"
+    },
+    "魔法少女とチョコレゐト::ピノキオピー": {
+      "name": "魔法少女とチョコレゐト",
+      "artist": "ピノキオピー",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ピノキオピー"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 387848,
+      "vocadb_name": "魔法少女とチョコレゐト",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "ロウワー::ぬゆり": {
+      "name": "ロウワー",
+      "artist": "ぬゆり",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ぬゆり"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "flower"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 365108,
+      "vocadb_name": "ロウワー",
+      "vocadb_candidates": 3,
+      "note": "ぬゆり v flower",
+      "reviewed_at": "2026-12-24"
+    },
+    "キャットラビング::香椎モイミ": {
+      "name": "キャットラビング",
+      "artist": "香椎モイミ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "香椎モイミ"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "kafu"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 344094,
+      "vocadb_name": "キャットラビング",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "ノンブレス・オブリージュ::ピノキオピー": {
+      "name": "ノンブレス・オブリージュ",
+      "artist": "ピノキオピー",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ピノキオピー"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 335988,
+      "vocadb_name": "ノンブレス・オブリージュ",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "テオ::omoi": {
+      "name": "テオ",
+      "artist": "Omoi",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "Omoi"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 161199,
+      "vocadb_name": "テオ",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "まにまに::r-906": {
+      "name": "まにまに",
+      "artist": "r-906",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "r-906"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 401491,
+      "vocadb_name": "まにまに",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "感情ディシーブ::ろーある": {
+      "name": "感情ディシーブ",
+      "artist": "ろーある",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ろーある"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 400875,
+      "vocadb_name": "感情ディシーブ",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "ド屑::なきそ": {
+      "name": "ド屑",
+      "artist": "なきそ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "なきそ"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "yuki"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 389724,
+      "vocadb_name": "ド屑",
+      "vocadb_candidates": 4,
+      "note": ""
+    },
+    "絶対敵対メチャキライヤー::メドミア": {
+      "name": "絶対敵対メチャキライヤー",
+      "artist": "メドミア",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "メドミア"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "kafu",
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 401500,
+      "vocadb_name": "絶対敵対メチャキライヤー",
+      "vocadb_candidates": 1,
+      "note": "VocaDB 双歌姬",
+      "reviewed_at": "2026-12-24"
+    },
+    "熱異常::いよわ": {
+      "name": "熱異常",
+      "artist": "いよわ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "いよわ"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "rei"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 443534,
+      "vocadb_name": "熱異常",
+      "vocadb_candidates": 3,
+      "note": "いよわ 足立レイ",
+      "reviewed_at": "2026-12-24"
+    },
+    "1000年生きてる::いよわ": {
+      "name": "1000年生きてる",
+      "artist": "いよわ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "いよわ"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 306287,
+      "vocadb_name": "1000年生きてる",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "imawanokiwa::いよわ": {
+      "name": "IMAWANOKIWA",
+      "artist": "いよわ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "いよわ"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 259741,
+      "vocadb_name": "IMAWANOKIWA",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "バグ::かいりきベア": {
+      "name": "バグ",
+      "artist": "かいりきベア",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "かいりきベア"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 413064,
+      "vocadb_name": "バグ",
+      "vocadb_candidates": 3,
+      "note": "かいりきベア feat.初音ミク（Original 条目为プロセカ版）",
+      "reviewed_at": "2026-12-24"
+    },
+    "トンデモワンダーズ::sasakure.uk": {
+      "name": "トンデモワンダーズ",
+      "artist": "sasakure.UK",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "sasakure.UK"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 340035,
+      "vocadb_name": "トンデモワンダーズ",
+      "vocadb_candidates": 6,
+      "note": ""
+    },
+    "あなたは世界の終わりにずんだを食べるのだ::なみぐる": {
+      "name": "あなたは世界の終わりにずんだを食べるのだ",
+      "artist": "なみぐる",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "なみぐる"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "zundamon"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 407872,
+      "vocadb_name": "あなたは世界の終わりにずんだを食べるのだ",
+      "vocadb_candidates": 6,
+      "note": ""
+    },
+    "ジェヘナ::wotaku": {
+      "name": "ジェヘナ",
+      "artist": "wotaku",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "wotaku"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 248865,
+      "vocadb_name": "ジェヘナ",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "ツギハギスタッカート::とあ": {
+      "name": "ツギハギスタッカート",
+      "artist": "とあ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "とあ"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 58632,
+      "vocadb_name": "ツギハギスタッカート",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "queen::kanaria": {
+      "name": "QUEEN",
+      "artist": "Kanaria",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "Kanaria"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "gumi"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 429733,
+      "vocadb_name": "QUEEN",
+      "vocadb_candidates": 1,
+      "note": "Kanaria GUMI曲",
+      "reviewed_at": "2026-12-24"
+    },
+    "天使の翼。::a4。": {
+      "name": "天使の翼。",
+      "artist": "A4。",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "A4。"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "kafu",
+        "gekiyaku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 443396,
+      "vocadb_name": "天使の翼。",
+      "vocadb_candidates": 2,
+      "note": "VocaDB：可不+ゲキヤク",
+      "reviewed_at": "2026-12-24"
+    },
+    "さよならプリンセス::kai": {
+      "name": "さよならプリンセス",
+      "artist": "Kai",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "Kai"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 382295,
+      "vocadb_name": "さよならプリンセス",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "強風オールバック::ゆこぴ": {
+      "name": "強風オールバック",
+      "artist": "ゆこぴ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ゆこぴ"
+      ],
+      "companies": [
+        "AHS"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "yuki"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 482572,
+      "vocadb_name": "強風オールバック",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "寝起きヤシの木::ゆこぴ": {
+      "name": "寝起きヤシの木",
+      "artist": "ゆこぴ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ゆこぴ"
+      ],
+      "companies": [
+        "AHS"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "yuki"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 516728,
+      "vocadb_name": "寝起きヤシの木",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "ラビットホール::deco*27": {
+      "name": "ラビットホール",
+      "artist": "DECO*27",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "DECO*27"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 500519,
+      "vocadb_name": "ラビットホール",
+      "vocadb_candidates": 4,
+      "note": ""
+    },
+    "酔いどれ知らず::kanaria": {
+      "name": "酔いどれ知らず",
+      "artist": "Kanaria",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "Kanaria"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "gumi"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 404609,
+      "vocadb_name": "酔いどれ知らず",
+      "vocadb_candidates": 2,
+      "note": "Kanaria GUMI 曲",
+      "reviewed_at": "2026-12-24"
+    },
+    "新人類::まらしぃ×じん×堀江晶太(kemu)feat.鏡音リン": {
+      "name": "新人類",
+      "artist": "まらしぃ×じん×堀江晶太(kemu) feat.鏡音リン",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "じん",
+        "まらしぃ",
+        "堀江晶太"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "rin"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 480295,
+      "vocadb_name": "新人類",
+      "vocadb_candidates": 1,
+      "note": "artist 显式 feat.鏡音リン",
+      "reviewed_at": "2026-12-24"
+    },
+    "サイバーサンダーサイダー::ezfg": {
+      "name": "サイバーサンダーサイダー",
+      "artist": "EZFG",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "EZFG"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "vy1"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 5367,
+      "vocadb_name": "サイバーサンダーサイダー",
+      "vocadb_candidates": 7,
+      "note": "EZFG VY1",
+      "reviewed_at": "2026-12-24"
+    },
+    "おくすり飲んで寝よう::もちうつね": {
+      "name": "おくすり飲んで寝よう",
+      "artist": "もちうつね",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "もちうつね"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 443442,
+      "vocadb_name": "おくすり飲んで寝よう",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "匿名m::ピノキオピー": {
+      "name": "匿名M",
+      "artist": "ピノキオピー",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ピノキオピー"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 476100,
+      "vocadb_name": "匿名M",
+      "vocadb_candidates": 1,
+      "note": "ピノキオピー ミク曲",
+      "reviewed_at": "2026-12-24"
+    },
+    "バカ通信::isonosuke": {
+      "name": "バカ通信",
+      "artist": "isonosuke",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "isonosuke"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "chishou"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "manual",
+      "needs_review": false,
+      "vocadb_id": 485313,
+      "vocadb_name": "バカ通信",
+      "vocadb_candidates": 3,
+      "note": "用户确认：虚拟歌姬（CeVIO），声库名待确认（VocaDB: 知声）",
+      "reviewed_at": "2026-12-24"
+    },
+    "ラヴィ::すりぃ": {
+      "name": "ラヴィ",
+      "artist": "すりぃ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "すりぃ"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "len"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 449282,
+      "vocadb_name": "ラヴィ",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "スティールユー::omoi": {
+      "name": "スティールユー",
+      "artist": "Omoi",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "Omoi"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 386484,
+      "vocadb_name": "スティールユー",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "オシオキgimmick!!::junky": {
+      "name": "オシオキGIMMICK!!",
+      "artist": "Junky",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "Junky"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "rin"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 403956,
+      "vocadb_name": "オシオキGIMMICK!!",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "ザムザ::てにをは": {
+      "name": "ザムザ",
+      "artist": "てにをは",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "てにをは"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 490444,
+      "vocadb_name": "ザムザ",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "病み垢ステロイド::かいりきベア": {
+      "name": "病み垢ステロイド",
+      "artist": "かいりきベア",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "かいりきベア"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 581987,
+      "vocadb_name": "病み垢ステロイド",
+      "vocadb_candidates": 4,
+      "note": ""
+    },
+    "ダーリンダンス::かいりきベア": {
+      "name": "ダーリンダンス",
+      "artist": "かいりきベア",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "かいりきベア"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 293286,
+      "vocadb_name": "ダーリンダンス",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "デビルじゃないもん::deco*27,ピノキオピー": {
+      "name": "デビルじゃないもん",
+      "artist": "DECO*27, ピノキオピー",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "DECO*27, ピノキオピー"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 467610,
+      "vocadb_name": "デビルじゃないもん",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "転生林檎::ピノキオピー": {
+      "name": "転生林檎",
+      "artist": "ピノキオピー",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ピノキオピー"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 411304,
+      "vocadb_name": "転生林檎",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "演劇::ナノウ": {
+      "name": "演劇",
+      "artist": "ナノウ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ナノウ"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 514508,
+      "vocadb_name": "演劇",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "てらてら::和田たけあき": {
+      "name": "てらてら",
+      "artist": "和田たけあき",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "和田たけあき"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "una"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 426417,
+      "vocadb_name": "てらてら",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "右に曲ガール::はるふり": {
+      "name": "右に曲ガール",
+      "artist": "はるふり",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "はるふり"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "teto"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 78014,
+      "vocadb_name": "右に曲ガール",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "ワールドワイドワンダー::tokotoko(西沢さんp)": {
+      "name": "ワールドワイドワンダー",
+      "artist": "TOKOTOKO（西沢さんP）",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "TOKOTOKO"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 371909,
+      "vocadb_name": "ワールドワイドワンダー",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "リアライズ::柊マグネタイト": {
+      "name": "リアライズ",
+      "artist": "柊マグネタイト",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "柊マグネタイト"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 523222,
+      "vocadb_name": "リアライズ",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "ももいろの鍵::いよわ": {
+      "name": "ももいろの鍵",
+      "artist": "いよわ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "いよわ"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 495666,
+      "vocadb_name": "ももいろの鍵",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "のだ::大漠波新": {
+      "name": "のだ",
+      "artist": "大漠波新",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "大漠波新"
+      ],
+      "companies": [
+        "Crypton",
+        "TWINDRILL"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku",
+        "teto"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 542922,
+      "vocadb_name": "のだ",
+      "vocadb_candidates": 1,
+      "note": "rights 含 Crypton+TWINDRILL；VocaDB 另列ずんだもん，未采纳",
+      "reviewed_at": "2026-12-24"
+    },
+    "m@gical☆cure!love♥shot!::sawtowne": {
+      "name": "M@GICAL☆CURE! LOVE ♥ SHOT!",
+      "artist": "SAWTOWNE",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "SAWTOWNE"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 540085,
+      "vocadb_name": "M@GICAL☆CURE! LOVE ♥ SHOT!",
+      "vocadb_candidates": 4,
+      "note": ""
+    },
+    "あいたい星人::deco*27": {
+      "name": "あいたい星人",
+      "artist": "DECO*27",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "DECO*27"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 625988,
+      "vocadb_name": "あいたい星人",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "ハオ::deco*27": {
+      "name": "ハオ",
+      "artist": "DECO*27",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "DECO*27"
+      ],
+      "companies": [
+        "Crypton"
+      ],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 640212,
+      "vocadb_name": "ハオ",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "好きな惣菜発表ドラゴン::ンバヂ": {
+      "name": "好きな惣菜発表ドラゴン",
+      "artist": "ンバヂ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ンバヂ"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "teto"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 520264,
+      "vocadb_name": "好きな惣菜発表ドラゴン",
+      "vocadb_candidates": 3,
+      "note": ""
+    },
+    "mira::kanaria": {
+      "name": "MIRA",
+      "artist": "Kanaria",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "Kanaria"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "koharu"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 321965,
+      "vocadb_name": "MIRA",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "空回りライブラリ::雪乃イト": {
+      "name": "空回りライブラリ",
+      "artist": "雪乃イト",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "雪乃イト"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "karin"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 443548,
+      "vocadb_name": "空回りライブラリ",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "お呪い::なきそ": {
+      "name": "お呪い",
+      "artist": "なきそ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "なきそ"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "chifuyu"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 473663,
+      "vocadb_name": "お呪い",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "ありきたりな恋の歌::gyari": {
+      "name": "ありきたりな恋の歌",
+      "artist": "GYARI",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "GYARI"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "chifuyu"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 568606,
+      "vocadb_name": "ありきたりな恋の歌",
+      "vocadb_candidates": 4,
+      "note": ""
+    },
+    "ム責任集合体::マサラダ": {
+      "name": "㋰責任集合体",
+      "artist": "マサラダ",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "マサラダ"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "teto"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 626191,
+      "vocadb_name": "㋰責任集合体",
+      "vocadb_candidates": 1,
+      "note": ""
+    },
+    "三日月ステップ2023::r-906": {
+      "name": "三日月ステップ 2023",
+      "artist": "r-906",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "r-906"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "manual",
+      "needs_review": false,
+      "vocadb_candidates": 1,
+      "note": "用户确认：初音ミク",
+      "reviewed_at": "2026-12-24"
+    },
+    "少女レイ::みきとp": {
+      "name": "少女レイ",
+      "artist": "みきとP",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "みきとP"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 197929,
+      "vocadb_name": "少女レイ",
+      "vocadb_candidates": 4,
+      "note": "收录为ミク原曲",
+      "reviewed_at": "2026-12-24"
+    },
+    "少女a::椎名もた": {
+      "name": "少女A",
+      "artist": "椎名もた",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "椎名もた"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "rin"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 42111,
+      "vocadb_name": "少女A",
+      "vocadb_candidates": 2,
+      "note": ""
+    },
+    "帝国少女::rsounddesign": {
+      "name": "帝国少女",
+      "artist": "R Sound Design",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "R Sound Design"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 150952,
+      "vocadb_name": "帝国少女",
+      "vocadb_candidates": 4,
+      "note": ""
+    },
+    "クーネル・エンゲイザー::電ǂ鯨": {
+      "name": "クーネル・エンゲイザー",
+      "artist": "電ǂ鯨",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "電ǂ鯨"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "akane",
+        "aoi"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "llm",
+      "needs_review": false,
+      "vocadb_id": 230782,
+      "vocadb_name": "クーネル・エンゲイザー",
+      "vocadb_candidates": 1,
+      "note": "電ǂ鯨 琴葉茜・葵",
+      "reviewed_at": "2026-12-24"
+    },
+    "ゼロトーキング::はるまきごはん": {
+      "name": "ゼロトーキング",
+      "artist": "はるまきごはん",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "はるまきごはん"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "miku"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "manual",
+      "needs_review": false,
+      "vocadb_id": 540081,
+      "vocadb_name": "ゼロトーキング",
+      "vocadb_candidates": 1,
+      "note": "用户确认：初音ミク",
+      "reviewed_at": "2026-12-24"
+    },
+    "抜錨::ナナホシ管弦楽団": {
+      "name": "抜錨",
+      "artist": "ナナホシ管弦楽団",
+      "genre": "niconicoボーカロイド",
+      "producers": [
+        "ナナホシ管弦楽団"
+      ],
+      "companies": [],
+      "checked_at": "2026-12-24",
+      "vocals": [
+        "luka"
+      ],
+      "humans": [],
+      "kind": "vocal_synth",
+      "source": "vocadb",
+      "needs_review": false,
+      "vocadb_id": 173702,
+      "vocadb_name": "抜錨",
+      "vocadb_candidates": 2,
+      "note": ""
+    }
+  },
+  "no_split_names": [
+    "COOL&CREATE",
+    "ユリイ・カノン",
+    "t+pazolite",
+    "M・A・O"
+  ],
+  "circle_affiliations": {
+    "_note": "括号里的所属社团如果是这些名字，就作为社团 token 保留（歌曲计入社团 tag）；其它所属缩写（SEGA/BNGI）丢弃",
+    "names": [
+      "IOSYS"
+    ]
+  }
+}
