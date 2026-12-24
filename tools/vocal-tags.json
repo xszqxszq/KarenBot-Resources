@@ -6248,7 +6248,7 @@
       "name": "天狗の落とし文 feat. ｙｔｒ",
       "artist": "魂音泉",
       "humans": [
-        "天狗の落とし文ｙｔｒ"
+        "ｙｔｒ"
       ],
       "producers": [
         "魂音泉"
@@ -6539,7 +6539,8 @@
     "COOL&CREATE",
     "ユリイ・カノン",
     "t+pazolite",
-    "M・A・O"
+    "M・A・O",
+    "(V)・∀・(V)かにぱん。"
   ],
   "circle_affiliations": {
     "_note": "括号里的所属社团如果是这些名字，就作为社团 token 保留（歌曲计入社团 tag）；其它所属缩写（SEGA/BNGI）丢弃",
