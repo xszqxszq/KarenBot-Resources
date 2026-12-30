@@ -1,0 +1,5 @@
+# 测试环境占位默认配置，不含任何敏感词条
+enabled: false
+threshold: 0.78
+action: log
+terms: []
